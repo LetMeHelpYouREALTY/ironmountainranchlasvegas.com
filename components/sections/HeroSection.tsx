@@ -99,6 +99,10 @@ export default function HeroSection() {
             <span className="font-semibold">Since 2008</span>
             <span>Licensed</span>
           </div>
+          <div className="flex items-center gap-2">
+            <span className="font-semibold">4.9★</span>
+            <span>Realtor.com (51 reviews, December 2026)</span>
+          </div>
         </div>
       </div>
 
