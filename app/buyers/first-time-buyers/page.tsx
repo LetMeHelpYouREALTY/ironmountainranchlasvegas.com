@@ -474,7 +474,7 @@ export default function FirstTimeBuyersPage() {
                 </h3>
                 <p className="text-slate-600">
                   Both have advantages. New construction offers modern features, warranties, and current
-                  builder incentives. Resales may have established landscaping and lower HOA dues.
+                  builder incentives. Resales may have mature landscaping and lower HOA dues.
                   Dr. Jan helps you weigh options based on your specific situation.
                 </p>
               </div>

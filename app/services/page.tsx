@@ -375,7 +375,7 @@ export default function ServicesPage() {
               specialist—street-by-street sales history, northwest Las Vegas comps, and direct
               representation that puts your goals first.
             </p>
-            <div className="grid md:grid-cols-3 gap-6 text-center mb-8">
+            <div className="grid md:grid-cols-2 gap-6 text-center mb-8">
               <div>
                 <div className="text-3xl font-bold text-blue-400 mb-2">Since 2008</div>
                 <div className="text-slate-300 text-sm">Licensed</div>
@@ -383,10 +383,6 @@ export default function ServicesPage() {
               <div>
                 <div className="text-3xl font-bold text-blue-400 mb-2">$127M+</div>
                 <div className="text-slate-300 text-sm">Team Career Sales</div>
-              </div>
-              <div>
-                <div className="text-3xl font-bold text-blue-400 mb-2">5.0★</div>
-                <div className="text-slate-300 text-sm">Realtor.com (50 reviews)</div>
               </div>
             </div>
             <div className="grid md:grid-cols-3 gap-6">

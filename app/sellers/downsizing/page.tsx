@@ -436,22 +436,6 @@ export default function DownsizingPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-slate-900 text-white rounded-xl p-8">
-              <blockquote className="text-lg italic mb-4">
-                "Downsizing clients are some of my favorite to work with. They've worked hard,
-                raised families, and now deserve to enjoy life without maintaining a 4,000 square
-                foot house. I help them extract the equity they've earned, find a home that fits
-                their current lifestyle, and often pocket significant cash for travel, grandkids,
-                or just peace of mind. As a <strong>Homes by Dr. Jan Duffy</strong> agent,
-                I have the experience and compassion this transition requires."
-              </blockquote>
-              <cite className="text-slate-300 font-semibold">
-                — Dr. Jan Duffy | Homes by Dr. Jan Duffy
-              </cite>
-            </div>
-          </section>
 
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">

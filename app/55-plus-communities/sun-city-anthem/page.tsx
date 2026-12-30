@@ -278,21 +278,6 @@ export default function SunCityAnthemPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Sun City Anthem combines everything Henderson is known for—safety, quality, and
-                stunning scenery—with the Del Webb lifestyle. The views from the upper sections
-                are spectacular, and the Anthem Center rivals any resort clubhouse I've seen.
-                As a <strong>Homes by Dr. Jan Duffy</strong> agent, I help buyers find
-                the right balance of views, price, and proximity to amenities."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy | Homes by Dr. Jan Duffy
-              </cite>
-            </div>
-          </section>
 
           {/* CTA */}
           <section className="text-center bg-green-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">

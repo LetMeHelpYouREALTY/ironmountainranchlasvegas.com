@@ -369,21 +369,6 @@ export default function LuxuryHomesPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-slate-900 text-white rounded-xl p-8">
-              <blockquote className="text-lg italic mb-4">
-                "Luxury buyers expect discretion, market expertise, and flawless execution. In this
-                price range, one wrong move can cost hundreds of thousands of dollars. My clients
-                trust me because I've led the Dr. Duffy Group to $127M+ in career sales and understand that their time
-                and privacy are worth more than any commission. <strong>Homes by Dr. Jan Duffy</strong>
-                provides the global resources and credibility that luxury transactions demand."
-              </blockquote>
-              <cite className="text-slate-300 font-semibold">
-                — Dr. Jan Duffy | Homes by Dr. Jan Duffy
-              </cite>
-            </div>
-          </section>
 
           {/* CTA */}
           <section className="text-center bg-gradient-to-r from-slate-900 to-slate-800 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">

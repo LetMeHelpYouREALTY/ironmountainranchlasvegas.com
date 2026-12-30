@@ -413,20 +413,6 @@ export default function IronMountainRanchPage() {
           {/* Nearby amenity map pin — retail corridor (not office NAP) */}
           <ImrNearbyAmenities />
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                &quot;Iron Mountain Ranch is the best-kept secret in northwest Las Vegas. Nine
-                villages, gated streets, big lots, and LMA dues under $200 a month — you get more
-                square footage per dollar here than almost anywhere in the valley. With only about
-                28 homes on the market at a time, you need an agent watching it daily.&quot;
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy | Homes by Dr. Jan Duffy
-              </cite>
-            </div>
-          </section>
 
           {/* FAQ Section — Speakable target #faq */}
           <section id="faq" className="mb-16 max-w-4xl mx-auto">

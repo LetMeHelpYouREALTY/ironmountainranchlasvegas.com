@@ -250,20 +250,6 @@ export default function MountainsEdgePage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Mountains Edge is where I send buyers who want master-planned living without the
-                Summerlin price tag. The park is incredible, the homes are modern, and the value
-                is undeniable. As your Iron Mountain Ranch REALTOR®, I help clients see
-                that finding the right home isn't about spending the most—it's about spending wisely."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy | Homes by Dr. Jan Duffy
-              </cite>
-            </div>
-          </section>
 
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">

@@ -172,22 +172,6 @@ export default function NeighborhoodsPage() {
             </p>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Every Las Vegas neighborhood has its own personality. My home base is Iron Mountain
-                Ranch — nine villages, gated streets, and some of the best square-footage value in
-                the valley — but whether you want Summerlin's parks, Green Valley's mature
-                landscaping, or the luxury of The Ridges, I'll help you find the community that
-                matches your lifestyle. That's the Homes by Dr. Jan Duffy
-                difference—personalized guidance backed by hyperlocal expertise."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, Homes by Dr. Jan Duffy
-              </cite>
-            </div>
-          </section>
 
           {/* Neighborhood Services */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">

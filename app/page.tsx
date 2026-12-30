@@ -184,10 +184,6 @@ export default async function Home() {
                 <span className="font-semibold text-white">Since {agentStats.servingSince}</span>
                 <span>Las Vegas Experience</span>
               </div>
-              <div className="flex items-center gap-2">
-                <span className="font-semibold text-white">{agentStats.averageRating.toFixed(1)}★</span>
-                <span>Client Rating</span>
-              </div>
             </div>
           </div>
         </section>
