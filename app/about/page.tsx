@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/about" },
   title: "About Dr. Jan Duffy | Iron Mountain Ranch REALTOR® | local Las Vegas",
   description:
-    "Meet Dr. Jan Duffy, Iron Mountain Ranch real estate specialist — Homes by Dr. Jan Duffy. Licensed since 2008 · 35 years in Las Vegas, $127M+ in Dr. Duffy Group career sales, hyperlocal to northwest Las Vegas. Call (702) 500-1955.",
+    "Meet Dr. Jan Duffy, Iron Mountain Ranch real estate specialist — Homes by Dr. Jan Duffy. Licensed since 2008 · 35 years in Las Vegas, $127M+ in Dr. Duffy Group career sales, focused on northwest Las Vegas. Call (702) 500-1955.",
   keywords: [
     "Dr. Jan Duffy",
     "Iron Mountain Ranch realtor",
@@ -78,7 +78,7 @@ const specializations = [
   {
     title: "Iron Mountain Ranch Specialist",
     description:
-      "Hyperlocal expertise across all 9 villages — gated access, LMA details, lot premiums, and live village-level comps",
+      "Local expertise across Iron Mountain Ranch — gated sections, the landscape maintenance association (LMA), lot differences and recent sales",
   },
   {
     title: "Residential Home Sales",
@@ -330,8 +330,8 @@ export default function AboutPage() {
               Why Homes by Dr. Jan Duffy?
             </h2>
             <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
-              Iron Mountain Ranch is a unique northwest Las Vegas community — 9 villages, gated
-              streets, and thin inventory. You need an agent who tracks it daily, not a generic
+              Iron Mountain Ranch is a northwest Las Vegas community of 1,703 homes, with gated
+              sections and only a few dozen sales a year (64 from December 2025 through November 2026, Rechat market data). You need an agent who tracks it daily, not a generic
               valley-wide pitch.
             </p>
             <div className="grid md:grid-cols-3 gap-8 mb-8">
@@ -339,9 +339,9 @@ export default function AboutPage() {
                 <div className="bg-blue-600 rounded-full p-4 w-16 h-16 mx-auto mb-4 flex items-center justify-center">
                   <Award className="h-8 w-8" />
                 </div>
-                <h3 className="font-bold text-xl mb-2">Village Expertise</h3>
+                <h3 className="font-bold text-xl mb-2">Community Expertise</h3>
                 <p className="text-slate-300 text-sm">
-                  Comps by village, gate status, lot premiums, and LMA dues — not zip-code averages.
+                  Comps by street and section, gate status, lot differences and landscape maintenance association (LMA) dues — not ZIP-code averages.
                 </p>
               </div>
               <div className="text-center">
@@ -478,7 +478,7 @@ export default function AboutPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <ImrHyperlocalBand topic="general" />

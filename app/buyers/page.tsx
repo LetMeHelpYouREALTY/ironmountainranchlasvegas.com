@@ -86,12 +86,12 @@ const buyingSteps = [
 ];
 
 const neighborhoods = [
-  { name: "Iron Mountain Ranch", price: "$535K", description: "9 gated villages with Gass Peak views — our hyperlocal specialty" },
-  { name: "Centennial Hills", price: "$495K", description: "Northwest district surrounding Iron Mountain Ranch" },
-  { name: "Skye Canyon", price: "$550K", description: "Newer construction 10 minutes west of Iron Mountain Ranch" },
-  { name: "Summerlin", price: "$625K", description: "Master-planned community with Red Rock views" },
-  { name: "North Las Vegas", price: "$385K", description: "Lower-priced new construction" },
-  { name: "Henderson", price: "$485K", description: "Nevada's second-largest city" },
+  { name: "Iron Mountain Ranch", price: "$496,700 avg", description: "1,703 homes in northwest Las Vegas (89131); average of 64 sales, Dec 2025–Nov 2026" },
+  { name: "Centennial Hills", price: "$470,000", description: "Northwest Las Vegas area around Iron Mountain Ranch; November 2026 median" },
+  { name: "Skye Canyon", price: "$549,000", description: "Newer master plan off US-95 at Skye Canyon Park Dr; November 2026 median" },
+  { name: "Summerlin", price: "$472,500", description: "Master-planned community on the west side with Red Rock views; November 2026 median" },
+  { name: "North Las Vegas", price: "$408,000", description: "City north of downtown with resale and new homes; November 2026 median" },
+  { name: "Henderson", price: "$472,375", description: "City southeast of Las Vegas; November 2026 median" },
 ];
 
 export default function BuyersPage() {
@@ -113,7 +113,7 @@ export default function BuyersPage() {
               Buy Your Iron Mountain Ranch Home with Confidence
             </h1>
             <p className="text-xl text-slate-600 mb-8">
-              Hyperlocal buyer representation in <strong>Iron Mountain Ranch</strong> and northwest
+              Local buyer representation in <strong>Iron Mountain Ranch</strong> and northwest
               Las Vegas from a <strong>Homes by Dr. Jan Duffy</strong> agent — and it costs
               you nothing. The seller pays the commission, but the representation is yours. Only
               about 28 homes are listed in Iron Mountain Ranch at a time; Dr. Jan makes sure you see
@@ -215,10 +215,10 @@ export default function BuyersPage() {
               Las Vegas Neighborhoods for Home Buyers
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Las Vegas offers diverse neighborhoods for every lifestyle and budget. Whether you're 
-              seeking luxury estates in guard-gated communities, family homes near nearby public schools, 
-              or affordable new construction, Dr. Jan helps you find the perfect neighborhood. Here's 
-              a quick guide to median prices and what each area offers.
+              Las Vegas offers neighborhoods at many price points, from guard-gated estates to resale
+              single-story homes and new construction. Dr. Jan helps you compare square footage, lot
+              size, parks, nearby school names (check zoning with CCSD) and commute times. Prices
+              below: Rechat market data, all residential, November 2026 median unless marked.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
               {neighborhoods.map((neighborhood) => (
@@ -265,8 +265,8 @@ export default function BuyersPage() {
                   California Relocators
                 </h3>
                 <p className="text-slate-600 text-sm mb-3">
-                  0% state income tax, 40-60% lower home prices. See what your CA equity buys in 
-                  Las Vegas. Dr. Jan specializes in helping California families transition to Nevada.
+                  Nevada has no state personal income tax. See what your California equity buys in
+                  Las Vegas. Dr. Jan helps California buyers plan the move to Nevada.
                 </p>
                 <span className="text-blue-600 font-semibold text-sm">Learn More →</span>
               </Link>
@@ -369,7 +369,7 @@ export default function BuyersPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-4 text-center">
-              Las Vegas Buyer Market Statistics | January 2026
+              Las Vegas Valley Market, November 2026
             </h2>
             <p className="text-blue-100 text-center max-w-3xl mx-auto mb-8">
               Understanding the current market helps you make informed decisions about timing, 
@@ -378,22 +378,25 @@ export default function BuyersPage() {
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">$450K</div>
-                <div className="text-blue-200 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold mb-1">$476,000</div>
+                <div className="text-blue-200 text-sm">Single-Family Median (down 2.7%)</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">4,850</div>
-                <div className="text-blue-200 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold mb-1">7,753</div>
+                <div className="text-blue-200 text-sm">Single-Family Homes Without Offers</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">28 Days</div>
-                <div className="text-blue-200 text-sm">Avg. Days on Market</div>
+                <div className="text-3xl font-bold mb-1">69.2%</div>
+                <div className="text-blue-200 text-sm">Homes Sold Within 60 Days</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">+4.2%</div>
-                <div className="text-blue-200 text-sm">Year-Over-Year</div>
+                <div className="text-3xl font-bold mb-1">~7 months</div>
+                <div className="text-blue-200 text-sm">Supply (5 a year ago)</div>
               </div>
             </div>
+            <p className="text-blue-100 text-center text-xs mt-6">
+              Las Vegas Valley, November 2026 · Source: Las Vegas REALTORS&reg;
+            </p>
           </section>
 
           {/* FAQ */}
@@ -425,11 +428,11 @@ export default function BuyersPage() {
                 },
                 {
                   q: "How competitive is the Las Vegas housing market?",
-                  a: "The Las Vegas market is moderately competitive with 2.1 months of inventory—a slight seller's market. Well-priced homes in desirable areas like Summerlin and Henderson often receive multiple offers within the first week. Having a pre-approval and experienced agent gives you a significant advantage.",
+                  a: "Buyers have more choice than a year ago. In November 2026 the Las Vegas Valley had nearly 7 months of supply (5 a year earlier) and 7,753 single-family homes on the market without offers, up 10.2%. Still, 69.2% of homes sold within 60 days (Las Vegas REALTORS®). A pre-approval helps you move quickly on the right home.",
                 },
                 {
-                  q: "What are the best neighborhoods for families in Las Vegas?",
-                  a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills are top choices for families, offering nearby public schools, parks, and community amenities. Dr. Jan can match you with the right neighborhood based on your priorities—schools, commute, budget, and lifestyle.",
+                  q: "How do I choose a Las Vegas neighborhood?",
+                  a: "Start with features: price, square footage, bedrooms, lot size, parks, commute times and the names of nearby schools (check zoning with CCSD). Summerlin, Henderson, Centennial Hills and Iron Mountain Ranch each offer different mixes of these. Dr. Jan can compare them for you.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">
@@ -470,7 +473,7 @@ export default function BuyersPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="buy" />
       <Footer />

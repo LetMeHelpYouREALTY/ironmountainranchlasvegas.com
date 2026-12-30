@@ -15,12 +15,16 @@ import {
 } from "lucide-react";
 import type { Metadata } from "next";
 import PageHeroImage from "@/components/sections/PageHeroImage";
+import { marketStats } from "@/lib/site-config";
+import { AREA_MARKET } from "@/lib/area-market";
+
+const AREA_ROWS = ["iron-mountain-ranch", "centennial-hills", "skye-canyon", "north-las-vegas", "summerlin", "henderson"];
 
 export const metadata: Metadata = {
   alternates: { canonical: "/market-update" },
   title: "Iron Mountain Ranch & Las Vegas Market Update | Homes by Dr. Jan Duffy",
   description:
-    "Weekly Iron Mountain Ranch and Las Vegas real estate market update — Homes by Dr. Jan Duffy. Latest stats, notable 89131 sales, and expert analysis from Dr. Jan Duffy. Call (702) 500-1955.",
+    "November 2026 Iron Mountain Ranch and Las Vegas Valley market update: Las Vegas REALTORS® valley figures, Rechat sales for 89131 and nearby areas, and the latest mortgage rate. Call (702) 500-1955.",
   keywords: [
     "Iron Mountain Ranch market update",
     "89131 housing market",
@@ -33,11 +37,11 @@ export const metadata: Metadata = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "NewsArticle",
-  headline: "Las Vegas Real Estate Market Update - Week of January 20, 2026",
+  headline: "Iron Mountain Ranch & Las Vegas Market Update - November 2026",
   description:
-    "Weekly market analysis — Homes by Dr. Jan Duffy covering Las Vegas Valley real estate trends, statistics, and expert insights.",
+    "Monthly market update from Homes by Dr. Jan Duffy covering Iron Mountain Ranch and Las Vegas Valley sales, with sources.",
   datePublished: "2026-01-20",
-  dateModified: "2026-01-24",
+  dateModified: "2026-12-26",
   author: {
     "@type": "Person",
     name: "Dr. Jan Duffy",
@@ -55,6 +59,9 @@ const articleSchema = {
 };
 
 export default function MarketUpdatePage() {
+  const lv = marketStats.lasVegas;
+  const imr = marketStats.ironMountainRanch;
+  const rate = marketStats.mortgage;
   return (
     <>
       <script
@@ -71,7 +78,7 @@ export default function MarketUpdatePage() {
               {" / "}
               <Link href="/market-report" className="hover:text-blue-600">Market Report</Link>
               {" / "}
-              <span className="text-slate-900">Weekly Update</span>
+              <span className="text-slate-900">Market Update</span>
             </nav>
           </div>
 
@@ -79,13 +86,13 @@ export default function MarketUpdatePage() {
           <div className="max-w-4xl mx-auto text-center mb-12">
             <div className="inline-flex items-center bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
               <Calendar className="h-4 w-4 mr-2" />
-              Week of January 20, 2026
+              November 2026 figures · updated December 26, 2026
             </div>
             <h1 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
               Iron Mountain Ranch Market Update
             </h1>
             <p className="text-xl text-slate-600">
-              Your weekly insider report on Las Vegas Valley real estate from{" "}
+              The latest Las Vegas Valley and Iron Mountain Ranch numbers, with sources, from{" "}
               <strong>Iron Mountain Ranch | Homes by Dr. Jan Duffy</strong>
             </p>
             <div className="flex items-center justify-center mt-6 text-slate-500 text-sm">
@@ -98,101 +105,52 @@ export default function MarketUpdatePage() {
           {/* Key Statistics */}
           <section className="mb-16 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold text-slate-900 mb-8 text-center">
-              5 Key Statistics This Week
+              Las Vegas Valley, November 2026
             </h2>
-            <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
-              {/* Stat 1 */}
-              <div className="bg-white border border-slate-200 rounded-xl p-6 text-center">
-                <div className="flex items-center justify-center mb-3">
-                  <DollarSign className="h-6 w-6 text-blue-600" />
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+              {[
+                { icon: DollarSign, value: lv.singleFamilyMedianFormatted, label: "Single-family median", note: lv.singleFamilyYoY, down: true },
+                { icon: HomeIcon, value: lv.condoMedianFormatted, label: "Condo/townhome median", note: lv.condoYoY, down: true },
+                { icon: BarChart3, value: lv.singleFamilyWithoutOffers, label: "Single-family homes without offers", note: "up 10.2% from a year earlier", down: false },
+                { icon: Clock, value: lv.soldWithin60Days, label: "Homes sold within 60 days", note: `${lv.condosSoldWithin60Days} of condos`, down: false },
+              ].map(({ icon: Icon, value, label, note, down }) => (
+                <div key={label} className="bg-white border border-slate-200 rounded-xl p-6 text-center">
+                  <Icon className="h-6 w-6 text-blue-600 mx-auto mb-3" aria-hidden />
+                  <div className="text-3xl font-bold text-slate-900 mb-1">{value}</div>
+                  <div className="text-slate-600 text-sm mb-2">{label}</div>
+                  <div className="flex items-center justify-center text-slate-500 text-xs">
+                    {down ? <TrendingDown className="h-3 w-3 mr-1" /> : <TrendingUp className="h-3 w-3 mr-1" />}
+                    {note}
+                  </div>
                 </div>
-                <div className="text-3xl font-bold text-slate-900 mb-1">$452,500</div>
-                <div className="text-sm text-slate-500 mb-2">Median Sale Price</div>
-                <div className="flex items-center justify-center text-green-600 text-sm font-medium">
-                  <TrendingUp className="h-4 w-4 mr-1" />
-                  +1.2% vs last week
-                </div>
-              </div>
-
-              {/* Stat 2 */}
-              <div className="bg-white border border-slate-200 rounded-xl p-6 text-center">
-                <div className="flex items-center justify-center mb-3">
-                  <HomeIcon className="h-6 w-6 text-blue-600" />
-                </div>
-                <div className="text-3xl font-bold text-slate-900 mb-1">847</div>
-                <div className="text-sm text-slate-500 mb-2">Homes Sold</div>
-                <div className="flex items-center justify-center text-green-600 text-sm font-medium">
-                  <TrendingUp className="h-4 w-4 mr-1" />
-                  +8.3% vs last week
-                </div>
-              </div>
-
-              {/* Stat 3 */}
-              <div className="bg-white border border-slate-200 rounded-xl p-6 text-center">
-                <div className="flex items-center justify-center mb-3">
-                  <BarChart3 className="h-6 w-6 text-blue-600" />
-                </div>
-                <div className="text-3xl font-bold text-slate-900 mb-1">4,892</div>
-                <div className="text-sm text-slate-500 mb-2">Active Listings</div>
-                <div className="flex items-center justify-center text-red-600 text-sm font-medium">
-                  <TrendingDown className="h-4 w-4 mr-1" />
-                  -2.1% vs last week
-                </div>
-              </div>
-
-              {/* Stat 4 */}
-              <div className="bg-white border border-slate-200 rounded-xl p-6 text-center">
-                <div className="flex items-center justify-center mb-3">
-                  <Clock className="h-6 w-6 text-blue-600" />
-                </div>
-                <div className="text-3xl font-bold text-slate-900 mb-1">26</div>
-                <div className="text-sm text-slate-500 mb-2">Avg. Days on Market</div>
-                <div className="flex items-center justify-center text-green-600 text-sm font-medium">
-                  <TrendingDown className="h-4 w-4 mr-1" />
-                  -2 days vs last week
-                </div>
-              </div>
-
-              {/* Stat 5 */}
-              <div className="bg-white border border-slate-200 rounded-xl p-6 text-center">
-                <div className="flex items-center justify-center mb-3">
-                  <TrendingUp className="h-6 w-6 text-blue-600" />
-                </div>
-                <div className="text-3xl font-bold text-slate-900 mb-1">98.2%</div>
-                <div className="text-sm text-slate-500 mb-2">List-to-Sale Ratio</div>
-                <div className="flex items-center justify-center text-green-600 text-sm font-medium">
-                  <TrendingUp className="h-4 w-4 mr-1" />
-                  +0.4% vs last week
-                </div>
-              </div>
+              ))}
             </div>
+            <p className="text-slate-600 text-center mt-6">
+              {lv.singleFamilySold} single-family homes sold. Supply reached {lv.monthsSupply}, up
+              from 5 a year earlier, and {lv.cashShare} of sales were cash.
+            </p>
+            <p className="text-xs text-slate-500 text-center mt-2">{lv.sourceLine} (released December 8, 2026)</p>
           </section>
 
-          {/* Notable Sale */}
+          {/* Iron Mountain Ranch */}
           <section className="mb-16 max-w-4xl mx-auto">
-            <h2 className="text-2xl font-bold text-slate-900 mb-6">Notable Sale of the Week</h2>
+            <h2 className="text-2xl font-bold text-slate-900 mb-6">Iron Mountain Ranch This Month</h2>
             <div className="bg-gradient-to-r from-slate-900 to-slate-800 text-white rounded-2xl p-8">
-              <div className="flex flex-col md:flex-row md:items-center md:justify-between">
-                <div>
-                  <div className="text-blue-400 text-sm font-semibold mb-2">THE RIDGES, SUMMERLIN</div>
-                  <h3 className="text-2xl md:text-3xl font-bold mb-2">$4.2 Million | Custom Estate</h3>
-                  <p className="text-slate-300 mb-4 md:mb-0">
-                    6 Bed | 7 Bath | 8,400 SF | Strip & Mountain Views
-                  </p>
-                </div>
-                <div className="text-right">
-                  <div className="text-4xl font-bold text-green-400">12 Days</div>
-                  <div className="text-slate-400">On Market</div>
-                </div>
-              </div>
-              <div className="mt-6 pt-6 border-t border-slate-700">
-                <p className="text-slate-300">
-                  <strong className="text-white">Why it matters:</strong> This sale demonstrates
-                  continued strength in the luxury market. The property sold at 97% of asking price
-                  after just 12 days—well below the luxury segment's 67-day average. California
-                  relocators continue to drive demand for premium properties in guard-gated communities.
-                </p>
-              </div>
+              <p className="text-slate-200 mb-4">
+                {imr.homesSoldNov2026} Iron Mountain Ranch homes sold in November 2026, at a median of
+                $474,900, and {imr.activeListingsNov2026} were listed for sale. Over the 12 months to
+                November, {imr.homesSold12mo} homes sold at an average of {imr.avgSalePriceFormatted},
+                about {imr.avgPricePerSqFtFormatted}, after about {imr.avgDaysOnMarket12mo} days on
+                market.
+              </p>
+              <p className="text-slate-400 text-xs">{imr.sourceLine}. Three sales is a very small sample; use the 12-month figures for pricing context.</p>
+            </div>
+            <div className="mt-6 bg-slate-50 rounded-xl p-6">
+              <h3 className="font-bold text-slate-900 mb-2">Mortgage rates</h3>
+              <p className="text-slate-700">
+                The 30-year fixed rate averaged {rate.rate30yr} the {rate.week}, up from{" "}
+                {rate.priorWeek} the week before; a year ago it was {rate.yearAgo}. Source: {rate.source}.
+              </p>
             </div>
           </section>
 
@@ -254,29 +212,22 @@ export default function MarketUpdatePage() {
                   <li className="flex items-start">
                     <ArrowRight className="h-5 w-5 text-green-600 mr-2 mt-0.5 flex-shrink-0" />
                     <span>
-                      <strong>Get pre-approved now.</strong> With homes selling in 26 days average,
-                      you need to be ready to make offers immediately.
+                      <strong>More homes to choose from.</strong> Valley supply rose to nearly 7
+                      months, which usually means more room to negotiate on price and repairs.
                     </span>
                   </li>
                   <li className="flex items-start">
                     <ArrowRight className="h-5 w-5 text-green-600 mr-2 mt-0.5 flex-shrink-0" />
                     <span>
-                      <strong>Expect to pay close to asking.</strong> The 98.2% list-to-sale ratio
-                      means significant discounts are rare in this market.
+                      <strong>Rates moved up.</strong> At {rate.rate30yr}, get a fresh lender quote
+                      before you set your budget.
                     </span>
                   </li>
                   <li className="flex items-start">
                     <ArrowRight className="h-5 w-5 text-green-600 mr-2 mt-0.5 flex-shrink-0" />
                     <span>
-                      <strong>Consider acting before spring.</strong> Declining inventory suggests
-                      more competition ahead. January/February can offer less crowded conditions.
-                    </span>
-                  </li>
-                  <li className="flex items-start">
-                    <ArrowRight className="h-5 w-5 text-green-600 mr-2 mt-0.5 flex-shrink-0" />
-                    <span>
-                      <strong>Work with an expert.</strong> A Homes by Dr. Jan Duffy agent
-                      can identify properties before they hit the market and negotiate effectively.
+                      <strong>Iron Mountain Ranch is still small.</strong> With{" "}
+                      {imr.activeListingsNov2026} homes listed in November, set up instant alerts.
                     </span>
                   </li>
                 </ul>
@@ -294,29 +245,22 @@ export default function MarketUpdatePage() {
                   <li className="flex items-start">
                     <ArrowRight className="h-5 w-5 text-blue-600 mr-2 mt-0.5 flex-shrink-0" />
                     <span>
-                      <strong>Price strategically.</strong> Homes priced at market value are selling
-                      quickly at near-asking prices. Overpricing will cost you time and money.
+                      <strong>Price from recent sales.</strong> The valley median is{" "}
+                      {lv.singleFamilyYoY}; pricing above recent nearby sales costs time.
                     </span>
                   </li>
                   <li className="flex items-start">
                     <ArrowRight className="h-5 w-5 text-blue-600 mr-2 mt-0.5 flex-shrink-0" />
                     <span>
-                      <strong>List before the spring rush.</strong> Less competition now means more
-                      buyer attention on your property. Spring brings more listings competing for buyers.
+                      <strong>Presentation matters.</strong> With more homes for sale, buyers compare
+                      more listings. Professional photos and simple repairs help.
                     </span>
                   </li>
                   <li className="flex items-start">
                     <ArrowRight className="h-5 w-5 text-blue-600 mr-2 mt-0.5 flex-shrink-0" />
                     <span>
-                      <strong>Presentation matters.</strong> With multiple options available, buyers
-                      are selective. Professional photos and staging deliver measurable ROI.
-                    </span>
-                  </li>
-                  <li className="flex items-start">
-                    <ArrowRight className="h-5 w-5 text-blue-600 mr-2 mt-0.5 flex-shrink-0" />
-                    <span>
-                      <strong>Leverage Dr. Jan's Iron Mountain Ranch expertise.</strong> Homes by Dr. Jan Duffy
-                      marketing reaches qualified buyers locally, nationally, and internationally.
+                      <strong>Know your section.</strong> Iron Mountain Ranch sections differ in gates,
+                      dues, and lots; Dr. Jan prices from sales of similar homes nearby.
                     </span>
                   </li>
                 </ul>
@@ -326,57 +270,46 @@ export default function MarketUpdatePage() {
 
           {/* Market by Area */}
           <section className="mb-16 max-w-5xl mx-auto">
-            <h2 className="text-2xl font-bold text-slate-900 mb-6">This Week by Area</h2>
+            <h2 className="text-2xl font-bold text-slate-900 mb-6">Nearby Areas, November 2026</h2>
             <div className="overflow-x-auto">
               <table className="w-full bg-white border border-slate-200 rounded-xl overflow-hidden">
                 <thead className="bg-slate-50">
                   <tr>
                     <th className="px-6 py-4 text-left text-sm font-semibold text-slate-900">Area</th>
-                    <th className="px-6 py-4 text-right text-sm font-semibold text-slate-900">Median Price</th>
-                    <th className="px-6 py-4 text-right text-sm font-semibold text-slate-900">Week Δ</th>
-                    <th className="px-6 py-4 text-right text-sm font-semibold text-slate-900">Homes Sold</th>
-                    <th className="px-6 py-4 text-right text-sm font-semibold text-slate-900">Avg. DOM</th>
+                    <th className="px-6 py-4 text-right text-sm font-semibold text-slate-900">Price</th>
+                    <th className="px-6 py-4 text-right text-sm font-semibold text-slate-900">Homes Sold (Nov)</th>
+                    <th className="px-6 py-4 text-right text-sm font-semibold text-slate-900">Days on Market</th>
+                    <th className="px-6 py-4 text-right text-sm font-semibold text-slate-900">Listed (Nov)</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-200">
-                  <tr>
-                    <td className="px-6 py-4 font-medium text-slate-900">Summerlin</td>
-                    <td className="px-6 py-4 text-right">$628,000</td>
-                    <td className="px-6 py-4 text-right text-green-600">+1.8%</td>
-                    <td className="px-6 py-4 text-right">142</td>
-                    <td className="px-6 py-4 text-right">21 days</td>
-                  </tr>
-                  <tr>
-                    <td className="px-6 py-4 font-medium text-slate-900">Henderson</td>
-                    <td className="px-6 py-4 text-right">$487,500</td>
-                    <td className="px-6 py-4 text-right text-green-600">+1.1%</td>
-                    <td className="px-6 py-4 text-right">198</td>
-                    <td className="px-6 py-4 text-right">23 days</td>
-                  </tr>
-                  <tr>
-                    <td className="px-6 py-4 font-medium text-slate-900">Las Vegas (Central)</td>
-                    <td className="px-6 py-4 text-right">$425,000</td>
-                    <td className="px-6 py-4 text-right text-green-600">+0.8%</td>
-                    <td className="px-6 py-4 text-right">287</td>
-                    <td className="px-6 py-4 text-right">28 days</td>
-                  </tr>
-                  <tr>
-                    <td className="px-6 py-4 font-medium text-slate-900">North Las Vegas</td>
-                    <td className="px-6 py-4 text-right">$387,000</td>
-                    <td className="px-6 py-4 text-right text-green-600">+0.5%</td>
-                    <td className="px-6 py-4 text-right">156</td>
-                    <td className="px-6 py-4 text-right">31 days</td>
-                  </tr>
-                  <tr>
-                    <td className="px-6 py-4 font-medium text-slate-900">Southwest (Mountains Edge)</td>
-                    <td className="px-6 py-4 text-right">$478,000</td>
-                    <td className="px-6 py-4 text-right text-green-600">+1.3%</td>
-                    <td className="px-6 py-4 text-right">64</td>
-                    <td className="px-6 py-4 text-right">26 days</td>
-                  </tr>
+                  {AREA_ROWS.map((key) => {
+                    const a = AREA_MARKET[key];
+                    return (
+                      <tr key={key}>
+                        <td className="px-6 py-4 font-medium text-slate-900">{a.name}</td>
+                        <td className="px-6 py-4 text-right">
+                          {a.price}
+                          <span className="block text-xs text-slate-500">
+                            {a.basis === "twelveMonth" ? "12-month average" : "November median"}
+                          </span>
+                        </td>
+                        <td className="px-6 py-4 text-right">{a.homesSoldNov2026}</td>
+                        <td className="px-6 py-4 text-right">
+                          {a.daysOnMarket}
+                          {a.basis === "twelveMonth" ? " (12-mo avg.)" : ""}
+                        </td>
+                        <td className="px-6 py-4 text-right">{a.activeListingsNov2026.toLocaleString("en-US")}</td>
+                      </tr>
+                    );
+                  })}
                 </tbody>
               </table>
             </div>
+            <p className="text-xs text-slate-500 mt-2">
+              Source: Rechat market data (all residential), each area as named in Rechat; November
+              2026, with 12-month figures for Iron Mountain Ranch (December 2025 – November 2026).
+            </p>
           </section>
 
           {/* CTA */}
@@ -411,11 +344,10 @@ export default function MarketUpdatePage() {
           {/* Newsletter Signup */}
           <section className="mt-16 max-w-2xl mx-auto text-center">
             <h3 className="text-xl font-bold text-slate-900 mb-4">
-              Get Weekly Market Updates in Your Inbox
+              Get Market Updates in Your Inbox
             </h3>
             <p className="text-slate-600 mb-6">
-              Join 2,500+ Las Vegas homeowners and investors who receive Dr. Jan's weekly market
-              analysis every Monday morning.
+              Get Dr. Jan's market updates for Iron Mountain Ranch and the Las Vegas Valley by email.
             </p>
             <div className="flex gap-2 max-w-md mx-auto">
               <input
@@ -433,7 +365,7 @@ export default function MarketUpdatePage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-12">
-          Last Updated: January 24, 2026 | Data Source: Las Vegas REALTORS® MLS
+          Last Updated: December 26, 2026 | Sources: Las Vegas REALTORS®, Rechat market data, Freddie Mac
         </div>
       </main>
       <ImrHyperlocalBand topic="general" />

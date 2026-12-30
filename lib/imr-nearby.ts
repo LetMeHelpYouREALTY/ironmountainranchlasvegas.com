@@ -35,7 +35,7 @@ export const DECATUR_RETAIL_CORRIDOR: ImrNearbyPlace = {
   longitude: officeInfo.coordinates.lng,
   driveMinutesFromImr: 8,
   description:
-    "Homes by Dr. Jan Duffy — northwest office in Suite B at the N Decatur Blvd retail corridor near W Grand Teton Drive. Dining and everyday shopping are steps away; Iron Mountain Ranch villages are about eight minutes west.",
+    "Homes by Dr. Jan Duffy — northwest office in Suite B at the N Decatur Blvd retail corridor near W Grand Teton Drive. Dining and everyday shopping are steps away; Iron Mountain Ranch is to the west.",
   highlights: [
     "Office: 7960 N Decatur Blvd, Suite B",
     "Retail corridor dining nearby (Marco's Pizza, Summit Tavern, and more)",

@@ -19,21 +19,20 @@ import PageHeroImage from "@/components/sections/PageHeroImage";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/55-plus-communities/solera-anthem" },
-  title: "Solera at Anthem Homes for Sale | Intimate Guard-Gated 55+ Henderson | Dr. Jan Duffy",
+  title: "Solera at Anthem Homes for Sale | Henderson 55+ | Dr. Jan Duffy",
   description:
-    "Solera at Anthem - intimate guard-gated 55+ community in Henderson. Homes from $380K-$650K. Lower HOA fees, close-knit atmosphere. Dr. Jan Duffy, local. Call (702) 500-1955.",
+    "Solera at Anthem: a Del Webb 55+ community in Henderson with one clubhouse, an indoor pool and tennis and pickleball courts. 92 sales averaging $421,600 in the 12 months to Nov 2026. Dr. Jan Duffy. Call (702) 500-1955.",
   keywords: [
     "Solera at Anthem homes for sale",
     "Solera Anthem Henderson",
-    "guard-gated 55+ community Henderson",
     "Henderson 55+ communities",
-    "intimate 55+ community Las Vegas",
+    "Solera at Anthem HOA",
     "Solera Anthem",
   ],
   openGraph: {
-    title: "Solera at Anthem - Intimate Guard-Gated 55+ in Henderson",
+    title: "Solera at Anthem - 55+ Homes in Henderson",
     description:
-      "Close-knit community with guard-gated security. Lower HOA fees, Henderson safety. From $380K. Dr. Jan Duffy, local.",
+      "One clubhouse, a heated indoor pool, tennis and pickleball. 92 sales averaging $421,600 in the 12 months to Nov 2026. Dr. Jan Duffy.",
     type: "website",
   },
 };
@@ -43,7 +42,7 @@ const communitySchema = {
   "@type": "Place",
   name: "Solera at Anthem",
   description:
-    "Guard-gated 55+ community in Henderson with 1,200+ homes and intimate community feel",
+    "Age-restricted 55+ community by Del Webb in the Anthem area of Henderson, Nevada",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Henderson",
@@ -86,14 +85,14 @@ export default function SoleraAnthemPage() {
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-flex items-center bg-teal-100 text-teal-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
               <Heart className="h-4 w-4 mr-2" />
-              Intimate Guard-Gated 55+ Community
+              55+ Community in Anthem, Henderson
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
               Solera at Anthem
             </h1>
             <p className="text-xl text-slate-600">
-              The close-knit alternative to mega-communities. Guard-gated security
-              in Henderson.
+              A smaller Del Webb 55+ community with one clubhouse, a heated indoor
+              pool, tennis and pickleball.
             </p>
           </div>
 
@@ -102,32 +101,33 @@ export default function SoleraAnthemPage() {
           {/* Quick Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Solera at Anthem at a Glance
+              Solera at Anthem Home Sales, 12 Months to November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-teal-400 mb-1">
-                  $380K-$650K
-                </div>
-                <div className="text-slate-300 text-sm">Price Range</div>
+                <div className="text-3xl font-bold text-teal-400 mb-1">$421,600</div>
+                <div className="text-slate-300 text-sm">Average Sale Price</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-teal-400 mb-1">
-                  $170-$210
-                </div>
-                <div className="text-slate-300 text-sm">Monthly HOA</div>
+                <div className="text-3xl font-bold text-teal-400 mb-1">92</div>
+                <div className="text-slate-300 text-sm">Homes Sold</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">1,200+</div>
-                <div className="text-slate-300 text-sm">Homes</div>
+                <div className="text-3xl font-bold mb-1">34 days</div>
+                <div className="text-slate-300 text-sm">Average Days on Market</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-teal-400 mb-1">
-                  55+ Only
-                </div>
-                <div className="text-slate-300 text-sm">All Residents</div>
+                <div className="text-3xl font-bold text-teal-400 mb-1">$284</div>
+                <div className="text-slate-300 text-sm">Average Price per Sq Ft</div>
               </div>
             </div>
+            <p className="text-center text-slate-300 text-sm mt-6">
+              30 homes were listed for sale in November 2026.
+            </p>
+            <p className="text-center text-slate-400 text-xs mt-2">
+              Source: Rechat market data, &ldquo;Solera at Anthem, Las Vegas Valley&rdquo;, December
+              2025&ndash;November 2026 (all residential). Amenities: Solera at Anthem Community Association.
+            </p>
           </section>
 
           {/* About */}
@@ -137,64 +137,41 @@ export default function SoleraAnthemPage() {
                 About Solera at Anthem
               </h2>
               <p>
-                <strong>Solera at Anthem</strong> offers something increasingly
-                rare in Las Vegas 55+ living—a genuinely intimate community where
-                neighbors become friends. With approximately 1,200 homes, Solera
-                is significantly smaller than Sun City's 7,000+ home developments,
-                creating a close-knit atmosphere that larger communities simply
-                can't replicate.
+                <strong>Solera at Anthem</strong> is an age-restricted 55+
+                community built by Del Webb in the Anthem area of Henderson, next
+                to Sun City Anthem. It has its own community association, managed
+                by FirstService Residential.
               </p>
               <p>
-                Built by Del Webb from 2002-2006, Solera features guard-gated
-                security, a beautiful clubhouse, resort-style pool, fitness
-                center, and active social programming. Unlike some 55+
-                communities where one spouse can be younger, Solera requires{" "}
-                <strong>all residents to be 55+</strong>, ensuring a consistent
-                community demographic.
+                The association lists one clubhouse with pool tables, ping pong,
+                games and meeting and event rooms; a heated indoor pool with
+                indoor and outdoor spas; an outdoor pool; a gym; a library; and
+                three tennis courts and four pickleball courts.
               </p>
               <p>
                 <strong>Homes by Dr. Jan Duffy</strong>{" "}
-                helps buyers who value community over amenity overload. Dr. Jan
-                Duffy understands why some buyers prefer Solera's intimate scale
-                and all-55+ requirement to larger developments.
+                helps buyers compare Solera with Sun City Anthem and the other
+                55+ communities in the valley, floor plan by floor plan.
               </p>
             </div>
           </section>
 
-          {/* Key Differentiator */}
+          {/* Age Rules */}
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="bg-teal-50 border-l-4 border-teal-600 rounded-r-xl p-8">
               <div className="flex items-start">
                 <Users className="h-8 w-8 text-teal-600 mr-4 flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="text-xl font-bold text-slate-900 mb-4">
-                    All Residents 55+
+                    Read the Age and Occupancy Rules
                   </h3>
-                  <p className="text-slate-700 mb-4">
-                    Most 55+ communities allow younger spouses under the 80/20
-                    HOPA rule. Solera is different—
-                    <strong>every resident must be 55 or older</strong>. This
-                    creates a truly age-matched community where everyone shares
-                    similar life stages and interests.
+                  <p className="text-slate-700">
+                    Solera at Anthem is a 55+ community. Its age and occupancy
+                    rules, including the rules for rentals, are in the
+                    association&apos;s CC&amp;Rs and its Community Rules &amp;
+                    Regulations (effective September 1, 2025). Read both before
+                    you write an offer.
                   </p>
-                  <div className="grid md:grid-cols-2 gap-4">
-                    <div className="bg-white rounded-lg p-4">
-                      <div className="font-bold text-teal-600 mb-1">
-                        Solera at Anthem
-                      </div>
-                      <div className="text-sm text-slate-600">
-                        100% of residents 55+
-                      </div>
-                    </div>
-                    <div className="bg-white rounded-lg p-4">
-                      <div className="font-bold text-slate-500 mb-1">
-                        Most 55+ Communities
-                      </div>
-                      <div className="text-sm text-slate-600">
-                        80% with 55+ resident, 20% can be younger
-                      </div>
-                    </div>
-                  </div>
                 </div>
               </div>
             </div>
@@ -208,80 +185,54 @@ export default function SoleraAnthemPage() {
             <div className="grid md:grid-cols-3 gap-6">
               <div className="bg-white border border-slate-200 rounded-xl p-6">
                 <div className="bg-teal-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
-                  <Shield className="h-6 w-6 text-teal-600" />
+                  <HomeIcon className="h-6 w-6 text-teal-600" />
                 </div>
-                <h3 className="font-bold text-slate-900 mb-2">
-                  Guard-Gated Security
-                </h3>
+                <h3 className="font-bold text-slate-900 mb-2">Clubhouse</h3>
                 <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• 24/7 manned gate</li>
-                  <li>• Visitor verification</li>
-                  <li>• Community patrol</li>
-                  <li>• Peace of mind</li>
+                  <li>• Pool tables & ping pong</li>
+                  <li>• Game room</li>
+                  <li>• Meeting & event rooms</li>
+                  <li>• Library</li>
                 </ul>
               </div>
               <div className="bg-white border border-slate-200 rounded-xl p-6">
                 <div className="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
                   <Dumbbell className="h-6 w-6 text-blue-600" />
                 </div>
-                <h3 className="font-bold text-slate-900 mb-2">
-                  Clubhouse & Fitness
-                </h3>
+                <h3 className="font-bold text-slate-900 mb-2">Pools & Fitness</h3>
                 <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• Resort-style pool</li>
-                  <li>• Spa & relaxation</li>
-                  <li>• Fitness center</li>
-                  <li>• Meeting rooms</li>
+                  <li>• Heated indoor pool</li>
+                  <li>• Indoor & outdoor spas</li>
+                  <li>• Outdoor pool</li>
+                  <li>• Gym</li>
                 </ul>
               </div>
               <div className="bg-white border border-slate-200 rounded-xl p-6">
                 <div className="bg-green-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
-                  <HomeIcon className="h-6 w-6 text-green-600" />
+                  <CheckCircle className="h-6 w-6 text-green-600" />
                 </div>
-                <h3 className="font-bold text-slate-900 mb-2">
-                  Tennis & Recreation
-                </h3>
+                <h3 className="font-bold text-slate-900 mb-2">Courts</h3>
                 <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• Tennis courts</li>
-                  <li>• Pickleball</li>
-                  <li>• Bocce ball</li>
-                  <li>• Walking paths</li>
+                  <li>• 3 tennis courts</li>
+                  <li>• 4 pickleball courts</li>
                 </ul>
               </div>
             </div>
           </section>
 
-          {/* Henderson Location */}
+          {/* Location */}
           <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Henderson: Crime Data You Can Check
+              Location and Buying Tips
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 border border-slate-200">
                 <div className="flex items-start">
-                  <Shield className="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" />
-                  <div>
-                    <h3 className="font-bold text-slate-900 mb-2">
-                      Top Safety Rankings
-                    </h3>
-                    <p className="text-slate-600 text-sm">
-                      Henderson Police publish a 90-day crime map online within the
-                      cities in America. Double security: Henderson's safety plus
-                      Solera's guard gate.
-                    </p>
-                  </div>
-                </div>
-              </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <div className="flex items-start">
                   <Mountain className="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" />
                   <div>
-                    <h3 className="font-bold text-slate-900 mb-2">
-                      Anthem Master-Planned Community
-                    </h3>
+                    <h3 className="font-bold text-slate-900 mb-2">Inside the Anthem Master Plan</h3>
                     <p className="text-slate-600 text-sm">
-                      Located within the prestigious Anthem master-planned
-                      community. Beautiful mountain views and desert landscapes.
+                      Solera sits in the Anthem area of Henderson, with mountain and valley views.
                     </p>
                   </div>
                 </div>
@@ -290,12 +241,9 @@ export default function SoleraAnthemPage() {
                 <div className="flex items-start">
                   <MapPin className="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" />
                   <div>
-                    <h3 className="font-bold text-slate-900 mb-2">
-                      Near Sun City Anthem
-                    </h3>
+                    <h3 className="font-bold text-slate-900 mb-2">Next to Sun City Anthem</h3>
                     <p className="text-slate-600 text-sm">
-                      Adjacent to Sun City Anthem with access to nearby golf,
-                      dining, and the vibrant Anthem community.
+                      Sun City Anthem and the public Revere Golf Club are close by.
                     </p>
                   </div>
                 </div>
@@ -304,69 +252,23 @@ export default function SoleraAnthemPage() {
                 <div className="flex items-start">
                   <DollarSign className="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" />
                   <div>
-                    <h3 className="font-bold text-slate-900 mb-2">
-                      Lower HOA Than Larger Communities
-                    </h3>
+                    <h3 className="font-bold text-slate-900 mb-2">Check the Dues</h3>
                     <p className="text-slate-600 text-sm">
-                      $170-$210/month—less than Sun City Anthem's $180-$230
-                      because you're not subsidizing massive amenity complexes.
+                      Nevada law (NRS 116.4109) gives you the resale package with the current
+                      dues and 5 days to cancel after you receive it.
                     </p>
                   </div>
                 </div>
               </div>
-            </div>
-          </section>
-
-          {/* Why Choose Solera */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Why Buyers Choose Solera at Anthem
-            </h2>
-            <div className="space-y-4">
-              <div className="flex items-start">
-                <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
-                <div>
-                  <strong className="text-slate-900">
-                    Intimate community where neighbors become friends
-                  </strong>
-                  <p className="text-slate-600 text-sm">
-                    1,200 homes vs. 7,000+—you'll actually know your neighbors
-                  </p>
-                </div>
-              </div>
-              <div className="flex items-start">
-                <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
-                <div>
-                  <strong className="text-slate-900">
-                    All residents 55+—no exceptions
-                  </strong>
-                  <p className="text-slate-600 text-sm">
-                    Consistent community demographic with shared life experiences
-                  </p>
-                </div>
-              </div>
-              <div className="flex items-start">
-                <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
-                <div>
-                  <strong className="text-slate-900">
-                    Guard-gated entry in Henderson
-                  </strong>
-                  <p className="text-slate-600 text-sm">
-                    Double layer of security: Henderson's safety record plus 24/7
-                    guard gate
-                  </p>
-                </div>
-              </div>
-              <div className="flex items-start">
-                <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
-                <div>
-                  <strong className="text-slate-900">
-                    Lower HOA than mega-communities
-                  </strong>
-                  <p className="text-slate-600 text-sm">
-                    Pay for what you use, not massive golf courses and rec centers
-                    you may not need
-                  </p>
+              <div className="bg-white rounded-xl p-6 border border-slate-200">
+                <div className="flex items-start">
+                  <Shield className="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" />
+                  <div>
+                    <h3 className="font-bold text-slate-900 mb-2">Crime Data Is Public</h3>
+                    <p className="text-slate-600 text-sm">
+                      The Henderson Police Department publishes a crime map online.
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>
@@ -393,11 +295,11 @@ export default function SoleraAnthemPage() {
           {/* CTA */}
           <section className="text-center bg-teal-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Experience Intimate 55+ Living
+              See Solera at Anthem
             </h2>
             <p className="text-xl text-teal-100 mb-8">
-              Discover why Solera at Anthem offers the close-knit community
-              experience larger developments can't match. Tour with Dr. Jan Duffy.
+              Tour Solera at Anthem and compare it with Sun City Anthem. Tour
+              with Dr. Jan Duffy.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
               <a
@@ -429,9 +331,9 @@ export default function SoleraAnthemPage() {
               Downsizing from a Larger Home?
             </h2>
             <p className="text-slate-600 text-sm mb-4">
-              Many 55+ buyers sell a larger home first. Dr. Jan Duffy is the hyperlocal specialist
-              for Iron Mountain Ranch in northwest Las Vegas (89131) &mdash; 2,000&ndash;4,500 sq ft
-              homes at a median near $535,000 &mdash; and can coordinate your sale and 55+ purchase
+              Many 55+ buyers sell a larger home first. Dr. Jan Duffy works in Iron Mountain Ranch in northwest Las Vegas (89131), a community of 1,703 homes
+              with 64 sales at an average of $496,700 in the 12 months to November 2026 (Source: Rechat market
+              data, &ldquo;Iron Mountain Ranch&rdquo;) &mdash; and can coordinate your sale and 55+ purchase
               together.
             </p>
             <Link
@@ -443,7 +345,7 @@ export default function SoleraAnthemPage() {
           </div>
         </section>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: August 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <ImrHyperlocalBand topic="55plus" />

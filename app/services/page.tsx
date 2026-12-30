@@ -128,7 +128,7 @@ const buyerTypes = [
   {
     title: "California Relocators",
     href: "/buyers/california-relocator",
-    description: "Moving from CA? Save on state income tax and enjoy 40-60% lower home prices.",
+    description: "Moving from California? Nevada has no state personal income tax. See what Las Vegas homes sell for.",
   },
   {
     title: "First-Time Home Buyers",
@@ -184,10 +184,10 @@ export default function ServicesPage() {
               REALTOR® Services for Iron Mountain Ranch
             </h1>
             <p className="text-xl text-slate-600 mb-8">
-              Hyperlocal real estate services for <strong>Iron Mountain Ranch</strong> and northwest
+              Local real estate services for <strong>Iron Mountain Ranch</strong> and northwest
               Las Vegas from Dr. Jan Duffy, backed by the most trusted name in the
               business—<strong>Homes by Dr. Jan Duffy</strong>. Whether you're buying in
-              one of the 9 villages, selling for top dollar, or relocating to the northwest valley,
+              Iron Mountain Ranch, selling for top dollar, or relocating to the northwest valley,
               you'll receive expert guidance every step of the way.
             </p>
             <div className="flex flex-wrap justify-center gap-6 text-sm">
@@ -371,8 +371,8 @@ export default function ServicesPage() {
               The Iron Mountain Ranch Difference
             </h2>
             <p className="text-lg text-slate-300 text-center max-w-3xl mx-auto mb-8">
-              When you work with Dr. Jan Duffy, you get a hyperlocal Iron Mountain Ranch
-              specialist—village-by-village pricing, northwest Las Vegas comps, and direct
+              When you work with Dr. Jan Duffy, you get an Iron Mountain Ranch
+              specialist—street-by-street sales history, northwest Las Vegas comps, and direct
               representation that puts your goals first.
             </p>
             <div className="grid md:grid-cols-3 gap-6 text-center mb-8">
@@ -392,9 +392,9 @@ export default function ServicesPage() {
             <div className="grid md:grid-cols-3 gap-6">
               <div className="text-center">
                 <Shield className="h-10 w-10 text-blue-400 mx-auto mb-3" />
-                <h3 className="font-bold mb-2">Hyperlocal Focus</h3>
+                <h3 className="font-bold mb-2">Local Focus</h3>
                 <p className="text-slate-400 text-sm">
-                  Village-level Iron Mountain Ranch market knowledge in 89131 &amp; 89143
+                  Street-level Iron Mountain Ranch market knowledge in 89131 &amp; 89143
                 </p>
               </div>
               <div className="text-center">
@@ -507,7 +507,7 @@ export default function ServicesPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="general" />
       <Footer />

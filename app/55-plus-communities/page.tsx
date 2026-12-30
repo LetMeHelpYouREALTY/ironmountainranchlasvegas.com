@@ -76,15 +76,15 @@ const faqSchema = {
       name: "What do HOA fees cover in 55+ communities?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "HOA fees in Las Vegas 55+ communities typically cover access to clubhouses, pools, fitness centers, golf courses, organized activities, landscaping, and exterior maintenance. Fees range from $150-$500/month depending on amenities. Some communities have separate golf memberships.",
+        text: "It depends on the community. Dues usually pay for the clubhouse, pools, fitness rooms, activities and common-area landscaping; some homes also pay a sub-association. Nevada law (NRS 116.4109) gives you the resale package with the current dues and 5 days to cancel after you receive it.",
       },
     },
     {
       "@type": "Question",
-      name: "Are 55+ communities a good investment?",
+      name: "What have homes sold for in Las Vegas 55+ communities lately?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, Las Vegas 55+ communities have shown strong appreciation due to limited supply and growing demand from retiring Baby Boomers. Sun City Summerlin homes have appreciated 40%+ over 5 years. The lifestyle amenities also make properties easier to sell.",
+        text: "In the 12 months from December 2025 to November 2026, average sale prices were $504,400 in Sun City Summerlin (472 sales), $635,700 in Sun City Anthem (339), $421,600 in Solera at Anthem (92) and $380,500 in Sun City Aliante (104). Source: Rechat market data.",
       },
     },
     {
@@ -92,7 +92,7 @@ const faqSchema = {
       name: "Can grandchildren visit or stay in 55+ communities?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, most communities allow guests of any age to visit and stay temporarily (typically 30-90 days per year). However, children cannot be permanent residents. Each community has specific guest policies that Dr. Jan Duffy can explain.",
+        text: "Guests can visit, but each community sets its own rules on how long guests may stay and who may live there. Read the CC&Rs and rules before you buy, and Dr. Jan Duffy can help you find them.",
       },
     },
     {
@@ -100,7 +100,7 @@ const faqSchema = {
       name: "Why do California residents move to Las Vegas 55+ communities?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "California retirees choose Las Vegas for no state income tax, lower property prices (often 50-60% less than California), lower cost of living, warm weather, world-class healthcare, and the ability to get more home and amenities for their money. Many can sell their California home and buy in Las Vegas with cash to spare.",
+        text: "Nevada has no state personal income tax, and the Las Vegas Valley single-family median was $476,000 in November 2026 (Las Vegas REALTORS®). Buyers also mention the weather and the 55+ amenities. Compare your own numbers before you decide.",
       },
     },
   ],
@@ -111,7 +111,7 @@ const localBusinessSchema = {
   "@type": "RealEstateAgent",
   name: "Iron Mountain Ranch | Homes by Dr. Jan Duffy",
   description:
-    "55+ community specialist helping active adults find their perfect Las Vegas retirement home",
+    "Dr. Jan Duffy helps active adults buy and sell in Las Vegas 55+ communities",
   telephone: "(702) 500-1955",
   url: "https://www.ironmountainranchlasvegas.com/55-plus-communities",
   areaServed: {
@@ -129,159 +129,99 @@ const localBusinessSchema = {
   ],
 };
 
+// Sales figures: Rechat market data, 12 months December 2025 to November 2026 (all residential),
+// area named as Rechat lists it. Home counts: each community association, builder or Summerlin.
 const communities = [
   {
     name: "Sun City Summerlin",
     slug: "sun-city-summerlin",
     location: "Summerlin, Las Vegas",
-    ageRequirement: "55+ (at least one resident)",
-    hoaFees: "$155-$195/month",
-    priceRange: "$320,000 - $850,000",
-    homes: "7,700+ homes",
-    amenities: ["3 golf courses", "4 rec centers", "100+ clubs", "Pools"],
-    highlights: [
-      "Nevada's largest 55+ community",
-      "3 championship golf courses",
-      "4 recreation centers with pools",
-      "100+ clubs and activities",
-      "Mountain View Hospital nearby",
-    ],
+    ageRequirement: "55+ age-restricted",
+    avgSale: "$504,400",
+    sales12: "472 sales",
+    homes: "7,781 homes",
+    amenities: ["3 golf courses", "4 community centers", "5 pools", "Clubs"],
     description:
-      "Nevada's largest 55+ community with unparalleled amenities against the backdrop of the Spring Mountains.",
+      "Del Webb's first Las Vegas 55+ community, opened in 1989 on the west side of the valley.",
     color: "amber",
   },
   {
     name: "Sun City Anthem",
     slug: "sun-city-anthem",
     location: "Henderson",
-    ageRequirement: "55+ (at least one resident)",
-    hoaFees: "$180-$230/month",
-    priceRange: "$350,000 - $1,200,000",
-    homes: "7,100+ homes",
-    amenities: ["2 golf courses", "64K sf clubhouse", "80+ clubs", "Pools"],
-    highlights: [
-      "Henderson's premier 55+ community",
-      "2 championship golf courses",
-      "Stunning mountain views",
-      "Henderson location with public crime data online",
-    ],
+    ageRequirement: "55+ age-restricted",
+    avgSale: "$635,700",
+    sales12: "339 sales",
+    homes: "7,144 homes",
+    amenities: ["3 community centers", "5 pools", "300-seat theater", "60+ clubs"],
     description:
-      "Henderson's premier 55+ community with stunning mountain views and championship golf.",
+      "Single-story Del Webb homes in the Anthem area of Henderson, established in 1998.",
     color: "green",
   },
   {
     name: "Sun City Aliante",
     slug: "sun-city-aliante",
     location: "North Las Vegas",
-    ageRequirement: "55+ (at least one resident)",
-    hoaFees: "$140-$175/month",
-    priceRange: "$280,000 - $550,000",
-    homes: "2,800+ homes",
-    amenities: ["Golf course", "Fitness center", "Pools", "Tennis"],
-    highlights: [
-      "Most affordable Sun City option",
-      "18-hole championship golf course",
-      "Brand new Aliante Casino nearby",
-      "Easy freeway access",
-    ],
+    ageRequirement: "55+ age-restricted",
+    avgSale: "$380,500",
+    sales12: "104 sales",
+    homes: "2,028 homes",
+    amenities: ["City-owned golf course", "Community center", "Tennis", "Pickleball"],
     description:
-      "The most affordable Sun City in Las Vegas with full amenities and great value.",
+      "An age-restricted community inside the Aliante master plan on the north edge of the valley.",
     color: "blue",
   },
   {
     name: "Del Webb at Lake Las Vegas",
     slug: "del-webb-lake-las-vegas",
     location: "Henderson (Lake Las Vegas)",
-    ageRequirement: "55+ (at least one resident)",
-    hoaFees: "$200-$280/month",
-    priceRange: "$400,000 - $900,000",
-    homes: "1,800+ homes",
-    amenities: ["Lake access", "Resort pools", "Fitness", "Pickleball"],
-    highlights: [
-      "Lakefront and mountain views",
-      "Resort-style amenities",
-      "Newest construction (2016+)",
-      "Del Webb lifestyle programming",
-    ],
+    ageRequirement: "55+ age-restricted",
+    avgSale: "Ask for recent sales",
+    sales12: "No Rechat area",
+    homes: "~460 homes",
+    amenities: ["10,000 sq ft clubhouse", "Lap & resort pools", "Pickleball", "Bocce"],
     description:
-      "The newest Del Webb community combines modern construction with stunning Lake Las Vegas setting.",
+      "A gated Del Webb community that opened in 2020, with trails overlooking Lake Las Vegas.",
     color: "blue",
   },
   {
     name: "Heritage at Stonebridge",
     slug: "heritage-stonebridge",
     location: "Summerlin",
-    ageRequirement: "55+ (at least one resident)",
-    hoaFees: "$175-$220/month",
-    priceRange: "$400,000 - $750,000",
-    homes: "1,100+ homes",
-    amenities: ["Clubhouse", "Pool & spa", "Fitness", "Social clubs"],
-    highlights: [
-      "Premium Summerlin location",
-      "Guard-gated security",
-      "Intimate community feel",
-      "Near Downtown Summerlin",
-    ],
+    ageRequirement: "55+ age-qualified",
+    avgSale: "Ask for recent sales",
+    sales12: "No Rechat area",
+    homes: "~420 homes",
+    amenities: ["8,000 sq ft clubhouse", "Pool & spa", "Fitness", "Pickleball"],
     description:
-      "A boutique 55+ community offering guard-gated privacy in the heart of Summerlin.",
+      "A gated Lennar neighborhood of single-story homes in the Summerlin village of Stonebridge, opened in 2021.",
     color: "purple",
   },
   {
     name: "Solera at Anthem",
     slug: "solera-anthem",
     location: "Henderson",
-    ageRequirement: "55+ (all residents)",
-    hoaFees: "$170-$210/month",
-    priceRange: "$380,000 - $650,000",
-    homes: "1,200+ homes",
-    amenities: ["Guard-gated", "Clubhouse", "Fitness", "Tennis"],
-    highlights: [
-      "Guard-gated security",
-      "More intimate community size",
-      "Lower HOA than larger communities",
-      "Henderson location",
-    ],
+    ageRequirement: "55+ age-restricted",
+    avgSale: "$421,600",
+    sales12: "92 sales",
+    homes: "Ask for home count",
+    amenities: ["Clubhouse", "Indoor pool", "Tennis", "Pickleball"],
     description:
-      "A more intimate alternative to larger 55+ communities with guard-gated security.",
+      "A smaller Del Webb community next to Sun City Anthem, with one clubhouse and its own association.",
     color: "teal",
   },
   {
     name: "Trilogy at Summerlin",
     slug: "trilogy-summerlin",
     location: "Summerlin",
-    ageRequirement: "55+ (at least one resident)",
-    hoaFees: "$250-$350/month",
-    priceRange: "$500,000 - $1,100,000",
-    homes: "800+ homes",
-    amenities: ["Farm-to-table dining", "Spa", "Fitness", "Resort pool"],
-    highlights: [
-      "Luxury resort-style living",
-      "On-site farm-to-table restaurant",
-      "Spa and wellness center",
-      "Contemporary home designs",
-    ],
+    ageRequirement: "55+ age-qualified",
+    avgSale: "Ask for recent sales",
+    sales12: "No Rechat area",
+    homes: "354 homes",
+    amenities: ["Outlook Club", "Culinary studio", "Resort pool", "Pickleball"],
     description:
-      "Luxury resort-style 55+ living with upscale amenities and contemporary designs.",
+      "A guard-gated Shea Homes community of attached homes near Town Center Drive and Flamingo Road.",
     color: "rose",
-  },
-  {
-    name: "Siena",
-    slug: null, // No dedicated page yet
-    location: "Summerlin",
-    ageRequirement: "55+ (at least one resident)",
-    hoaFees: "$140-$180/month",
-    priceRange: "$280,000 - $550,000",
-    homes: "2,300+ homes",
-    amenities: ["Golf course", "Pools", "Fitness", "Social clubs"],
-    highlights: [
-      "Most affordable Summerlin 55+ option",
-      "18-hole golf course",
-      "Community (1990s)",
-      "Strong sense of community",
-    ],
-    description:
-      "Siena offers the Summerlin lifestyle at more accessible price points.",
-    color: "slate",
   },
 ];
 
@@ -302,25 +242,25 @@ const lifestyleBenefits = [
     icon: Calendar,
     title: "Active Social Calendar",
     description:
-      "100+ clubs, organized travel, classes, events, and built-in community of like-minded neighbors.",
+      "Clubs, classes and events run by each community association.",
   },
   {
     icon: Shield,
-    title: "Gated Security",
+    title: "Gated Entries",
     description:
-      "Many communities offer guard-gated entries for added peace of mind and privacy.",
+      "Some communities have gated entries. Ask how each gate is staffed or monitored.",
   },
   {
     icon: DollarSign,
     title: "Nevada Tax Advantages",
     description:
-      "No state income tax means more money in your pocket. Social Security, pensions, and investments tax-free.",
+      "Nevada has no state personal income tax. Federal taxes still apply.",
   },
   {
     icon: Sun,
-    title: "300+ Days of Sunshine",
+    title: "Desert Climate",
     description:
-      "Perfect weather for golf, hiking, and outdoor activities year-round.",
+      "Mild winters for golf, hiking and outdoor activities.",
   },
 ];
 
@@ -392,32 +332,36 @@ export default function FiftyFiveCommunitiesPage() {
           {/* Quick Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Las Vegas 55+ Market Overview | January 2026
+              Las Vegas 55+ Home Sales, 12 Months to November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-amber-400 mb-1">
-                  25,000+
+                  $504,400
                 </div>
-                <div className="text-slate-300 text-sm">55+ Homes Available</div>
+                <div className="text-slate-300 text-sm">Sun City Summerlin average</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400 mb-1">
-                  $280K-$1.2M
+                  $635,700
                 </div>
-                <div className="text-slate-300 text-sm">Price Range</div>
+                <div className="text-slate-300 text-sm">Sun City Anthem average</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">$140-$350</div>
-                <div className="text-slate-300 text-sm">Monthly HOA Range</div>
+                <div className="text-3xl font-bold mb-1">$421,600</div>
+                <div className="text-slate-300 text-sm">Solera at Anthem average</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400 mb-1">
-                  +5.8%
+                  $380,500
                 </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-slate-300 text-sm">Sun City Aliante average</div>
               </div>
             </div>
+            <p className="text-center text-slate-400 text-xs mt-6">
+              Average sale price, December 2025&ndash;November 2026, all residential. Source: Rechat market data,
+              each area as Rechat names it.
+            </p>
           </section>
 
           {/* California Relocator Section */}
@@ -432,8 +376,8 @@ export default function FiftyFiveCommunitiesPage() {
                   <p className="text-lg text-slate-700 mb-4">
                     Many of our 55+ buyers are relocating from California—and for
                     good reason. <strong>Enjoy more home for your money</strong>{" "}
-                    with no state income tax, lower property taxes, and a cost of
-                    living that stretches your retirement dollars further.
+                    with no state personal income tax. Compare your own costs before
+                    you decide.
                   </p>
                   <div className="grid md:grid-cols-3 gap-4 mb-4">
                     <div className="bg-white rounded-lg p-4 text-center">
@@ -444,24 +388,24 @@ export default function FiftyFiveCommunitiesPage() {
                     </div>
                     <div className="bg-white rounded-lg p-4 text-center">
                       <div className="text-2xl font-bold text-green-600">
-                        50-60%
+                        $476,000
                       </div>
                       <div className="text-sm text-slate-600">
-                        Less Than CA Prices
+                        Valley single-family median, Nov 2026 (Las Vegas REALTORS®)
                       </div>
                     </div>
                     <div className="bg-white rounded-lg p-4 text-center">
                       <div className="text-2xl font-bold text-green-600">
-                        45 min
+                        $541,287
                       </div>
                       <div className="text-sm text-slate-600">
-                        Flight to See Family
+                        2026 FHA loan limit, Clark County
                       </div>
                     </div>
                   </div>
                   <p className="text-slate-600 italic">
-                    Sell your California home, buy a larger home in Las Vegas
-                    with cash to spare, and enjoy your retirement tax-free.
+                    Dr. Jan Duffy can coordinate the sale of your California home
+                    with your Las Vegas purchase.
                   </p>
                 </div>
               </div>
@@ -567,18 +511,18 @@ export default function FiftyFiveCommunitiesPage() {
                     <div className="grid grid-cols-2 gap-4 mb-4">
                       <div>
                         <div className="text-xs text-slate-500 uppercase tracking-wide mb-1">
-                          Starting Price
+                          Average Sale (12 mo)
                         </div>
                         <div className="font-bold text-slate-900">
-                          {community.priceRange.split(" - ")[0]}+
+                          {community.avgSale}
                         </div>
                       </div>
                       <div>
                         <div className="text-xs text-slate-500 uppercase tracking-wide mb-1">
-                          HOA Fees
+                          Homes Sold (12 mo)
                         </div>
                         <div className="font-bold text-slate-900">
-                          {community.hoaFees}
+                          {community.sales12}
                         </div>
                       </div>
                       <div>
@@ -597,23 +541,6 @@ export default function FiftyFiveCommunitiesPage() {
                           {community.homes}
                         </div>
                       </div>
-                    </div>
-
-                    <div className="border-t border-slate-100 pt-4">
-                      <div className="text-xs text-slate-500 uppercase tracking-wide mb-2">
-                        Highlights
-                      </div>
-                      <ul className="space-y-1 mb-4">
-                        {community.highlights.slice(0, 3).map((highlight) => (
-                          <li
-                            key={highlight}
-                            className="flex items-start text-sm text-slate-600"
-                          >
-                            <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                            {highlight}
-                          </li>
-                        ))}
-                      </ul>
                     </div>
 
                     {community.slug ? (
@@ -666,7 +593,7 @@ export default function FiftyFiveCommunitiesPage() {
                   Social & Activities
                 </h3>
                 <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• 100+ clubs in larger communities</li>
+                  <li>• Clubs run by each association</li>
                   <li>• Organized travel groups</li>
                   <li>• Classes (art, dance, computers)</li>
                   <li>• Card rooms & game nights</li>
@@ -678,14 +605,13 @@ export default function FiftyFiveCommunitiesPage() {
                   <Shield className="h-6 w-6 text-purple-600" />
                 </div>
                 <h3 className="font-bold text-slate-900 mb-2">
-                  Convenience & Security
+                  Convenience
                 </h3>
                 <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• Guard-gated entries (many)</li>
-                  <li>• Exterior maintenance included</li>
+                  <li>• Gated entries (some communities)</li>
+                  <li>• Common-area landscaping</li>
                   <li>• On-site restaurants (select)</li>
                   <li>• Healthcare facilities nearby</li>
-                  <li>• Concierge services (luxury)</li>
                 </ul>
               </div>
             </div>
@@ -748,10 +674,10 @@ export default function FiftyFiveCommunitiesPage() {
                   What do HOA fees cover in 55+ communities?
                 </h3>
                 <p className="text-slate-600">
-                  HOA fees typically cover access to clubhouses, pools, fitness
-                  centers, golf courses, organized activities, landscaping, and
-                  exterior maintenance. Fees range from $140-$350/month depending
-                  on amenities. Some communities have separate golf memberships.
+                  It depends on the community. Dues usually pay for the clubhouse,
+                  pools, fitness rooms, activities and common-area landscaping.
+                  Nevada law (NRS 116.4109) gives you the resale package with the
+                  current dues and 5 days to cancel after you receive it.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -760,11 +686,10 @@ export default function FiftyFiveCommunitiesPage() {
                   Why do California residents choose Las Vegas 55+ communities?
                 </h3>
                 <p className="text-slate-600">
-                  California retirees love Las Vegas for no state income tax,
-                  lower property prices (50-60% less), lower cost of living, warm
-                  weather, world-class healthcare, and the ability to get more
-                  home and amenities for their money. Many sell their California
-                  home and buy in Las Vegas with cash to spare.
+                  Nevada has no state personal income tax, and the Las Vegas
+                  Valley single-family median was $476,000 in November 2026
+                  (Las Vegas REALTORS&reg;). Buyers also mention the weather and
+                  the 55+ amenities. Compare your own numbers before you decide.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -891,9 +816,9 @@ export default function FiftyFiveCommunitiesPage() {
               Downsizing from a Larger Home?
             </h2>
             <p className="text-slate-600 text-sm mb-4">
-              Many 55+ buyers sell a larger home first. Dr. Jan Duffy is the hyperlocal specialist
-              for Iron Mountain Ranch in northwest Las Vegas (89131) &mdash; 2,000&ndash;4,500 sq ft
-              homes at a median near $535,000 &mdash; and can coordinate your sale and 55+ purchase
+              Many 55+ buyers sell a larger home first. Dr. Jan Duffy works in Iron Mountain Ranch in northwest Las Vegas (89131), a community of 1,703 homes
+              with 64 sales at an average of $496,700 in the 12 months to November 2026 (Source: Rechat market
+              data, &ldquo;Iron Mountain Ranch&rdquo;) &mdash; and can coordinate your sale and 55+ purchase
               together.
             </p>
             <Link
@@ -905,7 +830,7 @@ export default function FiftyFiveCommunitiesPage() {
           </div>
         </section>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: August 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <ImrHyperlocalBand topic="55plus" />

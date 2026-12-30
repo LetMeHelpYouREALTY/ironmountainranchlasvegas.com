@@ -18,38 +18,37 @@ export interface GBPPost {
 // Template posts - Rotate these weekly
 export const gbpPostTemplates: GBPPost[] = [
   {
-    id: "market-update-jan-2026",
+    id: "market-update-nov-2026",
     type: "update",
-    title: "Las Vegas Real Estate Market Update - January 2026",
-    content: `The Las Vegas housing market remains strong heading into 2026! Here's what buyers and sellers need to know:
+    title: "Las Vegas Real Estate Market Update - November 2026",
+    content: `Las Vegas Valley, November 2026 (Las Vegas REALTORS®):
 
-📊 Median home price: $450,000 (+4.2% YoY)
-🏠 Active listings: 4,850 homes
-⏱️ Average days on market: 28 days
-📈 Inventory: 2.1 months (seller's market)
+📊 Single-family median: $476,000 (down 2.7% from a year earlier)
+🏢 Condo/townhome median: $263,500 (down 13.3%)
+🏠 7,753 single-family homes listed without offers (up 10.2%)
+📈 Nearly 7 months of supply (5 a year ago)
 
-Whether you're buying your first home in Henderson, selling in Summerlin, or looking at 55+ communities like Sun City, now is a great time to make your move.
+In Iron Mountain Ranch, Rechat market data shows 64 sales at an average of $496,700 from December 2025 through November 2026.
 
 Call Dr. Jan Duffy at (702) 500-1955 for a free market analysis of your home or neighborhood.`,
     cta: {
       text: "Get Free Market Analysis",
       url: "https://www.ironmountainranchlasvegas.com/home-valuation",
     },
-    publishDate: "2026-01-20",
+    publishDate: "2026-12-26",
     keywords: ["Las Vegas real estate", "Henderson homes", "Summerlin", "55+ communities", "market update"],
   },
   {
     id: "california-relocation",
     type: "update",
     title: "California Buyers: Your Home Equity Goes Further in Las Vegas",
-    content: `Thinking about relocating from California to Las Vegas? Here's why 37% of Las Vegas home buyers come from CA:
+    content: `Thinking about relocating from California to Las Vegas?
 
-✅ 0% state income tax (save thousands annually)
-✅ 40-60% lower home prices vs. comparable CA properties
-✅ Named public school campuses, better affordability
-✅ 4-hour drive to LA, easy flights everywhere
+✅ Nevada has no state income tax
+✅ Las Vegas Valley single-family median: $476,000 (November 2026, Las Vegas REALTORS®)
+✅ Flights from Harry Reid International Airport
 
-A $1.2M California home could buy you a luxury property in Summerlin or The Ridges. Dr. Jan Duffy specializes in California-to-Nevada relocations and can help you maximize your equity.
+Dr. Jan Duffy specializes in California-to-Nevada relocations and can help you maximize your equity.
 
 Call (702) 500-1955 for a free California equity comparison.`,
     cta: {
@@ -65,7 +64,7 @@ Call (702) 500-1955 for a free California equity comparison.`,
     title: "55+ Active Adult Communities in Las Vegas - Your Options",
     content: `Looking for 55+ living in the Las Vegas Valley? Here are the top communities:
 
-🏌️ Sun City Summerlin - Nevada's largest 55+ community (7,700+ homes, 3 golf courses)
+🏌️ Sun City Summerlin - age-restricted community with golf courses and recreation centers
 🌄 Sun City Anthem - Henderson location with mountain views
 🌊 Del Webb Lake Las Vegas - Resort-style lakefront living
 ⛳ Solera at Anthem - Boutique community feel
@@ -88,15 +87,14 @@ Schedule a community tour: (702) 500-1955`,
 
 💰 FHA loans: Only 3.5% down required
 🎖️ VA loans: 0% down for veterans
-🏠 Nevada Housing Division: Down payment assistance up to 5%
-🏗️ Builder incentives: Many offering closing cost credits
+🏠 Nevada Housing Division: down payment assistance programs (ask about current terms)
 
 Dr. Jan Duffy guides first-time buyers through every step—from pre-approval to keys. Free consultation, no pressure.
 
 Popular first-time buyer neighborhoods:
-- North Las Vegas (median $385K)
-- Mountains Edge (median $475K)
-- Centennial Hills (median $495K)
+- North Las Vegas (median $408,000, November 2026, Rechat)
+- Mountains Edge (median $482,450, November 2026, Rechat)
+- Centennial Hills (median $470,000, November 2026, Rechat)
 
 Call (702) 500-1955 to start your homeownership journey.`,
     cta: {
@@ -118,10 +116,9 @@ Call (702) 500-1955 to start your homeownership journey.`,
 4️⃣ Address minor repairs before listing
 5️⃣ Work with an agent who knows your neighborhood
 
-Current seller stats:
-📈 +4.2% appreciation YoY
-⏱️ 28 days average time to sell
-💰 98.5% list-to-sale ratio
+Las Vegas Valley, November 2026 (Las Vegas REALTORS®):
+⏱️ 69.2% of homes sold went under contract within 60 days
+📈 Nearly 7 months of single-family supply
 
 Get a free home valuation from Dr. Jan Duffy: (702) 500-1955`,
     cta: {
@@ -137,16 +134,15 @@ Get a free home valuation from Dr. Jan Duffy: (702) 500-1955`,
     title: "Luxury Living in Las Vegas: The Ridges, MacDonald Highlands & More",
     content: `Las Vegas luxury real estate offers world-class living at Nevada prices:
 
-🏔️ The Ridges, Summerlin - Guard-gated, custom estates from $2M+
+🏔️ The Ridges, Summerlin - Guard-gated custom estates (56 sales, $3.34M average, Dec 2025 – Nov 2026, Rechat)
 ⛰️ MacDonald Highlands - Henderson hillside luxury with Strip views
 🌆 Strip High-Rises - Waldorf, Veer, Panorama condos
-🌳 Southern Highlands - Golf course living from $800K+
+🌳 Southern Highlands - Golf course community
 
 Why luxury buyers choose Las Vegas:
 ✅ No state income tax
 ✅ Privacy and discretion
 ✅ World-class dining, entertainment, golf
-✅ 40-60% lower than comparable CA/NY properties
 
 Confidential luxury home search: (702) 500-1955`,
     cta: {

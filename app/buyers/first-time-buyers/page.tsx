@@ -44,7 +44,7 @@ const faqSchema = {
       name: "How much down payment do I need for my first home in Las Vegas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Down payment requirements vary by loan type: FHA loans require 3.5% down, conventional loans can be as low as 3%, VA loans require 0% down for eligible veterans, and Nevada down payment assistance programs can provide up to $15,000 for qualified buyers.",
+        text: "Down payment requirements vary by loan type: FHA loans require 3.5% down, conventional loans can be as low as 3%, VA loans require 0% down for eligible veterans, and Nevada has down payment assistance programs for qualified buyers; ask a lender for current amounts and rules.",
       },
     },
     {
@@ -52,7 +52,7 @@ const faqSchema = {
       name: "What is the FHA loan limit in Las Vegas for 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The 2026 FHA loan limit for Las Vegas (Clark County) is $498,257 for a single-family home. This allows first-time buyers to purchase homes up to approximately $515,000 with 3.5% down.",
+        text: "The 2026 FHA loan limit for Clark County is $541,287 for a single-family home. With 3.5% down, that covers a purchase price of up to about $560,000, before any upfront mortgage insurance is added to the loan.",
       },
     },
     {
@@ -60,7 +60,7 @@ const faqSchema = {
       name: "What neighborhoods are best for first-time buyers in Las Vegas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Top neighborhoods for first-time buyers include North Las Vegas ($350K-$450K), Mountains Edge ($380K-$480K), and Centennial Hills ($398K median). These areas offer new construction options, nearby public schools, and strong appreciation potential.",
+        text: "Buyers often compare North Las Vegas ($408,000 median), Mountain's Edge ($482,450) and Centennial Hills ($470,000), all November 2026 medians for all residential sales (Source: Rechat market data). Compare square footage, lot size, parks, commute times and nearby school names (check zoning with CCSD).",
       },
     },
     {
@@ -68,7 +68,7 @@ const faqSchema = {
       name: "Are there builder incentives for first-time buyers?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes! Las Vegas builders currently offer significant incentives: closing cost credits up to 6%, rate buydowns as low as 4.99%, and upgrade packages worth $15K-$50K. These incentives can make new construction more affordable than resale homes.",
+        text: "Many builders offer incentives such as closing cost credits, rate buydowns or design-center credits. Offers change often and differ by builder and lender, so get each offer in writing and compare the total cost with a resale home.",
       },
     },
   ],
@@ -134,7 +134,7 @@ export default function FirstTimeBuyersPage() {
                   Only 3.5% down with credit scores as low as 580
                 </p>
                 <div className="text-xs text-slate-500">
-                  2026 Limit: $498,257
+                  2026 Clark County limit: $541,287
                 </div>
               </div>
               <div className="bg-white border border-slate-200 rounded-xl p-6 text-center">
@@ -167,7 +167,7 @@ export default function FirstTimeBuyersPage() {
                 </div>
                 <h3 className="font-bold text-slate-900 mb-2">Down Payment Help</h3>
                 <p className="text-sm text-slate-600 mb-3">
-                  Nevada programs offer up to $15,000 in assistance
+                  Nevada has assistance programs; ask a lender for current amounts
                 </p>
                 <div className="text-xs text-slate-500">
                   Income limits apply
@@ -185,17 +185,16 @@ export default function FirstTimeBuyersPage() {
               <div className="bg-white rounded-xl p-6 border border-slate-200">
                 <div className="flex items-center justify-between mb-4">
                   <h3 className="font-bold text-lg text-slate-900">North Las Vegas</h3>
-                  <span className="bg-green-100 text-green-700 px-2 py-1 rounded text-xs font-semibold">Best Value</span>
+                  <span className="bg-green-100 text-green-700 px-2 py-1 rounded text-xs font-semibold">Nov 2026 Median</span>
                 </div>
-                <div className="text-2xl font-bold text-blue-600 mb-2">$350K - $450K</div>
+                <div className="text-2xl font-bold text-blue-600 mb-2">$408,000</div>
                 <p className="text-slate-600 text-sm mb-4">
-                  Most affordable new construction in the valley. Growing rapidly with new schools,
-                  shopping, and infrastructure investments.
+                  City north of downtown Las Vegas with resale homes and new construction.
                 </p>
                 <ul className="text-sm space-y-1 text-slate-700">
                   <li className="flex items-center">
                     <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                    New construction from $350K
+                    New construction and resale
                   </li>
                   <li className="flex items-center">
                     <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
@@ -203,7 +202,7 @@ export default function FirstTimeBuyersPage() {
                   </li>
                   <li className="flex items-center">
                     <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                    Strong appreciation
+                    133 sales in November 2026
                   </li>
                 </ul>
                 <Link
@@ -217,12 +216,11 @@ export default function FirstTimeBuyersPage() {
               <div className="bg-white rounded-xl p-6 border border-slate-200">
                 <div className="flex items-center justify-between mb-4">
                   <h3 className="font-bold text-lg text-slate-900">Mountains Edge</h3>
-                  <span className="bg-blue-100 text-blue-700 px-2 py-1 rounded text-xs font-semibold">Great Parks</span>
+                  <span className="bg-blue-100 text-blue-700 px-2 py-1 rounded text-xs font-semibold">Nov 2026 Median</span>
                 </div>
-                <div className="text-2xl font-bold text-blue-600 mb-2">$380K - $480K</div>
+                <div className="text-2xl font-bold text-blue-600 mb-2">$482,450</div>
                 <p className="text-slate-600 text-sm mb-4">
-                  Southwest Las Vegas with the valley's largest park. Great community feel,
-                  mountain views, and easy freeway access.
+                  Southwest Las Vegas master plan with Exploration Peak Park and mountain views.
                 </p>
                 <ul className="text-sm space-y-1 text-slate-700">
                   <li className="flex items-center">
@@ -249,17 +247,17 @@ export default function FirstTimeBuyersPage() {
               <div className="bg-white rounded-xl p-6 border border-slate-200">
                 <div className="flex items-center justify-between mb-4">
                   <h3 className="font-bold text-lg text-slate-900">Centennial Hills</h3>
-                  <span className="bg-purple-100 text-purple-700 px-2 py-1 rounded text-xs font-semibold">Nearby Public Schools</span>
+                  <span className="bg-purple-100 text-purple-700 px-2 py-1 rounded text-xs font-semibold">Nov 2026 Median</span>
                 </div>
-                <div className="text-2xl font-bold text-blue-600 mb-2">$398K Median</div>
+                <div className="text-2xl font-bold text-blue-600 mb-2">$470,000</div>
                 <p className="text-slate-600 text-sm mb-4">
-                  Northwest Las Vegas near Centennial Hills Hospital. Nearby public schools,
-                  family parks, and Red Rock Canyon proximity.
+                  Northwest Las Vegas near Centennial Hills Hospital and Centennial Hills Park.
+                  Check school zoning with CCSD.
                 </p>
                 <ul className="text-sm space-y-1 text-slate-700">
                   <li className="flex items-center">
                     <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                    Nearby public schools
+                    Centennial Hills Park
                   </li>
                   <li className="flex items-center">
                     <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
@@ -278,6 +276,9 @@ export default function FirstTimeBuyersPage() {
                 </Link>
               </div>
             </div>
+            <p className="text-center text-xs text-slate-500 mt-4">
+              Median sale price, all residential, November 2026. Source: Rechat market data, each area as Rechat names it.
+            </p>
           </section>
 
           {/* Builder Incentives */}
@@ -287,29 +288,29 @@ export default function FirstTimeBuyersPage() {
               <h2 className="text-3xl font-bold">New Construction Incentives</h2>
             </div>
             <p className="text-center text-green-100 mb-8 max-w-2xl mx-auto">
-              Las Vegas builders are offering incredible incentives that can make new homes more
-              affordable than resale properties. These incentives are available NOW:
+              Many Las Vegas builders offer incentives on new homes. Offers change often, so get each
+              one in writing. Common types include:
             </p>
             <div className="grid md:grid-cols-3 gap-6 mb-8">
               <div className="bg-white/10 rounded-xl p-6 text-center">
-                <div className="text-4xl font-bold mb-2">6%</div>
+                <div className="text-2xl font-bold mb-2">Closing Costs</div>
                 <div className="text-green-100">Closing Cost Credits</div>
                 <p className="text-sm text-green-200 mt-2">
-                  Thousands toward your closing costs
+                  Credits toward your closing costs, often with the builder&apos;s lender
                 </p>
               </div>
               <div className="bg-white/10 rounded-xl p-6 text-center">
-                <div className="text-4xl font-bold mb-2">4.99%</div>
-                <div className="text-green-100">Rate Buydowns</div>
+                <div className="text-2xl font-bold mb-2">Rate Buydowns</div>
+                <div className="text-green-100">Lower Starting Rate</div>
                 <p className="text-sm text-green-200 mt-2">
-                  Below-market interest rates
+                  Compare with the Freddie Mac average: 7.21% the week of Dec 24, 2026
                 </p>
               </div>
               <div className="bg-white/10 rounded-xl p-6 text-center">
-                <div className="text-4xl font-bold mb-2">$50K</div>
-                <div className="text-green-100">Free Upgrades</div>
+                <div className="text-2xl font-bold mb-2">Upgrades</div>
+                <div className="text-green-100">Design-Center Credits</div>
                 <p className="text-sm text-green-200 mt-2">
-                  Design center credits included
+                  Amounts vary by builder and home
                 </p>
               </div>
             </div>
@@ -332,30 +333,28 @@ export default function FirstTimeBuyersPage() {
               <div className="bg-red-50 border border-red-200 rounded-xl p-6">
                 <h3 className="font-bold text-lg text-red-900 mb-4 flex items-center">
                   <HomeIcon className="h-5 w-5 mr-2" />
-                  Renting: $1,800/month
+                  Renting
                 </h3>
                 <ul className="space-y-2 text-red-800">
                   <li>• No equity building</li>
                   <li>• Rent increases each year</li>
                   <li>• No tax benefits</li>
                   <li>• Landlord controls your living situation</li>
-                  <li>• After 5 years: $108,000 spent, $0 equity</li>
                 </ul>
               </div>
               <div className="bg-green-50 border border-green-200 rounded-xl p-6">
                 <h3 className="font-bold text-lg text-green-900 mb-4 flex items-center">
                   <Key className="h-5 w-5 mr-2" />
-                  Buying: $1,900/month*
+                  Buying
                 </h3>
                 <ul className="space-y-2 text-green-800">
-                  <li>• Building $600+/month in equity</li>
+                  <li>• Each payment builds equity</li>
                   <li>• Payment stays mostly fixed</li>
                   <li>• Mortgage interest tax deduction</li>
                   <li>• Freedom to customize your home</li>
-                  <li>• After 5 years: $36,000+ equity built</li>
                 </ul>
                 <p className="text-xs text-green-600 mt-3">
-                  *Based on $400K home with 3.5% down, 6.5% rate
+                  Ask a lender for a payment estimate at today&apos;s rate.
                 </p>
               </div>
             </div>
@@ -442,8 +441,8 @@ export default function FirstTimeBuyersPage() {
                 </h3>
                 <p className="text-slate-600">
                   Down payment requirements vary: FHA loans require 3.5%, conventional can be as low as
-                  3%, VA loans require 0% for eligible veterans. Nevada assistance programs can provide
-                  up to $15,000 for qualified buyers.
+                  3%, VA loans require 0% for eligible veterans. Nevada has assistance programs for
+                  qualified buyers; ask a lender for current amounts.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -527,7 +526,7 @@ export default function FirstTimeBuyersPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="buy" />
       <Footer />

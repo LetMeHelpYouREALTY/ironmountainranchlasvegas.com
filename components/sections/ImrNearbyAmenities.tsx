@@ -40,8 +40,8 @@ export default function ImrNearbyAmenities({
         Visit our northwest office on N Decatur Blvd
       </h2>
       <p className="text-lg text-slate-600 mb-8 max-w-3xl">
-        Suite B at 7960 N Decatur Blvd — about {place.driveMinutesFromImr} minutes from Iron
-        Mountain Ranch, in the Decatur &amp; Grand Teton retail corridor.
+        Suite B at 7960 N Decatur Blvd, east of Iron Mountain Ranch in the Decatur &amp; Grand
+        Teton retail corridor.
       </p>
 
       <div className="relative w-full overflow-hidden border border-slate-200 bg-slate-100 aspect-[21/9] min-h-[240px] max-h-[420px]">

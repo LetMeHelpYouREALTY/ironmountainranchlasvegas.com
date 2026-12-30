@@ -1,44 +1,69 @@
 import Navbar from "@/components/layouts/Navbar";
 import Footer from "@/components/layouts/Footer";
 import Link from "next/link";
-import { TrendingUp, TrendingDown, Home, Calendar, DollarSign, BarChart, Phone } from "lucide-react";
+import { TrendingUp, TrendingDown, Home, DollarSign, Phone } from "lucide-react";
 import type { Metadata } from "next";
 import ImrHyperlocalBand from "@/components/sections/ImrHyperlocalBand";
 import PageHeroImage from "@/components/sections/PageHeroImage";
 
+import { marketStats } from "@/lib/site-config";
+import { AREA_MARKET, AREA_MARKET_PULLED } from "@/lib/area-market";
+
 export const metadata: Metadata = {
   alternates: { canonical: "/market-report" },
-  title: "Iron Mountain Ranch & Las Vegas Market Report 2026 | Homes by Dr. Jan Duffy",
+  title: "Iron Mountain Ranch & Las Vegas Market Report, November 2026 | Homes by Dr. Jan Duffy",
   description:
-    "Iron Mountain Ranch and Las Vegas real estate market statistics for 2026. Median prices, days on market, inventory for 89131 and the Las Vegas Valley — Homes by Dr. Jan Duffy.",
+    "Iron Mountain Ranch home sales month by month (Rechat market data, Dec 2025 – Nov 2026) and the Las Vegas Valley November 2026 figures from Las Vegas REALTORS®.",
   keywords: [
     "Iron Mountain Ranch market report",
-    "Iron Mountain Ranch home prices 2026",
+    "Iron Mountain Ranch home prices",
     "89131 real estate market",
-    "Las Vegas real estate market",
+    "Las Vegas real estate market November 2026",
     "Nevada housing market",
-    "Iron Mountain Ranch market report",
   ],
 };
+
+// Iron Mountain Ranch, Rechat market data ("Iron Mountain Ranch, Las Vegas Valley, Nevada",
+// all residential). Pulled December 26, 2026. Newest month first.
+const IMR_MONTHS = [
+  { month: "Nov 2026", sold: 3, median: "$474,900", dom: 74, active: 26 },
+  { month: "Oct 2026", sold: 4, median: "$503,500", dom: 23, active: 25 },
+  { month: "Sep 2026", sold: 5, median: "$565,000", dom: 6, active: 28 },
+  { month: "Aug 2026", sold: 8, median: "$454,500", dom: 36, active: 25 },
+  { month: "Jul 2026", sold: 5, median: "$515,000", dom: 36, active: 21 },
+  { month: "Jun 2026", sold: 5, median: "$410,000", dom: 10, active: 26 },
+  { month: "May 2026", sold: 5, median: "$466,000", dom: 14, active: 27 },
+  { month: "Apr 2026", sold: 4, median: "$415,000", dom: 2, active: 23 },
+  { month: "Mar 2026", sold: 6, median: "$432,500", dom: 9, active: 22 },
+  { month: "Feb 2026", sold: 4, median: "$410,000", dom: 9, active: 17 },
+  { month: "Jan 2026", sold: 7, median: "$417,500", dom: 175, active: 19 },
+  { month: "Dec 2025", sold: 8, median: "$451,000", dom: 76, active: 20 },
+];
+
+const AREA_ROWS = ["centennial-hills", "skye-canyon", "north-las-vegas", "summerlin", "henderson", "southern-highlands"];
 
 // Report Schema
 const reportSchema = {
   "@context": "https://schema.org",
   "@type": "Report",
-  name: "Las Vegas Real Estate Market Report - January 2026",
+  name: "Iron Mountain Ranch & Las Vegas Real Estate Market Report - November 2026",
   author: {
     "@type": "RealEstateAgent",
     name: "Dr. Jan Duffy",
     worksFor: "Homes by Dr. Jan Duffy",
   },
   datePublished: "2026-01-23",
+  dateModified: "2026-12-26",
   about: {
     "@type": "Place",
-    name: "Las Vegas, Nevada",
+    name: "Iron Mountain Ranch, Las Vegas, Nevada",
   },
 };
 
 export default function MarketReportPage() {
+  const imr = marketStats.ironMountainRanch;
+  const lv = marketStats.lasVegas;
+  const rate = marketStats.mortgage;
   return (
     <>
       <script
@@ -51,168 +76,182 @@ export default function MarketReportPage() {
           {/* Hero Section */}
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-block bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
-              Iron Mountain Ranch Market Intelligence
+              Updated {marketStats.lastUpdated}
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
               Iron Mountain Ranch &amp; Las Vegas Market Report
             </h1>
             <p className="text-xl text-slate-600">
-              Expert analysis from{" "}
-              <strong>Iron Mountain Ranch | Homes by Dr. Jan Duffy</strong> — hyperlocal focus
-              on Iron Mountain Ranch and northwest Las Vegas (89131 &amp; 89143)
+              Month-by-month Iron Mountain Ranch sales and the latest Las Vegas Valley figures, from{" "}
+              <strong>Iron Mountain Ranch | Homes by Dr. Jan Duffy</strong>.
             </p>
           </div>
 
           <PageHeroImage pathname="/market-report" />
 
-          {/* Iron Mountain Ranch Snapshot */}
-          <section className="mb-16 bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
+          {/* Iron Mountain Ranch 12-month summary */}
+          <section className="mb-10 bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Iron Mountain Ranch Snapshot | August 2026
+              Iron Mountain Ranch | December 2025 – November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
               <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold mb-2">$535,000</div>
-                <div className="text-blue-100 text-sm">Median List Price</div>
+                <div className="text-3xl md:text-4xl font-bold mb-2">{imr.homesSold12mo}</div>
+                <div className="text-blue-100 text-sm">Homes Sold</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold mb-2">27</div>
-                <div className="text-blue-100 text-sm">Median Days on Market</div>
+                <div className="text-3xl md:text-4xl font-bold mb-2">{imr.avgSalePriceFormatted}</div>
+                <div className="text-blue-100 text-sm">Average Sale Price</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold mb-2">~28</div>
-                <div className="text-blue-100 text-sm">Active Listings</div>
+                <div className="text-3xl md:text-4xl font-bold mb-2">{imr.avgDaysOnMarket12mo}</div>
+                <div className="text-blue-100 text-sm">Average Days on Market</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold mb-2">$235</div>
-                <div className="text-blue-100 text-sm">Price per Sq Ft</div>
+                <div className="text-3xl md:text-4xl font-bold mb-2">${imr.avgPricePerSqFt12mo}</div>
+                <div className="text-blue-100 text-sm">Average Price per Sq Ft</div>
               </div>
             </div>
-            <div className="text-center mt-8">
+            <p className="text-center text-blue-100 text-xs mt-6">
+              {imr.sourceLine}. Averages: total sales volume ({imr.totalVolume12moFormatted}) divided
+              by homes sold; days and price per square foot weighted by monthly sales.
+            </p>
+          </section>
+
+          {/* Monthly table */}
+          <section className="mb-16 max-w-4xl mx-auto">
+            <h2 className="text-2xl font-bold text-slate-900 mb-4 text-center">
+              Iron Mountain Ranch Month by Month
+            </h2>
+            <p className="text-slate-600 text-center mb-6">
+              With three to eight sales a month, one unusual sale moves the median a lot. Read the
+              12-month figures above for the overall picture.
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full bg-white border border-slate-200 rounded-lg text-sm">
+                <thead className="bg-slate-50">
+                  <tr>
+                    <th className="px-4 py-3 text-left font-semibold text-slate-900">Month</th>
+                    <th className="px-4 py-3 text-right font-semibold text-slate-900">Homes sold</th>
+                    <th className="px-4 py-3 text-right font-semibold text-slate-900">Median sale price</th>
+                    <th className="px-4 py-3 text-right font-semibold text-slate-900">Days on market</th>
+                    <th className="px-4 py-3 text-right font-semibold text-slate-900">Listed for sale</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-200">
+                  {IMR_MONTHS.map((m) => (
+                    <tr key={m.month}>
+                      <td className="px-4 py-2">{m.month}</td>
+                      <td className="px-4 py-2 text-right">{m.sold}</td>
+                      <td className="px-4 py-2 text-right">{m.median}</td>
+                      <td className="px-4 py-2 text-right">{m.dom}</td>
+                      <td className="px-4 py-2 text-right">{m.active}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-xs text-slate-500 mt-2">
+              Source: Rechat market data, Iron Mountain Ranch, Las Vegas Valley, Nevada (all
+              residential), pulled {AREA_MARKET_PULLED}. Rechat data comes from a third-party
+              provider and can differ from MLS counts.
+            </p>
+            <div className="text-center mt-6">
               <Link
                 href="/neighborhoods/iron-mountain-ranch"
-                className="inline-block bg-white text-blue-600 px-6 py-3 rounded-md font-semibold hover:bg-blue-50 transition-colors"
+                className="inline-block bg-blue-600 text-white px-6 py-3 rounded-md font-semibold hover:bg-blue-700 transition-colors"
               >
                 Full Iron Mountain Ranch Guide
               </Link>
             </div>
           </section>
 
-          {/* Key Stats Overview */}
+          {/* Valley overview */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Las Vegas Market Snapshot | January 2026
+              Las Vegas Valley | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
               <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">$450,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
-                <div className="flex items-center justify-center mt-1 text-green-400 text-sm">
-                  <TrendingUp className="h-4 w-4 mr-1" />
-                  +4.2% YoY
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">28</div>
-                <div className="text-slate-300 text-sm">Days on Market</div>
-                <div className="flex items-center justify-center mt-1 text-green-400 text-sm">
-                  <TrendingDown className="h-4 w-4 mr-1" />
-                  -3 days
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">4,850</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
-                <div className="flex items-center justify-center mt-1 text-yellow-400 text-sm">
-                  +12% YoY
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">2.1</div>
-                <div className="text-slate-300 text-sm">Months Inventory</div>
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">{lv.singleFamilyMedianFormatted}</div>
+                <div className="text-slate-300 text-sm">Single-family median</div>
                 <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
-                  Seller's Market
+                  <TrendingDown className="h-4 w-4 mr-1" />
+                  {lv.singleFamilyYoY}
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">{lv.condoMedianFormatted}</div>
+                <div className="text-slate-300 text-sm">Condo/townhome median</div>
+                <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
+                  <TrendingDown className="h-4 w-4 mr-1" />
+                  {lv.condoYoY}
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">{lv.singleFamilyWithoutOffers}</div>
+                <div className="text-slate-300 text-sm">Single-family homes without offers</div>
+                <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
+                  <TrendingUp className="h-4 w-4 mr-1" />
+                  up 10.2%
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">~7</div>
+                <div className="text-slate-300 text-sm">Months of supply</div>
+                <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
+                  5 months a year ago
                 </div>
               </div>
             </div>
+            <ul className="mt-8 grid md:grid-cols-2 gap-2 text-sm text-slate-300 max-w-3xl mx-auto">
+              <li>• {lv.singleFamilySold} single-family homes sold</li>
+              <li>• {lv.condosWithoutOffers} condos/townhomes without offers (up 6.4%)</li>
+              <li>• {lv.soldWithin60Days} of homes and {lv.condosSoldWithin60Days} of condos sold within 60 days</li>
+              <li>• {lv.cashShare} of sales were cash</li>
+            </ul>
+            <p className="text-center text-slate-400 text-xs mt-6">{lv.sourceLine} (released December 8, 2026)</p>
           </section>
 
           {/* Area Breakdown */}
           <section className="mb-16 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Market Data by Area
+              Nearby Areas, November 2026
             </h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {[
-                {
-                  area: "Las Vegas (Overall)",
-                  median: "$450,000",
-                  change: "+4.2%",
-                  dom: 28,
-                  trend: "up",
-                },
-                {
-                  area: "Henderson",
-                  median: "$485,000",
-                  change: "+5.1%",
-                  dom: 24,
-                  trend: "up",
-                },
-                {
-                  area: "Summerlin",
-                  median: "$625,000",
-                  change: "+6.8%",
-                  dom: 22,
-                  trend: "up",
-                },
-                {
-                  area: "North Las Vegas",
-                  median: "$385,000",
-                  change: "+3.2%",
-                  dom: 32,
-                  trend: "up",
-                },
-                {
-                  area: "Southern Highlands",
-                  median: "$750,000",
-                  change: "+7.2%",
-                  dom: 35,
-                  trend: "up",
-                },
-                {
-                  area: "Luxury ($1M+)",
-                  median: "$1,200,000",
-                  change: "+8.5%",
-                  dom: 45,
-                  trend: "up",
-                },
-              ].map((item) => (
-                <div
-                  key={item.area}
-                  className="bg-white border border-slate-200 rounded-lg p-6 hover:shadow-lg transition-shadow"
-                >
-                  <h3 className="font-bold text-lg text-slate-900 mb-4">{item.area}</h3>
-                  <div className="space-y-3">
-                    <div className="flex justify-between">
-                      <span className="text-slate-600">Median Price</span>
-                      <span className="font-semibold text-slate-900">{item.median}</span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span className="text-slate-600">YoY Change</span>
-                      <span
-                        className={`font-semibold ${item.trend === "up" ? "text-green-600" : "text-red-600"}`}
-                      >
-                        {item.change}
-                      </span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span className="text-slate-600">Days on Market</span>
-                      <span className="font-semibold text-slate-900">{item.dom} days</span>
+              {AREA_ROWS.map((key) => {
+                const item = AREA_MARKET[key];
+                return (
+                  <div
+                    key={key}
+                    className="bg-white border border-slate-200 rounded-lg p-6 hover:shadow-lg transition-shadow"
+                  >
+                    <h3 className="font-bold text-lg text-slate-900 mb-4">{item.name}</h3>
+                    <div className="space-y-3 text-sm">
+                      <div className="flex justify-between">
+                        <span className="text-slate-600">Median sale price</span>
+                        <span className="font-semibold text-slate-900">{item.price}</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span className="text-slate-600">Change from Nov 2025</span>
+                        <span className="font-semibold text-slate-900">{item.priceYoY?.replace(" from November 2025", "")}</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span className="text-slate-600">Homes sold</span>
+                        <span className="font-semibold text-slate-900">{item.homesSoldNov2026}</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span className="text-slate-600">Days on market</span>
+                        <span className="font-semibold text-slate-900">{item.daysOnMarket}</span>
+                      </div>
                     </div>
                   </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
+            <p className="text-xs text-slate-500 mt-4 text-center">
+              Source: Rechat market data, November 2026, each area as named in Rechat (all residential).
+            </p>
           </section>
 
           {/* Expert Analysis */}
@@ -240,10 +279,13 @@ export default function MarketReportPage() {
                   For Buyers
                 </h3>
                 <ul className="space-y-2 text-slate-600">
-                  <li>• More inventory = more choices</li>
-                  <li>• Negotiating power is returning</li>
-                  <li>• Interest rates stabilizing around 6.5%</li>
-                  <li>• New construction offering incentives</li>
+                  <li>• Valley single-family supply was nearly 7 months in November 2026, up from 5</li>
+                  <li>• {lv.singleFamilyWithoutOffers} single-family homes were listed without offers</li>
+                  <li>
+                    • 30-year fixed rate averaged {rate.rate30yr} the {rate.week} ({rate.yearAgo} a year
+                    ago; Freddie Mac)
+                  </li>
+                  <li>• FHA loan limit for Clark County in 2026: {marketStats.fhaLimitClarkCounty2026}</li>
                 </ul>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -252,50 +294,11 @@ export default function MarketReportPage() {
                   For Sellers
                 </h3>
                 <ul className="space-y-2 text-slate-600">
-                  <li>• Still a seller's market (2.1 months inventory)</li>
-                  <li>• Proper pricing is crucial</li>
-                  <li>• 4.2% appreciation in past year</li>
-                  <li>• Well-priced homes sell in under 30 days</li>
+                  <li>• Valley single-family median {lv.singleFamilyMedianFormatted}, {lv.singleFamilyYoY}</li>
+                  <li>• {lv.soldWithin60Days} of valley homes sold within 60 days</li>
+                  <li>• Iron Mountain Ranch averaged {imr.avgDaysOnMarket12mo} days on market over 12 months</li>
+                  <li>• Pricing from recent nearby sales matters more with more homes for sale</li>
                 </ul>
-              </div>
-            </div>
-          </section>
-
-          {/* Market Trends */}
-          <section className="mb-16 max-w-5xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Key Market Trends to Watch
-            </h2>
-            <div className="grid md:grid-cols-3 gap-8">
-              <div className="text-center">
-                <div className="bg-blue-100 rounded-full p-4 w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                  <TrendingUp className="h-8 w-8 text-blue-600" />
-                </div>
-                <h3 className="font-bold text-lg mb-2">California Migration</h3>
-                <p className="text-slate-600 text-sm">
-                  Continued influx of California buyers seeking affordability and no state income
-                  tax. Summerlin and Henderson remain top destinations.
-                </p>
-              </div>
-              <div className="text-center">
-                <div className="bg-blue-100 rounded-full p-4 w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                  <Home className="h-8 w-8 text-blue-600" />
-                </div>
-                <h3 className="font-bold text-lg mb-2">New Construction</h3>
-                <p className="text-slate-600 text-sm">
-                  Builders offering significant incentives including rate buydowns, closing cost
-                  credits, and upgrades. Great time for new home buyers.
-                </p>
-              </div>
-              <div className="text-center">
-                <div className="bg-blue-100 rounded-full p-4 w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                  <BarChart className="h-8 w-8 text-blue-600" />
-                </div>
-                <h3 className="font-bold text-lg mb-2">Luxury Strength</h3>
-                <p className="text-slate-600 text-sm">
-                  The $1M+ segment showing strongest appreciation at 8.5% YoY. The Ridges and
-                  Southern Highlands leading the luxury market.
-                </p>
               </div>
             </div>
           </section>
@@ -308,20 +311,20 @@ export default function MarketReportPage() {
             <div className="space-y-4">
               {[
                 {
-                  q: "Is now a good time to buy in Las Vegas?",
-                  a: "Yes. With more inventory, returning negotiating power, and stable interest rates, buyers have more options than they've had in years. Well-priced homes are still moving quickly, but you won't face the bidding wars of 2021-2022.",
-                },
-                {
-                  q: "Should I wait for prices to drop?",
-                  a: "Las Vegas prices have historically been resilient. Current appreciation of 4.2% YoY, strong job growth, and continued California migration suggest prices will remain stable or continue gradual increases. Waiting typically costs more than potential savings.",
-                },
-                {
                   q: "Is this a buyer's or seller's market?",
-                  a: "With 2.1 months of inventory, Las Vegas is technically still a seller's market (6 months is balanced). However, buyers have more leverage than they've had since 2019. It's a balanced environment that rewards proper pricing.",
+                  a: `In November 2026 the Las Vegas Valley had nearly 7 months of single-family supply, up from 5 a year earlier, and the single-family median was ${lv.singleFamilyMedianFormatted}, ${lv.singleFamilyYoY} (Las Vegas REALTORS®). More supply generally gives buyers more room to negotiate.`,
                 },
                 {
-                  q: "What's happening with interest rates?",
-                  a: "Rates have stabilized around 6.5% for conventional loans. Many buyers are using builder incentives or rate buydowns to achieve effective rates in the low 5% range. VA and FHA options remain competitive.",
+                  q: "How is Iron Mountain Ranch doing compared with the valley?",
+                  a: `Iron Mountain Ranch had ${imr.homesSold12mo} sales at an average of ${imr.avgSalePriceFormatted} from December 2025 through November 2026, with ${imr.activeListingsNov2026} homes listed for sale in November 2026 (Rechat market data). Because so few homes sell each month, compare similar homes nearby rather than a single month's median.`,
+                },
+                {
+                  q: "What are mortgage rates right now?",
+                  a: `Freddie Mac's survey put the 30-year fixed rate at an average of ${rate.rate30yr} the ${rate.week}, up from ${rate.priorWeek} the week before and ${rate.yearAgo} a year ago. Your own rate depends on credit, down payment, and loan type, so get a quote from a lender.`,
+                },
+                {
+                  q: "How much can I borrow with an FHA loan in Clark County?",
+                  a: `The 2026 FHA loan limit for a single-family home in Clark County is ${marketStats.fhaLimitClarkCounty2026}.`,
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">
@@ -355,7 +358,7 @@ export default function MarketReportPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="general" />
       <Footer />

@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/sellers/move-up" },
   title: "Move-Up Sellers Iron Mountain Ranch & Las Vegas | Homes by Dr. Jan Duffy",
   description:
-    "Ready for your next chapter? Dr. Jan Duffy helps Iron Mountain Ranch and Las Vegas homeowners leverage equity into their dream home — including larger estates within the community's 9 villages. Call (702) 500-1955.",
+    "Ready for your next chapter? Dr. Jan Duffy helps Iron Mountain Ranch and Las Vegas homeowners use their equity to move up, including to a larger home inside Iron Mountain Ranch. Call (702) 500-1955.",
   keywords: [
     "move up seller Iron Mountain Ranch",
     "move up buyer Las Vegas",
@@ -73,28 +73,29 @@ export default function MoveUpSellerPage() {
           {/* Equity Section */}
           <section className="mb-16 bg-green-600 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold mb-8 text-center">
-              Your Equity Position is Stronger Than You Think
+              The Market You Are Moving In
             </h2>
             <div className="grid md:grid-cols-3 gap-6 mb-8">
               <div className="text-center bg-white/10 rounded-xl p-6">
-                <div className="text-4xl font-bold mb-2">$100K-$250K+</div>
-                <div className="text-green-100">Typical Equity Gain</div>
-                <div className="text-sm text-green-200 mt-2">For 2015-2021 purchases</div>
+                <div className="text-4xl font-bold mb-2">$476,000</div>
+                <div className="text-green-100">Valley Single-Family Median</div>
+                <div className="text-sm text-green-200 mt-2">November 2026, down 2.7%</div>
               </div>
               <div className="text-center bg-white/10 rounded-xl p-6">
-                <div className="text-4xl font-bold mb-2">4 Months</div>
-                <div className="text-green-100">Current Inventory</div>
-                <div className="text-sm text-green-200 mt-2">Your purchase is easier</div>
+                <div className="text-4xl font-bold mb-2">~7 Months</div>
+                <div className="text-green-100">Valley Supply</div>
+                <div className="text-sm text-green-200 mt-2">More choice when you buy</div>
               </div>
               <div className="text-center bg-white/10 rounded-xl p-6">
-                <div className="text-4xl font-bold mb-2">28 Days</div>
-                <div className="text-green-100">Avg. Days to Sell</div>
-                <div className="text-sm text-green-200 mt-2">Priced-right homes</div>
+                <div className="text-4xl font-bold mb-2">69.2%</div>
+                <div className="text-green-100">Sold Within 60 Days</div>
+                <div className="text-sm text-green-200 mt-2">Single-family homes</div>
               </div>
             </div>
             <p className="text-center text-green-100 text-lg">
-              If you bought between 2015-2021, you likely have significant equity to leverage.
-              <strong> We help you access it strategically.</strong>
+              Las Vegas Valley, November 2026 · Source: Las Vegas REALTORS&reg;. Dr. Jan can prepare a
+              comparative market analysis (CMA), a report of recent nearby sales, to show your equity.
+              <strong> We help you plan both moves.</strong>
             </p>
           </section>
 
@@ -113,8 +114,8 @@ export default function MoveUpSellerPage() {
                 <div className="flex-grow">
                   <h3 className="font-bold text-slate-900 mb-1">Centennial Hills → Summerlin</h3>
                   <p className="text-slate-600 text-sm">
-                    Upgrade from $450K starter to $650K+ in Downtown Summerlin area. Better schools,
-                    walkable amenities, Red Rock views.
+                    Centennial Hills median $470,000; Summerlin $472,500 (Nov 2026, Rechat market data).
+                    Compare floor plans, Downtown Summerlin shopping and Red Rock views.
                   </p>
                 </div>
                 <ArrowRight className="h-6 w-6 text-blue-600 flex-shrink-0 ml-4" />
@@ -129,8 +130,8 @@ export default function MoveUpSellerPage() {
                 <div className="flex-grow">
                   <h3 className="font-bold text-slate-900 mb-1">Green Valley → MacDonald Ranch</h3>
                   <p className="text-slate-600 text-sm">
-                    Move from established Green Valley ($520K) to luxury Henderson ($800K+).
-                    Larger lots, custom features, mountain views.
+                    Green Valley median $415,000 (Nov 2026, Rechat market data). Move to larger lots,
+                    custom features and mountain views.
                   </p>
                 </div>
                 <ArrowRight className="h-6 w-6 text-green-600 flex-shrink-0 ml-4" />
@@ -145,8 +146,8 @@ export default function MoveUpSellerPage() {
                 <div className="flex-grow">
                   <h3 className="font-bold text-slate-900 mb-1">Inspirada → Southern Highlands</h3>
                   <p className="text-slate-600 text-sm">
-                    Graduate from master-planned ($525K) to golf community luxury ($750K+).
-                    Country club lifestyle, guard-gated options.
+                    Inspirada median $500,000; Southern Highlands $637,500 (Nov 2026, Rechat market data).
+                    Golf and guard-gated sections.
                   </p>
                 </div>
                 <ArrowRight className="h-6 w-6 text-purple-600 flex-shrink-0 ml-4" />
@@ -352,7 +353,7 @@ export default function MoveUpSellerPage() {
               {[
                 {
                   q: "How much equity do I need to move up?",
-                  a: "Most move-up buyers have 20-40% equity in their current home. If you purchased between 2015-2021, Las Vegas appreciation means you likely have $100,000-$250,000+ in equity. Dr. Jan provides free equity analysis to show exactly what you have to work with.",
+                  a: "It depends on what you paid, what you owe and what your home will sell for today. Dr. Jan prepares a free comparative market analysis (CMA), a report of recent nearby sales, so you can see your equity before you decide.",
                 },
                 {
                   q: "What if I can't find a new home before selling?",
@@ -360,11 +361,11 @@ export default function MoveUpSellerPage() {
                 },
                 {
                   q: "Should I upgrade or just get more space?",
-                  a: "It depends on your goals. Sometimes moving to a larger home in your current neighborhood is the best value. Other times, upgrading to a premium location provides better long-term appreciation. Dr. Jan analyzes both options to help you decide.",
+                  a: "It depends on your goals. Sometimes a larger home in your current neighborhood fits best; other times another area offers the lot, floor plan or commute you want. Dr. Jan compares recent sales in both to help you decide.",
                 },
                 {
-                  q: "How do schools factor into a move-up decision?",
-                  a: "Schools significantly impact both your quality of life and resale value. Moving to better school zones (like Summerlin's Palo Verde High School district or Henderson's Coronado) often justifies higher prices through appreciation and demand.",
+                  q: "How should I look at schools when I move up?",
+                  a: "Look up the schools near each home by name and check zoning with the Clark County School District (CCSD), since zones can change. Dr. Jan can give you the school names for any home you are considering.",
                 },
                 {
                   q: "What are the tax implications of selling and buying?",
@@ -405,7 +406,7 @@ export default function MoveUpSellerPage() {
             </div>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="sell" />
       <Footer />

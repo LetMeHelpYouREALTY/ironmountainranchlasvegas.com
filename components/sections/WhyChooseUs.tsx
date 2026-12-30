@@ -4,7 +4,7 @@ const features = [
   {
     icon: Shield,
     title: "Trusted Expertise",
-    description: "Hyperlocal Iron Mountain Ranch expertise, licensed since 2008 · 35 years in Las Vegas with proven results.",
+    description: "Local Iron Mountain Ranch expertise, licensed since 2008 · 35 years in Las Vegas with proven results.",
   },
   {
     icon: TrendingUp,

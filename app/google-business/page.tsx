@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/google-business" },
   title: "Dr. Jan Duffy, REALTOR® | Iron Mountain Ranch Las Vegas | Homes by Dr. Jan Duffy",
   description:
-    "Dr. Jan Duffy is a trusted Las Vegas REALTOR® — Homes by Dr. Jan Duffy, hyperlocal to Iron Mountain Ranch and northwest Las Vegas (89131). Also serving Summerlin, Henderson, and 55+ communities. Call (702) 500-1955.",
+    "Dr. Jan Duffy is a trusted Las Vegas REALTOR® — Homes by Dr. Jan Duffy, focused on Iron Mountain Ranch and northwest Las Vegas (89131). Also serving Summerlin, Henderson, and 55+ communities. Call (702) 500-1955.",
   keywords: [
     "Dr. Jan Duffy realtor",
     "Iron Mountain Ranch realtor",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Iron Mountain Ranch | Homes by Dr. Jan Duffy",
     description:
-      "Trusted Las Vegas REALTOR® licensed since 2008 · 35 years in Las Vegas. Hyperlocal to Iron Mountain Ranch and northwest Las Vegas.",
+      "Trusted Las Vegas REALTOR® licensed since 2008 · 35 years in Las Vegas. Focused on Iron Mountain Ranch and northwest Las Vegas.",
     url: "https://www.ironmountainranchlasvegas.com/google-business",
     type: "profile",
   },
@@ -314,7 +314,7 @@ export default function GoogleBusinessPage() {
             </div>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="general" />
       <Footer />

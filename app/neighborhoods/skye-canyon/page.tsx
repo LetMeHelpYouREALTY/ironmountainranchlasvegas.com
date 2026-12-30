@@ -5,12 +5,13 @@ import { Phone, Mountain, Users, Home as HomeIcon, GraduationCap } from "lucide-
 import type { Metadata } from "next";
 import ImrHyperlocalBand from "@/components/sections/ImrHyperlocalBand";
 import PageHeroImage from "@/components/sections/PageHeroImage";
+import AreaMarketStats from "@/components/sections/AreaMarketStats";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/neighborhoods/skye-canyon" },
   title: "Skye Canyon Homes | Northwest Las Vegas",
   description:
-    "Find Skye Canyon homes — Homes by Dr. Jan Duffy. Dr. Jan Duffy specializes in this premier northwest community. Median price $550K. Call (702) 500-1955.",
+    "Find Skye Canyon homes — Homes by Dr. Jan Duffy. Dr. Jan Duffy specializes in this premier northwest community. Call (702) 500-1955.",
   keywords: [
     "Skye Canyon Homes",
     "Skye Canyon homes for sale",
@@ -29,7 +30,7 @@ const faqSchema = {
       name: "What is the current median home price in Skye Canyon?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Skye Canyon's median home price is $550,000, up 5.5% year-over-year. New construction ranges from $450,000 to $800,000, while resales offer additional options across all price points.",
+        text: "In November 2026 the median Skye Canyon sale price was $549,000, up 4.9% from November 2025, with 15 homes sold, 41 days on market and 136 homes listed for sale (Rechat market data). 317 homes sold there from December 2025 through November 2026.",
       },
     },
     {
@@ -37,15 +38,15 @@ const faqSchema = {
       name: "What amenities does Skye Canyon offer?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Skye Canyon features Skye Center, a 15-acre amenity complex with resort-style pools, fitness center, sports courts, and event spaces. The community also offers miles of trails, parks, and is adjacent to Floyd Lamb Park.",
+        text: "Skye Canyon Park (15 acres) holds Skye Center and Skye Fitness, which has a Junior Olympic pool, sports field, basketball court, tot lot and splash pad. Eagle Canyon Park and Skye View Park add play areas, splash pads, tennis and pickleball courts and a dog park, and Floyd Lamb Park is nearby (skyecanyon.com).",
       },
     },
     {
       "@type": "Question",
-      name: "Is Skye Canyon good for families?",
+      name: "Which schools are near Skye Canyon?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Skye Canyon has parks with splash pads and play areas, community events, and the Skye Center community facility.",
+        text: "skyecanyon.com lists Scherkenbach, Bilbray and Divich elementary schools, Cadwallader and Escobedo middle schools, Arbor View High School and Somerset Academy (charter) near the community. Schools are assigned by address, so check zoning for any home with CCSD.",
       },
     },
     {
@@ -96,51 +97,27 @@ export default function SkyeCanyonPage() {
 
           <PageHeroImage pathname="/neighborhoods/skye-canyon" />
 
-          {/* Market Stats */}
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
-            <h2 className="text-2xl font-bold mb-8 text-center">
-              Skye Canyon Real Estate Market | January 2026
-            </h2>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-              <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$550,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">21 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold mb-1">124</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+5.5%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
-              </div>
-            </div>
-          </section>
+          {/* Market Stats — Rechat market data */}
+          <AreaMarketStats area="skye-canyon" />
 
           {/* Main Content */}
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="prose prose-lg max-w-none text-slate-700">
               <h2 className="text-3xl font-bold text-slate-900 mb-6">
-                Skye Canyon: Northwest Las Vegas's Most Exciting New Community
+                Skye Canyon: Newer Homes at U.S. 95 and Skye Canyon Park Drive
               </h2>
               <p>
-                <strong>Skye Canyon</strong> represents the future of Las Vegas master-planned living.
-                This 1,700-acre community in northwest Las Vegas has quickly become one of the valley's
-                most sought-after addresses, consistently ranking among the nation's top-selling
-                master-planned communities. <strong>Homes by Dr. Jan Duffy</strong> is proud
-                to help buyers discover what makes Skye Canyon special.
+                <strong>Skye Canyon</strong> is a 1,000-acre master-planned community in northwest Las
+                Vegas at U.S. Highway 95 and Skye Canyon Park Drive, planned for 6,500 entry-level,
+                move-up and luxury homes (skyecanyon.com). <strong>Homes by Dr. Jan Duffy</strong> helps
+                buyers compare its new and resale homes.
               </p>
               <p>
-                What sets Skye Canyon apart is Skye Center—a stunning 15-acre amenity complex that
-                rivals resort facilities. The facility features multiple pools including a zero-entry
-                family pool and lap pool, a state-of-the-art fitness center, tennis and pickleball
-                courts, and flexible event spaces that host community gatherings throughout the year.
-                From summer movie nights to holiday celebrations, Skye Center creates the kind of
-                community connections that transform neighborhoods into true communities.
+                The center of the community is 15-acre Skye Canyon Park, home to the 8,142-square-foot
+                Skye Center and the 9,663-square-foot Skye Fitness, with a Junior Olympic pool, fitness
+                studio, sports field, basketball court, tot lot and splash pad. Skye Canyon Marketplace
+                adds 250,000 square feet of shops and restaurants, including a Smith&apos;s Marketplace
+                (skyecanyon.com).
               </p>
               <p>
                 <strong>Homes by Dr. Jan Duffy</strong> offers free buyer
@@ -160,10 +137,8 @@ export default function SkyeCanyonPage() {
                     <h4 className="font-bold text-slate-900 text-lg">Skye Center Amenities</h4>
                   </div>
                   <p className="text-slate-600">
-                    Skye Center is the community's social hub, featuring resort-style pools, a modern
-                    fitness center, sports courts, and community gathering spaces. The facility hosts
-                    year-round events from outdoor movie nights to fitness classes, creating a vibrant
-                    community atmosphere. Nothing else in northwest Las Vegas compares.
+                    Skye Center and Skye Fitness sit in Skye Canyon Park: a Junior Olympic pool, fitness
+                    classes, a sports field, a basketball court, a tot lot and a splash pad.
                   </p>
                 </div>
                 <div className="bg-slate-50 p-6 rounded-xl">
@@ -173,9 +148,9 @@ export default function SkyeCanyonPage() {
                   </div>
                   <p className="text-slate-600">
                     Skye Canyon's position at the base of the mountains provides stunning views and
-                    easy access to outdoor recreation. Adjacent Floyd Lamb Park offers 680 acres of
-                    lakes, wildlife, and natural beauty. The community's trail system connects to
-                    regional paths, perfect for walking, running, and cycling.
+                    easy access to outdoor recreation. Nearby Floyd Lamb Park at Tule Springs is a
+                    680-acre City of Las Vegas park with fishing ponds, trails, and the historic Tule
+                    Springs Ranch. Skye Canyon has bike lanes and walking paths.
                   </p>
                 </div>
               </div>
@@ -184,124 +159,77 @@ export default function SkyeCanyonPage() {
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Skye Canyon Schools</h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Skye Canyon features newer schools purpose-built for the community, plus access to
-                  established northwest schools:
+                  Schools near Skye Canyon, as listed on skyecanyon.com. Schools are assigned by address,
+                  so check zoning for any home with CCSD:
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Elementary</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Skye Canyon Elementary (New)</li>
-                      <li>• Floyd Elementary</li>
-                      <li>• Mabel Hoggard Elementary</li>
-                      <li>• Escobedo Middle School</li>
+                      <li>• William and Mary Scherkenbach Elementary</li>
+                      <li>• James Bilbray Elementary</li>
+                      <li>• Kenneth Divich Elementary</li>
                     </ul>
                   </div>
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Middle & High</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Shadow Ridge High School</li>
+                      <li>• Ralph Cadwallader Middle School</li>
+                      <li>• Escobedo Sr. Middle School</li>
                       <li>• Arbor View High School</li>
-                      <li>• Bilbray Middle School</li>
-                      <li>• Garrett Middle School</li>
                     </ul>
                   </div>
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Charter/Private</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Pinecrest Academy</li>
-                      <li>• Somerset Academy</li>
-                      <li>• Coral Academy</li>
-                      <li>• Faith Lutheran (15 min)</li>
+                      <li>• Somerset Academy (elementary and middle)</li>
                     </ul>
                   </div>
                 </div>
               </div>
 
-              {/* Commute Times */}
-              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Commute Times from Skye Canyon</h3>
-              <div className="not-prose overflow-x-auto">
-                <table className="w-full bg-white border border-slate-200 rounded-lg">
-                  <thead className="bg-slate-50">
-                    <tr>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Destination</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Distance</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Drive Time</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Rush Hour</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-slate-200">
-                    <tr><td className="px-4 py-3">Downtown Summerlin</td><td className="px-4 py-3">8 miles</td><td className="px-4 py-3">15 min</td><td className="px-4 py-3">20-30 min</td></tr>
-                    <tr className="bg-slate-50"><td className="px-4 py-3">Las Vegas Strip</td><td className="px-4 py-3">18 miles</td><td className="px-4 py-3">25 min</td><td className="px-4 py-3">35-50 min</td></tr>
-                    <tr><td className="px-4 py-3">McCarran Airport (LAS)</td><td className="px-4 py-3">22 miles</td><td className="px-4 py-3">28 min</td><td className="px-4 py-3">40-55 min</td></tr>
-                    <tr className="bg-slate-50"><td className="px-4 py-3">Centennial Hills</td><td className="px-4 py-3">5 miles</td><td className="px-4 py-3">10 min</td><td className="px-4 py-3">12-18 min</td></tr>
-                    <tr><td className="px-4 py-3">Floyd Lamb Park</td><td className="px-4 py-3">Adjacent</td><td className="px-4 py-3">5 min</td><td className="px-4 py-3">5 min</td></tr>
-                  </tbody>
-                </table>
-              </div>
 
               {/* Builders */}
-              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Active Builders in Skye Canyon</h3>
-              <div className="not-prose grid md:grid-cols-2 gap-6">
-                <div className="bg-slate-50 rounded-xl p-6">
-                  <h5 className="font-bold text-slate-900 mb-3">Premium Builders</h5>
-                  <ul className="text-slate-600 text-sm space-y-2">
-                    <li><strong>Toll Brothers:</strong> Luxury homes from $600K-$800K. Known for quality and customization.</li>
-                    <li><strong>Woodside Homes:</strong> Mid-range to premium, $500K-$700K. Strong value.</li>
-                    <li><strong>Shea Homes:</strong> Energy-efficient designs, $550K-$750K.</li>
-                  </ul>
-                </div>
-                <div className="bg-slate-50 rounded-xl p-6">
-                  <h5 className="font-bold text-slate-900 mb-3">Value Builders</h5>
-                  <ul className="text-slate-600 text-sm space-y-2">
-                    <li><strong>Lennar:</strong> Entry to mid-range, $450K-$600K. "Everything's Included" packages.</li>
-                    <li><strong>KB Home:</strong> Energy Star certified, $420K-$550K. Customization options.</li>
-                    <li><strong>Century Communities:</strong> Affordable entry points, $400K-$520K.</li>
-                  </ul>
-                </div>
+              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Builders in Skye Canyon</h3>
+              <div className="not-prose bg-slate-50 rounded-xl p-6">
+                <p className="text-slate-600 text-sm">
+                  skyecanyon.com listed Century Communities as a builder in December 2026. Builders and
+                  floor plans change, so ask Dr. Jan for the current list and price sheets before you
+                  visit a sales office.
+                </p>
               </div>
 
               {/* Amenities */}
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Skye Canyon Amenities</h3>
               <div className="not-prose grid md:grid-cols-2 gap-6">
                 <div className="bg-blue-50 border border-blue-200 rounded-xl p-6">
-                  <h5 className="font-bold text-slate-900 mb-3">Skye Center Features</h5>
+                  <h5 className="font-bold text-slate-900 mb-3">Skye Canyon Park (15 acres)</h5>
                   <ul className="text-slate-600 text-sm space-y-2">
-                    <li>• Resort-style pool with cabanas</li>
-                    <li>• Zero-entry family pool and splash pad</li>
-                    <li>• Lap pool for fitness swimming</li>
-                    <li>• State-of-the-art fitness center</li>
-                    <li>• Tennis and pickleball courts</li>
-                    <li>• Community event lawn</li>
+                    <li>• Skye Center (8,142 sq ft) with Skye Bistro</li>
+                    <li>• Skye Fitness (9,663 sq ft) with a Junior Olympic pool</li>
+                    <li>• Fitness class studio and kids programming studio</li>
+                    <li>• Sports field and basketball court</li>
+                    <li>• Tot lot and splash pad</li>
                   </ul>
                 </div>
                 <div className="bg-green-50 border border-green-200 rounded-xl p-6">
                   <h5 className="font-bold text-slate-900 mb-3">Outdoor Recreation</h5>
                   <ul className="text-slate-600 text-sm space-y-2">
-                    <li>• Floyd Lamb Park (680 acres adjacent)</li>
-                    <li>• 10+ miles of community trails</li>
-                    <li>• Multiple neighborhood parks</li>
-                    <li>• Dog parks throughout community</li>
-                    <li>• Mountain biking access</li>
-                    <li>• Desert hiking nearby</li>
+                    <li>• Eagle Canyon Park: tot lot, splash pad, sports field, basketball</li>
+                    <li>• Skye View Park: playground, splash pad, tennis, pickleball, dog park</li>
+                    <li>• Bike lanes and walking paths</li>
+                    <li>• Floyd Lamb Park at Tule Springs (680 acres) nearby</li>
                   </ul>
                 </div>
               </div>
 
               <p className="mt-8">
-                The current Skye Canyon market shows <strong>124 active listings</strong> with homes
-                averaging just <strong>21 days on market</strong>—among the fastest in the valley.
-                The median price of <strong>$550,000</strong> reflects 5.5% year-over-year appreciation,
-                driven by continued demand from families seeking modern homes with exceptional amenities.
-                New construction from builders like Toll Brothers, Lennar, and Woodside Homes ranges
-                from $450,000 to $800,000.
+                In November 2026 the median Skye Canyon sale price was $549,000, up 4.9% from November 2025, with 15 homes sold, 41 days on market and 136 homes listed for sale (Rechat market data). 317 homes sold there from December 2025 through November 2026. Monthly figures move around, so Dr. Jan prices from recent sales of similar homes nearby.
               </p>
               <p>
                 Choosing <strong>Homes by Dr. Jan Duffy</strong> for your Skye Canyon purchase
                 means working with agents who know which builders offer the best quality, which lots
-                have the best views, and which upgrades deliver the best value. Dr. Jan Duffy has
-                helped dozens of families find their Skye Canyon homes, and that experience translates
-                into better outcomes for buyers navigating this competitive market.
+                have the best views, and which upgrades deliver the best value.
               </p>
             </div>
           </section>
@@ -333,9 +261,7 @@ export default function SkyeCanyonPage() {
                   What is the current median home price in Skye Canyon?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Skye Canyon's median home price is $550,000, up 5.5% year-over-year.
-                  New construction ranges from $450,000 to $800,000, while resales offer additional
-                  options across all price points.
+                  In November 2026 the median Skye Canyon sale price was $549,000, up 4.9% from November 2025, with 15 homes sold, 41 days on market and 136 homes listed for sale (Rechat market data). 317 homes sold there from December 2025 through November 2026.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -343,19 +269,17 @@ export default function SkyeCanyonPage() {
                   What amenities does Skye Canyon offer?
                 </h3>
                 <p className="text-slate-600">
-                  Skye Canyon features Skye Center, a 15-acre amenity complex with resort-style pools,
-                  fitness center, sports courts, and event spaces. The community also offers miles of
-                  trails, parks, and is adjacent to Floyd Lamb Park.
+                  Skye Canyon Park (15 acres) holds Skye Center and Skye Fitness, which has a Junior Olympic pool, sports field, basketball court, tot lot and splash pad. Eagle Canyon Park and Skye View Park add play areas, splash pads, tennis and pickleball courts and a dog park, and Floyd Lamb Park is nearby (skyecanyon.com).
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  Is Skye Canyon good for families?
+                  Which schools are near Skye Canyon?
                 </h3>
                 <p className="text-slate-600">
-                  Yes, Skye Canyon is designed for families with new schools, extensive children's
-                  amenities, community events, and parks. The community hosts
-                  events throughout the year at Skye Center.
+                  skyecanyon.com lists Scherkenbach, Bilbray and Divich elementary schools, Cadwallader
+                  and Escobedo middle schools, Arbor View High School and Somerset Academy (charter) near
+                  the community. Schools are assigned by address, so check zoning for any home with CCSD.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -399,9 +323,9 @@ export default function SkyeCanyonPage() {
               Comparing with Iron Mountain Ranch?
             </h2>
             <p className="text-slate-600 text-sm mb-4">
-              Dr. Jan Duffy&apos;s hyperlocal specialty is Iron Mountain Ranch in northwest Las
-              Vegas (89131) — 9 gated villages, 2,000&ndash;4,500 sq ft homes, and a median list
-              price near $535,000 at about $235/sq ft.
+              Dr. Jan Duffy&apos;s home base is Iron Mountain Ranch in northwest Las
+              Vegas (89131 &amp; 89143) — 1,703 homes, with 64 sales at an average of $496,700
+              from December 2025 through November 2026 (Rechat market data).
             </p>
             <Link
               href="/neighborhoods/iron-mountain-ranch"
@@ -411,7 +335,7 @@ export default function SkyeCanyonPage() {
             </Link>
           </div>
         </section>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: August 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="neighborhood" />
       <Footer />

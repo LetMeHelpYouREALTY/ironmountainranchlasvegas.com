@@ -28,7 +28,7 @@ export const FEATURED_PROPERTY_IMAGES = {
   },
   henderson: {
     src: "/images/properties/henderson-family-home.jpg",
-    alt: "Spacious family home in Henderson, Nevada",
+    alt: "3-bedroom home in Henderson, Nevada",
   },
   greenValley: {
     src: "/images/properties/green-valley-estate.jpg",

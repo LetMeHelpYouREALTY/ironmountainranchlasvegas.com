@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/relocation" },
   title: "Relocating to Iron Mountain Ranch & Las Vegas | Homes by Dr. Jan Duffy",
   description:
-    "Moving to Las Vegas? Dr. Jan Duffy provides comprehensive relocation services with hyperlocal expertise in Iron Mountain Ranch and northwest Las Vegas — schools, neighborhoods, cost of living. Call (702) 500-1955.",
+    "Moving to Las Vegas? Dr. Jan Duffy provides comprehensive relocation services with local expertise in Iron Mountain Ranch and northwest Las Vegas — schools, neighborhoods, cost of living. Call (702) 500-1955.",
   keywords: [
     "relocating to Iron Mountain Ranch",
     "moving to northwest Las Vegas",
@@ -54,39 +54,39 @@ const relocationSchema = {
 const popularRelocationAreas = [
   {
     name: "Summerlin",
-    best: "Families, professionals",
-    highlights: "Nearby public schools, 150+ parks, Red Rock Canyon proximity, master-planned living",
-    from: "$500K",
+    best: "Master plan, parks and trails, Red Rock Canyon nearby",
+    highlights: "22,500-acre master plan with 300+ parks and 200+ miles of trails (Summerlin.com). Check school zoning with CCSD.",
+    from: "$472,500",
   },
   {
     name: "Henderson",
-    best: "Families, retirees",
-    highlights: "Public crime maps online, nearby public schools, community feel, diverse neighborhoods",
-    from: "$450K",
+    best: "Many neighborhoods and price points",
+    highlights: "City southeast of Las Vegas with resale and new homes, parks and trails. Check school zoning with CCSD.",
+    from: "$472,375",
   },
   {
     name: "Green Valley",
-    best: "Established families",
-    highlights: "Mature landscaping, championship golf, shopping and dining, Henderson location",
-    from: "$480K",
+    best: "Mature landscaping, golf, shopping nearby",
+    highlights: "Older Henderson neighborhoods with grown trees, golf, and shopping and dining close by",
+    from: "$415,000",
   },
   {
     name: "Skye Canyon",
-    best: "Buyers who want more bedrooms",
-    highlights: "Newest construction, mountain trail access, modern amenities, growing area",
-    from: "$500K",
+    best: "Newer homes, community park and trails",
+    highlights: "Master plan off US-95 at Skye Canyon Park Dr, with the 15-acre Skye Canyon Park (skyecanyon.com)",
+    from: "$549,000",
   },
   {
     name: "Southern Highlands",
-    best: "Luxury buyers, golfers",
-    highlights: "Guard-gated sections, championship golf, mountain views, resort living",
-    from: "$700K",
+    best: "Golf, guard-gated sections, mountain views",
+    highlights: "Master plan in the southwest valley with guard-gated sections and golf",
+    from: "$637,500",
   },
   {
     name: "Inspirada",
-    best: "Families, active adults",
-    highlights: "Resort-style pools, extensive trails, new homes, Henderson convenience",
-    from: "$450K",
+    best: "Newer homes, pools and trails",
+    highlights: "Henderson master plan with community pools, trails and newer homes",
+    from: "$500,000",
   },
 ];
 
@@ -142,25 +142,24 @@ export default function RelocationPage() {
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-4 text-center">Why People Are Moving to Las Vegas</h2>
             <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
-              Las Vegas has become one of the fastest-growing cities in America, attracting 
-              families, professionals, and retirees from across the country. Here's why so 
-              many people are making the move to Southern Nevada.
+              People move to Southern Nevada from across the country for work, retirement and a
+              change of pace. Here are the reasons buyers mention most.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               <div className="text-center">
                 <DollarSign className="h-12 w-12 text-green-400 mx-auto mb-3" />
                 <h3 className="font-bold mb-1">No State Income Tax</h3>
-                <p className="text-slate-400 text-sm">Keep more of what you earn—California residents can save 10%+ on taxes</p>
+                <p className="text-slate-400 text-sm">Nevada has no state personal income tax. Federal taxes still apply.</p>
               </div>
               <div className="text-center">
                 <Sun className="h-12 w-12 text-yellow-400 mx-auto mb-3" />
-                <h3 className="font-bold mb-1">300+ Days of Sunshine</h3>
+                <h3 className="font-bold mb-1">Desert Climate</h3>
                 <p className="text-slate-400 text-sm">Year-round outdoor lifestyle with golf, hiking, and recreation</p>
               </div>
               <div className="text-center">
                 <Building className="h-12 w-12 text-blue-400 mx-auto mb-3" />
-                <h3 className="font-bold mb-1">Affordable Housing</h3>
-                <p className="text-slate-400 text-sm">40-60% lower home prices than California coastal cities</p>
+                <h3 className="font-bold mb-1">Home Prices</h3>
+                <p className="text-slate-400 text-sm">Las Vegas Valley single-family median: $476,000, November 2026 (Las Vegas REALTORS®)</p>
               </div>
               <div className="text-center">
                 <Users className="h-12 w-12 text-purple-400 mx-auto mb-3" />
@@ -229,14 +228,17 @@ export default function RelocationPage() {
                   <div className="flex justify-between items-start mb-2">
                     <h3 className="font-bold text-lg text-slate-900">{area.name}</h3>
                     <span className="bg-blue-100 text-blue-800 text-xs font-semibold px-2 py-1 rounded">
-                      From {area.from}
+                      {area.from} median
                     </span>
                   </div>
-                  <p className="text-sm text-blue-600 mb-3">Best for: {area.best}</p>
+                  <p className="text-sm text-blue-600 mb-3">Features: {area.best}</p>
                   <p className="text-slate-600 text-sm">{area.highlights}</p>
                 </div>
               ))}
             </div>
+            <p className="text-center text-xs text-slate-500 mt-4">
+              Median sale price, all residential, November 2026. Source: Rechat market data, each area as Rechat names it.
+            </p>
             <div className="text-center mt-8">
               <Link href="/neighborhoods" className="text-blue-600 hover:text-blue-700 font-semibold inline-flex items-center">
                 Explore All Neighborhoods <ArrowRight className="h-4 w-4 ml-2" />
@@ -307,28 +309,25 @@ export default function RelocationPage() {
             <h2 className="text-2xl font-bold mb-4 text-center">Moving from California?</h2>
             <p className="text-blue-100 text-center max-w-3xl mx-auto mb-8">
               California to Nevada is one of the most popular relocation routes in the country. 
-              Thousands of California families move to Las Vegas each year seeking lower costs, 
-              no state income tax, and a better quality of life. Here's what the numbers look like.
+              Many California buyers move to Las Vegas for lower home prices and no state personal
+              income tax. Compare your own numbers with these.
             </p>
             <div className="grid md:grid-cols-2 gap-8">
               <div>
                 <h3 className="font-bold text-lg mb-3">What You'll Save</h3>
                 <ul className="space-y-2 text-blue-100">
-                  <li>• <strong>State income tax:</strong> 0% vs CA's up to 13.3%</li>
-                  <li>• <strong>Home prices:</strong> 40-60% lower than LA/SF</li>
-                  <li>• <strong>Property taxes:</strong> Typically lower rates</li>
-                  <li>• <strong>Cost of living:</strong> 30-40% less overall</li>
-                  <li>• <strong>Example:</strong> $200K earner saves $20K+ in taxes annually</li>
+                  <li>• <strong>State income tax:</strong> Nevada has none</li>
+                  <li>• <strong>Valley median:</strong> $476,000 single-family, $263,500 condo (Nov 2026, Las Vegas REALTORS®)</li>
+                  <li>• <strong>FHA loan limit:</strong> $541,287 in Clark County (2026)</li>
+                  <li>• <strong>30-year rate:</strong> 7.21%, week of Dec 24, 2026 (Freddie Mac)</li>
                 </ul>
               </div>
               <div>
                 <h3 className="font-bold text-lg mb-3">What You'll Gain</h3>
                 <ul className="space-y-2 text-blue-100">
-                  <li>• <strong>More home:</strong> 50%+ more space for your budget</li>
-                  <li>• <strong>Short commutes:</strong> 20-30 min vs 60+ in CA</li>
                   <li>• <strong>Outdoor recreation:</strong> Red Rock, Lake Mead, skiing</li>
                   <li>• <strong>Entertainment:</strong> World-class dining, shows, sports</li>
-                  <li>• <strong>Easy visits back:</strong> 4-hour drive, 1-hour flight to SoCal</li>
+                  <li>• <strong>Easy visits back:</strong> drive or fly to Southern California</li>
                 </ul>
               </div>
             </div>
@@ -393,12 +392,12 @@ export default function RelocationPage() {
                   a: "Absolutely. Dr. Jan provides virtual tours, video walkthroughs, and detailed neighborhood analysis so you can purchase confidently before relocating. Many clients buy their Las Vegas home without ever visiting in person until closing day.",
                 },
                 {
-                  q: "What are the best areas for families relocating to Las Vegas?",
-                  a: "Summerlin, Henderson (especially Green Valley and Inspirada), and Skye Canyon are popular for their parks, trails, and newer schools. School ratings and police crime maps are public, and Dr. Jan can match you with the right area based on your specific priorities—commute, budget, size, and lifestyle.",
+                  q: "How do I pick an area before I move?",
+                  a: "List what matters to you: price, square footage, bedrooms, lot size, parks, commute times and the names of nearby schools (check zoning with CCSD). Dr. Jan can compare Summerlin, Henderson, Skye Canyon, Iron Mountain Ranch and other areas against that list.",
                 },
                 {
                   q: "How does the cost of living compare to California?",
-                  a: "Las Vegas costs about 30-40% less than LA/Orange County and 50%+ less than San Francisco. The biggest savings come from no state income tax (California charges up to 13.3%) and significantly lower housing costs. A family earning $200K in California could save $20,000+ annually just in state taxes.",
+                  a: "Nevada has no state personal income tax, and the Las Vegas Valley single-family median was $476,000 in November 2026 (Las Vegas REALTORS®). Compare those numbers with your own California costs; a tax adviser can estimate your tax difference.",
                 },
                 {
                   q: "Do you help coordinate the sale of my current home too?",
@@ -406,11 +405,11 @@ export default function RelocationPage() {
                 },
                 {
                   q: "What's the job market like in Las Vegas?",
-                  a: "Las Vegas has diversified beyond gaming and hospitality. Major growth sectors include healthcare (Intermountain Health, UMC), technology (Switch, various startups), sports (Raiders, Golden Knights, Aces), logistics (Amazon), and professional services. The economy is growing faster than the national average.",
+                  a: "Las Vegas has jobs well beyond gaming and hospitality, including healthcare, technology, pro sports, logistics and professional services. Check current openings in your field before you move.",
                 },
                 {
-                  q: "Is Las Vegas safe for families?",
-                  a: "Henderson Police and LVMPD both publish crime data online, so you can compare Summerlin, Green Valley, Inspirada, and any other neighborhood yourself. Dr. Jan can point you to those sources for any area you're considering.",
+                  q: "Where can I find crime data for an area?",
+                  a: "Crime data is public. The Henderson Police Department and the Las Vegas Metropolitan Police Department (LVMPD) both publish crime maps online, so you can look up any area you are considering.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">
@@ -451,7 +450,7 @@ export default function RelocationPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="relocate" />
       <Footer />

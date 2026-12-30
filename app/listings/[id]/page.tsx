@@ -47,7 +47,7 @@ const DEMO_PROPERTIES: Record<
   },
   "2": {
     id: "2",
-    name: "Spacious Family Home",
+    name: "3-Bedroom Home",
     location: "Henderson, NV",
     price: "$625,000",
     image: FEATURED_PROPERTY_IMAGES.henderson.src,
@@ -57,7 +57,7 @@ const DEMO_PROPERTIES: Record<
     squareFeet: 2400,
     yearBuilt: 2012,
     description:
-      "Spacious Henderson family home with a bright open floor plan, covered patio, and mature landscaping. Convenient to parks, shopping, and the 215 corridor.",
+      "3-bedroom, 2-bath Henderson home with a bright open floor plan, covered patio, and mature landscaping. Convenient to parks, shopping, and the 215 corridor.",
   },
   "3": {
     id: "3",

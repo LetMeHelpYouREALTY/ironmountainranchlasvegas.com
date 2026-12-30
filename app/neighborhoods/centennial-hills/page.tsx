@@ -5,18 +5,19 @@ import { Phone, Mountain, Users, ShoppingBag, Home as HomeIcon } from "lucide-re
 import type { Metadata } from "next";
 import ImrHyperlocalBand from "@/components/sections/ImrHyperlocalBand";
 import PageHeroImage from "@/components/sections/PageHeroImage";
+import AreaMarketStats from "@/components/sections/AreaMarketStats";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/neighborhoods/centennial-hills" },
   title: "Centennial Hills Homes | Las Vegas Homes",
   description:
-    "Find Centennial Hills homes — Homes by Dr. Jan Duffy. Dr. Jan Duffy specializes in this established northwest community. Median price $495K. Call (702) 500-1955.",
+    "Find Centennial Hills homes — Homes by Dr. Jan Duffy. Dr. Jan Duffy helps buyers and sellers in this northwest Las Vegas area. Call (702) 500-1955.",
   keywords: [
     "Centennial Hills Homes",
     "Centennial Hills homes for sale",
     "Centennial Hills Las Vegas",
     "northwest Las Vegas real estate",
-    "family homes Las Vegas",
+    "northwest Las Vegas homes for sale",
   ],
 };
 
@@ -29,15 +30,15 @@ const faqSchema = {
       name: "What is the current median home price in Centennial Hills?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Centennial Hills' median home price is $495,000, up 4.8% year-over-year. Prices range from $380,000 for smaller homes to over $900,000 for larger properties with mountain views.",
+        text: "In November 2026 the median Centennial Hills sale price was $470,000, up 5.0% from November 2025, with 156 homes sold, 37 days on market and 1,066 homes listed for sale (Rechat market data). 2,684 homes sold there from December 2025 through November 2026.",
       },
     },
     {
       "@type": "Question",
-      name: "Is Centennial Hills a good family neighborhood?",
+      name: "What parks and amenities are in Centennial Hills?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, Centennial Hills is one of Las Vegas's best family neighborhoods with nearby public schools, streets, multiple parks including Centennial Hills Park, and convenient shopping at Centennial Center.",
+        text: "Centennial Hills has City of Las Vegas parks including Centennial Hills Park at 7101 N. Buffalo Dr., the Centennial Hills YMCA and library, and shopping at Centennial Center. Homes range from townhomes to larger single-family homes. Schools are assigned by address, so check zoning with CCSD.",
       },
     },
     {
@@ -45,7 +46,7 @@ const faqSchema = {
       name: "How far is Centennial Hills from the Las Vegas Strip?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Centennial Hills is approximately 20-25 minutes from the Strip via US-95. The community offers easy freeway access and a suburban setting away from tourist areas.",
+        text: "US-95 is the main route from Centennial Hills to the Strip; drive time depends on where you start and on traffic.",
       },
     },
     {
@@ -96,44 +97,20 @@ export default function CentennialHillsPage() {
 
           <PageHeroImage pathname="/neighborhoods/centennial-hills" />
 
-          {/* Market Stats */}
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
-            <h2 className="text-2xl font-bold mb-8 text-center">
-              Centennial Hills Market | January 2026
-            </h2>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-              <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$495,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">25 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold mb-1">203</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+4.8%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
-              </div>
-            </div>
-          </section>
+          {/* Market Stats — Rechat market data */}
+          <AreaMarketStats area="centennial-hills" />
 
           {/* Main Content */}
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="prose prose-lg max-w-none text-slate-700">
               <h2 className="text-3xl font-bold text-slate-900 mb-6">
-                Centennial Hills: Northwest Las Vegas's Established Family Community
+                Centennial Hills: Parks, Shopping and Mountain Views in Northwest Las Vegas
               </h2>
               <p>
-                <strong>Centennial Hills</strong> represents the best of established northwest Las Vegas
-                living. While newer communities like Skye Canyon attract attention, Centennial Hills
-                offers something they can't: older neighborhoods with proven schools, established
-                landscaping, and a genuine sense of community built over nearly two decades.
-                <strong> Homes by Dr. Jan Duffy</strong> helps families discover why
-                Centennial Hills remains one of the valley's most desirable addresses.
+                <strong>Centennial Hills</strong> is the northwest Las Vegas area around US-95, with
+                neighborhoods built over many years, mature landscaping on older streets, and newer
+                communities such as Skye Canyon nearby. <strong>Homes by Dr. Jan Duffy</strong> helps
+                buyers and sellers compare its neighborhoods street by street.
               </p>
               <p>
                 The community's appeal starts with location. Positioned at the base of the mountains
@@ -144,8 +121,8 @@ export default function CentennialHillsPage() {
               </p>
               <p>
                 <strong>Homes by Dr. Jan Duffy</strong> has represented
-                Centennial Hills families since the community's earliest phases. Dr. Jan Duffy knows
-                which streets offer the best mountain views, which school zones are most sought-after,
+                Centennial Hills buyers and sellers. Dr. Jan Duffy knows
+                which streets offer the best mountain views, how to check school zoning with CCSD,
                 and which HOAs maintain their communities to the highest standards. This deep local
                 knowledge, combined with Dr. Jan's commitment to client service, ensures Centennial
                 Hills buyers and sellers receive exceptional representation.
@@ -157,13 +134,12 @@ export default function CentennialHillsPage() {
                 <div className="bg-slate-50 p-6 rounded-xl">
                   <div className="flex items-center mb-4">
                     <Users className="h-8 w-8 text-blue-600 mr-3" />
-                    <h4 className="font-bold text-slate-900 text-lg">Established Family Community</h4>
+                    <h4 className="font-bold text-slate-900 text-lg">Parks and Community Spaces</h4>
                   </div>
                   <p className="text-slate-600">
-                    Centennial Hills has matured into a true community where neighbors know each other
-                    and families put down roots. The area features multiple established parks including
-                    the popular Centennial Hills Park, community events throughout the year, and the
-                    kind of neighborhood stability that creates lifelong friendships and strong property values.
+                    Centennial Hills Park on N. Buffalo Dr., the Centennial Hills YMCA and library, and
+                    neighborhood parks give the area plenty of open space, with mature trees on many
+                    older streets.
                   </p>
                 </div>
                 <div className="bg-slate-50 p-6 rounded-xl">
@@ -175,7 +151,7 @@ export default function CentennialHillsPage() {
                     Centennial Center provides residents with comprehensive shopping, dining, and
                     entertainment options without leaving the neighborhood. Major retailers like Target,
                     Costco, and Home Depot anchor the center, while diverse restaurants and services
-                    meet daily needs. Downtown Summerlin is also just minutes away.
+                    meet daily needs. Downtown Summerlin is a drive south and west.
                   </p>
                 </div>
               </div>
@@ -184,13 +160,14 @@ export default function CentennialHillsPage() {
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Centennial Hills School Districts</h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Centennial Hills is served by established, well-regarded schools with proven track records:
+                  Centennial Hills is served by the Clark County School District. Some campuses are listed
+                  below; check zoning for any address with CCSD:
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Elementary Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Ober Elementary (8/10)</li>
+                      <li>• Ober Elementary</li>
                       <li>• Cashman Elementary</li>
                       <li>• Scherkenbach Elementary</li>
                       <li>• Hummel Elementary</li>
@@ -200,7 +177,7 @@ export default function CentennialHillsPage() {
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Middle & High Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Centennial High School (7/10)</li>
+                      <li>• Centennial High School</li>
                       <li>• Shadow Ridge High School</li>
                       <li>• Arbor View High School</li>
                       <li>• Becker Middle School</li>
@@ -220,30 +197,6 @@ export default function CentennialHillsPage() {
                 </div>
               </div>
 
-              {/* Commute Times */}
-              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Commute Times from Centennial Hills</h3>
-              <div className="not-prose overflow-x-auto">
-                <table className="w-full bg-white border border-slate-200 rounded-lg">
-                  <thead className="bg-slate-50">
-                    <tr>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Destination</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Distance</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Drive Time</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Rush Hour</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-slate-200">
-                    <tr><td className="px-4 py-3">Downtown Summerlin</td><td className="px-4 py-3">6 miles</td><td className="px-4 py-3">12 min</td><td className="px-4 py-3">18-25 min</td></tr>
-                    <tr className="bg-slate-50"><td className="px-4 py-3">Las Vegas Strip</td><td className="px-4 py-3">15 miles</td><td className="px-4 py-3">22 min</td><td className="px-4 py-3">30-45 min</td></tr>
-                    <tr><td className="px-4 py-3">McCarran Airport (LAS)</td><td className="px-4 py-3">18 miles</td><td className="px-4 py-3">25 min</td><td className="px-4 py-3">35-50 min</td></tr>
-                    <tr className="bg-slate-50"><td className="px-4 py-3">Downtown Las Vegas</td><td className="px-4 py-3">12 miles</td><td className="px-4 py-3">18 min</td><td className="px-4 py-3">25-40 min</td></tr>
-                    <tr><td className="px-4 py-3">Henderson</td><td className="px-4 py-3">25 miles</td><td className="px-4 py-3">30 min</td><td className="px-4 py-3">45-60 min</td></tr>
-                  </tbody>
-                </table>
-              </div>
-              <p className="text-slate-600 text-sm mt-2 not-prose">
-                Centennial Hills' proximity to US-95 provides excellent north-south access throughout the valley.
-              </p>
 
               {/* Shopping & Amenities */}
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Shopping, Dining & Healthcare</h3>
@@ -263,7 +216,7 @@ export default function CentennialHillsPage() {
                     <li><strong>Centennial Hills Hospital:</strong> Full-service hospital, 24/7 ER, maternity center</li>
                     <li><strong>Southwest Medical:</strong> Multiple primary care and urgent care locations</li>
                     <li><strong>Dignity Health:</strong> Clinics and specialty services</li>
-                    <li><strong>VA Medical Center:</strong> 10 minutes for veteran services</li>
+                    <li><strong>VA Southern Nevada Medical Center:</strong> veteran services in North Las Vegas</li>
                   </ul>
                 </div>
               </div>
@@ -276,31 +229,27 @@ export default function CentennialHillsPage() {
                 </p>
                 <div className="grid md:grid-cols-2 gap-4">
                   <ul className="text-slate-600 text-sm space-y-2">
-                    <li><strong>Centennial Hills Park:</strong> 120 acres with sports fields, playground, skate park, dog park</li>
+                    <li><strong>Centennial Hills Park:</strong> 7101 N. Buffalo Dr. — sports fields, playground, skate park, dog park</li>
                     <li><strong>Centennial Hills YMCA:</strong> Full fitness facility, pools, youth programs</li>
                     <li><strong>Centennial Hills Library:</strong> Modern library with programs and events</li>
                   </ul>
                   <ul className="text-slate-600 text-sm space-y-2">
-                    <li><strong>Angel Park Golf Club:</strong> Two public courses, 36 holes of golf</li>
-                    <li><strong>Floyd Lamb Park:</strong> 15 minutes—680 acres, lakes, wildlife viewing</li>
+                    <li><strong>Angel Park Golf Club:</strong> Public golf courses</li>
+                    <li><strong>Floyd Lamb Park at Tule Springs:</strong> 680-acre city park with ponds, trails, and wildlife</li>
                     <li><strong>Mountain Trails:</strong> Easy access to BLM land for hiking and biking</li>
                   </ul>
                 </div>
               </div>
 
               <p className="mt-8">
-                The current market shows <strong>203 active listings</strong> with homes averaging
-                <strong> 25 days on market</strong>. The median price of <strong>$495,000</strong>
-                represents solid 4.8% year-over-year appreciation while remaining more accessible
-                than Summerlin's higher-priced neighborhoods. Properties range from $380,000 for
-                smaller homes to over $900,000 for larger properties with premium lots and views.
+                In November 2026 the median Centennial Hills sale price was $470,000, up 5.0% from November 2025, with 156 homes sold, 37 days on market and 1,066 homes listed for sale (Rechat market data). 2,684 homes sold there from December 2025 through November 2026. Monthly figures move around, so Dr. Jan prices from recent sales of similar homes nearby.
               </p>
               <p>
                 Working with <strong>Homes by Dr. Jan Duffy</strong> in Centennial Hills means
                 partnering with agents who understand the community's evolution and can identify
                 properties that represent genuine value. Dr. Jan Duffy helps buyers look beyond
                 surface features to evaluate factors that matter long-term: construction quality,
-                lot positioning, HOA health, and school quality. That expertise translates into
+                lot positioning, HOA finances, and CCSD school zoning. That expertise translates into
                 better purchase decisions and stronger long-term investments.
               </p>
             </div>
@@ -333,19 +282,15 @@ export default function CentennialHillsPage() {
                   What is the current median home price in Centennial Hills?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Centennial Hills' median home price is $495,000, up 4.8%
-                  year-over-year. Prices range from $380,000 for smaller homes to over $900,000
-                  for larger properties with mountain views.
+                  In November 2026 the median Centennial Hills sale price was $470,000, up 5.0% from November 2025, with 156 homes sold, 37 days on market and 1,066 homes listed for sale (Rechat market data). 2,684 homes sold there from December 2025 through November 2026.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  Is Centennial Hills a good family neighborhood?
+                  What parks and amenities are in Centennial Hills?
                 </h3>
                 <p className="text-slate-600">
-                  Yes, Centennial Hills is one of Las Vegas's best family neighborhoods with
-                  nearby public schools, streets, multiple parks including Centennial Hills
-                  Park, and convenient shopping at Centennial Center.
+                  Centennial Hills has City of Las Vegas parks including Centennial Hills Park at 7101 N. Buffalo Dr., the Centennial Hills YMCA and library, and shopping at Centennial Center. Homes range from townhomes to larger single-family homes. Schools are assigned by address, so check zoning with CCSD.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -353,9 +298,7 @@ export default function CentennialHillsPage() {
                   How far is Centennial Hills from the Las Vegas Strip?
                 </h3>
                 <p className="text-slate-600">
-                  Centennial Hills is approximately 20-25 minutes from the Strip via US-95.
-                  The community offers easy freeway access while maintaining a suburban,
-                  suburban setting away from tourist areas.
+                  US-95 is the main route from Centennial Hills to the Strip; drive time depends on where you start and on traffic.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -378,7 +321,7 @@ export default function CentennialHillsPage() {
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Contact Dr. Jan Duffy, your Centennial Hills Homes expert,
-              for guidance in this established family community.
+              for guidance anywhere in Centennial Hills.
             </p>
             <a
               href="tel:+17025001955"
@@ -399,9 +342,9 @@ export default function CentennialHillsPage() {
               Comparing with Iron Mountain Ranch?
             </h2>
             <p className="text-slate-600 text-sm mb-4">
-              Dr. Jan Duffy&apos;s hyperlocal specialty is Iron Mountain Ranch in northwest Las
-              Vegas (89131) — 9 gated villages, 2,000&ndash;4,500 sq ft homes, and a median list
-              price near $535,000 at about $235/sq ft.
+              Dr. Jan Duffy&apos;s home base is Iron Mountain Ranch in northwest Las
+              Vegas (89131 &amp; 89143) — 1,703 homes, with 64 sales at an average of $496,700
+              from December 2025 through November 2026 (Rechat market data).
             </p>
             <Link
               href="/neighborhoods/iron-mountain-ranch"
@@ -411,7 +354,7 @@ export default function CentennialHillsPage() {
             </Link>
           </div>
         </section>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: August 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="neighborhood" />
       <Footer />

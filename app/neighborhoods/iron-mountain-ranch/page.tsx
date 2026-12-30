@@ -14,12 +14,11 @@ import {
 } from "@/lib/schema";
 import PageHeroImage from "@/components/sections/PageHeroImage";
 import ImrNearbyAmenities from "@/components/sections/ImrNearbyAmenities";
-import { DECATUR_RETAIL_CORRIDOR } from "@/lib/imr-nearby";
 
 export const metadata: Metadata = {
   title: "Iron Mountain Ranch Homes for Sale | REALTOR® Services | Las Vegas 89131",
   description:
-    "Iron Mountain Ranch homes for sale in northwest Las Vegas (89131 & 89143). 9 gated villages, 2,000–4,500 sq ft homes, median $535K. Dr. Jan Duffy, your Iron Mountain Ranch REALTOR®. Call (702) 500-1955.",
+    "Iron Mountain Ranch homes for sale in northwest Las Vegas (89131 & 89143). 1,703 homes; 64 sales averaging $496,700 in the 12 months to Nov 2026 (Rechat). Dr. Jan Duffy, (702) 500-1955.",
   keywords: [
     "Iron Mountain Ranch homes for sale",
     "Iron Mountain Ranch Las Vegas",
@@ -33,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Iron Mountain Ranch Homes for Sale | Dr. Jan Duffy",
     description:
-      "9 gated villages, ~1,700 homes, median list ~$535K (August 2026). Your Iron Mountain Ranch REALTOR®.",
+      "1,703 homes in northwest Las Vegas; 64 sales at a $496,700 average, Dec 2025 – Nov 2026 (Rechat market data).",
     url: `${siteConfig.url}/neighborhoods/iron-mountain-ranch`,
     type: "website",
   },
@@ -42,41 +41,43 @@ export const metadata: Metadata = {
   },
 };
 
+const imr = marketStats.ironMountainRanch;
+
 const imrFaqs = [
   {
-    question: "What is the current median home price in Iron Mountain Ranch?",
+    question: "What do homes sell for in Iron Mountain Ranch?",
     answer:
-      "As of mid-2026, the median list price in Iron Mountain Ranch is approximately $535,000 at about $235 per square foot. Homes range from around $400,000 to over $1 million, with most activity between $550,000 and $725,000 for 2,200–3,400 square foot homes.",
+      "Rechat market data shows 64 Iron Mountain Ranch sales from December 2025 through November 2026, at an average of $496,700, or about $214 a square foot. Only three to eight homes sell in a typical month, so a single month's median can swing by $100,000 or more.",
   },
   {
     question: "Where is Iron Mountain Ranch located?",
     answer:
-      "Iron Mountain Ranch is an 850-acre master-planned community in northwest Las Vegas, ZIP codes 89131 and 89143, within the Centennial Hills area north of Providence. It sits along Iron Mountain Road with quick access to US-95 and the 215 Beltway, minutes from Floyd Lamb Park and Tule Springs Fossil Beds National Monument.",
+      "Iron Mountain Ranch is in northwest Las Vegas, ZIP codes 89131 and 89143, near Iron Mountain Road and N. Decatur Blvd. In a straight line it is about 2.7 miles from Floyd Lamb Park at Tule Springs and about 3.6 miles from Tule Springs Fossil Beds National Monument (map coordinates, checked December 26, 2026).",
   },
   {
-    question: "Where do Iron Mountain Ranch residents shop and dine nearby?",
+    question: "How many homes are in Iron Mountain Ranch?",
     answer:
-      "Daily needs are covered by the Iron Mountain Road commercial center. Dr. Jan's northwest office is at 7960 N Decatur Blvd, Suite B, North Las Vegas, NV 89085 — about 8 minutes away in the Decatur & Grand Teton retail corridor — with Centennial Hills retail and hospital about 10 minutes south.",
+      "The Iron Mountain Ranch Landscape Maintenance Association, established in 2002, covers 1,703 homes, according to the association's resident portal managed by FirstService Residential.",
   },
   {
     question: "Are Iron Mountain Ranch neighborhoods gated?",
     answer:
-      "Iron Mountain Ranch is organized into 9 villages and several of them have gated access. The community totals approximately 1,700 single-family homes and townhomes built primarily between 2001 and 2008 with Mediterranean and Tuscan architectural styling.",
+      "Some sections have gated streets and others do not. Dr. Jan confirms gate access for a specific address before you write an offer.",
   },
   {
     question: "Does Iron Mountain Ranch have an HOA?",
     answer:
-      "Iron Mountain Ranch operates under a Landscape Maintenance Association (LMA) plus village-level associations. The LMA maintains parks, green belts, and common elements. Typical combined dues run about $95–$185 per month as of 2026 — lower than most Summerlin or Henderson master plans.",
+      "Yes. Every home is in the Iron Mountain Ranch Landscape Maintenance Association, which looks after shared landscaping and parks, and many sections also have their own association with separate dues. Get the exact amounts from the resale package: under Nevada law (NRS 116.4109) the seller must provide it, and you can cancel in writing within five days of receiving it.",
+  },
+  {
+    question: "Which schools are near Iron Mountain Ranch?",
+    answer:
+      "Clark County School District campuses within about a mile include Kitty McDonough Ward Elementary, Howard Heckethorn Elementary, Anthony Saville Middle and Shadow Ridge High. Schools are assigned by address, so check zoning for any home with CCSD.",
   },
   {
     question: "How quickly do Iron Mountain Ranch homes sell?",
     answer:
-      "Median days on market is currently about 27 days, with roughly 28 active listings community-wide. Inventory is limited, so buyers benefit from real-time listing alerts and sellers benefit from village-specific pricing.",
-  },
-  {
-    question: "Why hire an Iron Mountain Ranch specialist REALTOR®?",
-    answer:
-      "With only about 28 active listings across 9 villages, hyperlocal knowledge matters: which villages are gated, what the LMA covers, how lot sizes vary, and what identical floor plans closed for last month. Dr. Jan Duffy tracks every Iron Mountain Ranch sale and provides free village-specific valuations. Call (702) 500-1955.",
+      "About 45 days on market on average over the 12 months to November 2026, with 26 homes listed for sale in November 2026 (Rechat market data). Monthly figures ranged from 2 to 175 days because so few homes sell each month.",
   },
 ];
 
@@ -86,48 +87,48 @@ const imrGeoSchema = combineSchemas(
   generateWebPageSchema({
     name: "Iron Mountain Ranch Homes for Sale | REALTOR® Services",
     description:
-      "Iron Mountain Ranch homes for sale in northwest Las Vegas (89131 & 89143). Market stats, gated villages, and REALTOR® services from Dr. Jan Duffy.",
+      "Iron Mountain Ranch homes for sale in northwest Las Vegas (89131 & 89143). Dated Rechat sales figures, nearby parks and schools, and REALTOR® services from Dr. Jan Duffy.",
     url: pageUrl,
     datePublished: "2026-02-01",
-    dateModified: "2026-08-03",
+    dateModified: "2026-12-26",
     speakableCssSelectors: ["#tldr", "#faq"],
   }),
   generateNeighborhoodSchema({
     name: "Iron Mountain Ranch",
     slug: "iron-mountain-ranch",
     description:
-      "Iron Mountain Ranch is an 850-acre master-planned community in northwest Las Vegas (ZIP 89131 & 89143) with about 9 gated villages and roughly 1,700 homes. Median list price about $535,000 as of August 2026.",
-    medianPrice: marketStats.ironMountainRanch.medianPriceFormatted,
-    latitude: 36.3232125,
-    longitude: -115.2871094,
+      "Iron Mountain Ranch is a northwest Las Vegas community (ZIP 89131 & 89143) of 1,703 homes under one landscape maintenance association. Rechat market data: 64 sales at an average of $496,700, December 2025 – November 2026.",
+    medianPrice: imr.avgSalePriceFormatted,
+    latitude: 36.3109762,
+    longitude: -115.2220559,
     containedIn: "Las Vegas",
   }),
   generateFAQSchema(imrFaqs),
   generateHowToSchema({
     name: "How to buy a home in Iron Mountain Ranch",
     description:
-      "Steps to buy in Iron Mountain Ranch, Las Vegas, with a hyperlocal REALTOR® who tracks all 9 villages.",
+      "Steps to buy in Iron Mountain Ranch, Las Vegas, with a REALTOR® who tracks every sale in the community.",
     totalTime: "P30D",
     steps: [
       {
-        name: "Define village and budget",
-        text: "Decide which Iron Mountain Ranch villages fit your lot, gate, and budget needs. Typical resale activity is $550,000–$725,000 for 2,200–3,400 sq ft homes.",
+        name: "Choose sections and budget",
+        text: "Decide which Iron Mountain Ranch sections fit your lot, gate, and budget needs. Over the 12 months to November 2026 the average sale was $496,700 (Rechat market data).",
       },
       {
-        name: "Get village-specific comps",
-        text: "Ask Dr. Jan Duffy for a live MLS comp pull by village — not a zip-code average. Call (702) 500-1955.",
+        name: "Get comps near the home",
+        text: "Ask Dr. Jan Duffy for recent sales of similar homes in the same section — not a ZIP-code average. Call (702) 500-1955.",
       },
       {
         name: "Set listing alerts",
-        text: "With only about 28 active listings community-wide, enable same-day alerts so you can tour before inventory is gone.",
+        text: "26 homes were listed for sale in November 2026 (Rechat market data), so set up instant alerts to tour new listings quickly.",
       },
       {
-        name: "Tour and verify dues",
-        text: "Confirm LMA and village association dues (typically $95–$185/mo combined) and school zoning for the exact address before offering.",
+        name: "Tour and verify dues and schools",
+        text: "Get the landscape association and section association dues from the resale package, and check school zoning for the exact address with CCSD, before offering.",
       },
       {
         name: "Write a competitive offer",
-        text: "Use village closed comps and current days-on-market (~27) to price and negotiate with confidence.",
+        text: "Use recent closed sales and days on market for similar homes to price and negotiate.",
       },
     ],
   }),
@@ -165,25 +166,25 @@ const realtorServices = [
     icon: Search,
     title: "Buyer Representation in Iron Mountain Ranch",
     description:
-      "Real-time alerts the moment a home hits the market in any of the 9 villages — often before public portals update. Village-by-village guidance on gates, lot sizes, LMA dues, and floor plans. Offer strategy built from actual closed comps, not zip-code averages.",
+      "Instant alerts when a home is listed anywhere in Iron Mountain Ranch. Section-by-section guidance on gates, lot sizes, association dues, and floor plans. Offer strategy built from actual closed sales, not ZIP-code averages.",
   },
   {
     icon: TrendingUp,
     title: "Listing & Selling Services",
     description:
-      "Village-specific pricing using every comparable sale in Iron Mountain Ranch, professional photography that showcases Gass Peak views and oversized lots, and local global marketing reach. Well-priced homes here sell in about 27 days.",
+      "Pricing from comparable Iron Mountain Ranch sales, professional photography that shows the home and its Gass Peak views, and marketing to buyers across the valley and out of state.",
   },
   {
     icon: Calculator,
     title: "Free Iron Mountain Ranch Home Valuation",
     description:
-      "A live comp pull from your specific village — adjusted for lot size, upgrades, and floor plan — not an automated estimate. No obligation. Know what your home is worth in today's market within 24 hours.",
+      "A comparative market analysis (CMA) — a price estimate built from recent nearby sales and adjusted for lot size, upgrades, and floor plan — not an automated estimate. No obligation.",
   },
   {
     icon: Shield,
     title: "Off-Market & Pre-Listing Access",
     description:
-      "With only ~28 active listings at a time, the best opportunities often trade quietly. Dr. Jan's Iron Mountain Ranch owner network surfaces pre-listing and off-market homes for serious buyers.",
+      "With 26 homes listed for sale in November 2026 (Rechat market data), some opportunities trade before they reach the open market. Dr. Jan's owner contacts can surface pre-listing homes for serious buyers.",
   },
 ];
 
@@ -214,41 +215,46 @@ export default function IronMountainRanchPage() {
               Iron Mountain Ranch Homes for Sale
             </h1>
             <p className="text-xl text-slate-600">
-              9 gated villages, roughly 1,700 homes, and Gass Peak views in northwest Las Vegas
-              (89131 &amp; 89143). Dr. Jan Duffy tracks every listing and every sale in{" "}
-              <strong>Iron Mountain Ranch</strong> — buyer representation, listing services, and
-              free village-specific valuations.
+              {imr.totalHomes} homes near Iron Mountain Road in northwest Las Vegas (89131 &amp;
+              89143), with Gass Peak to the north and Floyd Lamb Park a few miles west. Dr. Jan
+              Duffy tracks every listing and every sale in <strong>Iron Mountain Ranch</strong> —
+              buyer representation, listing services, and free home valuations.
             </p>
           </div>
 
           <PageHeroImage pathname="/neighborhoods/iron-mountain-ranch" />
 
-          {/* Market Stats */}
+          {/* Market Stats — Rechat market data, 12 months */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Iron Mountain Ranch Real Estate Market | August 2026
+              Iron Mountain Ranch Home Sales | 12 Months to November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$535,000</div>
-                <div className="text-slate-300 text-sm">Median List Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">{imr.homesSold12mo}</div>
+                <div className="text-slate-300 text-sm">Homes Sold</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">27 Days</div>
-                <div className="text-slate-300 text-sm">Median Days on Market</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">{imr.avgSalePriceFormatted}</div>
+                <div className="text-slate-300 text-sm">Average Sale Price</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">~28</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">{imr.avgDaysOnMarket12mo} Days</div>
+                <div className="text-slate-300 text-sm">Average Days on Market</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$235</div>
-                <div className="text-slate-300 text-sm">Price per Sq Ft</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">${imr.avgPricePerSqFt12mo}</div>
+                <div className="text-slate-300 text-sm">Average Price per Sq Ft</div>
               </div>
             </div>
-            <p className="text-center text-slate-400 text-xs mt-6">
-              Source: MLS and public market data, verified August 2026. Values vary by village, lot,
-              and floor plan — call for a live comp pull.
+            <p className="text-center text-slate-300 text-sm mt-6">
+              {imr.activeListingsNov2026} homes were listed for sale and {imr.homesSoldNov2026} sold in
+              November 2026. Total sales over the 12 months: {imr.totalVolume12moFormatted}.
+            </p>
+            <p className="text-center text-slate-400 text-xs mt-3">
+              {imr.sourceLine}. Averages are total sales volume divided by homes sold; days and price
+              per square foot are weighted by monthly sales. Rechat data comes from a third-party
+              provider and can differ from MLS counts.
             </p>
           </section>
 
@@ -258,9 +264,9 @@ export default function IronMountainRanchPage() {
               REALTOR® Services in Iron Mountain Ranch
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-10">
-              Iron Mountain Ranch is a low-inventory community — about 28 homes on the market at any
-              time across 9 villages. That makes hyperlocal expertise the deciding factor for both
-              buyers and sellers. Here is exactly what Dr. Jan Duffy delivers.
+              Iron Mountain Ranch is a low-inventory community — 26 homes were listed for sale in
+              November 2026 (Rechat market data). Knowing the differences between sections matters
+              for both buyers and sellers. Here is exactly what Dr. Jan Duffy delivers.
             </p>
             <div className="grid md:grid-cols-2 gap-6">
               {realtorServices.map((service) => {
@@ -301,30 +307,26 @@ export default function IronMountainRanchPage() {
                 Iron Mountain Ranch: Northwest Las Vegas Living at the Base of Gass Peak
               </h2>
               <p>
-                <strong>Iron Mountain Ranch</strong> is an 850-acre master-planned community in the
-                Centennial Hills area of northwest Las Vegas, developed primarily between 2001 and
-                2008 with Mediterranean and Tuscan architectural styling. The community is organized
-                into <strong>9 villages</strong> — several of them gated — totaling approximately
-                1,700 single-family homes and townhomes, most with 3–4 bedrooms and 2,000 to 4,500
-                square feet of living space on larger-than-average lots.
+                <strong>Iron Mountain Ranch</strong> is a northwest Las Vegas resale community of{" "}
+                {imr.totalHomes} homes in ZIP codes 89131 and 89143. Every home belongs to the{" "}
+                <strong>Iron Mountain Ranch Landscape Maintenance Association</strong>, established in{" "}
+                {imr.lmaEstablished} and managed by FirstService Residential, which looks after shared
+                landscaping and parks. Many sections also have their own association, and some have
+                gated streets.
               </p>
               <p>
-                The community&apos;s backdrop is <strong>Gass Peak</strong>, the 6,937-foot high
-                point of the Las Vegas Range, and its northern edge borders open desert leading to
-                the Tule Springs Fossil Beds National Monument. Floyd Lamb Park — 680 acres of
-                lakes, lawns, and walking paths — is minutes away. A commercial center on Iron
-                Mountain Road handles daily needs. Our northwest office is at{" "}
-                <strong>7960 N Decatur Blvd, Suite B</strong> in the Decatur &amp; Grand Teton
-                retail corridor — about eight minutes away — with Centennial Hills retail and
-                Centennial Hills Hospital a short drive further south.
+                To the north is <strong>Gass Peak</strong> in the Las Vegas Range. A few miles west is{" "}
+                <strong>Floyd Lamb Park at Tule Springs</strong>, a 680-acre City of Las Vegas park
+                with fishing ponds, walking paths, horse trails, mountain bike trails and the historic
+                Tule Springs Ranch, and beyond it Tule Springs Fossil Beds National Monument. Our
+                northwest office is at <strong>7960 N Decatur Blvd, Suite B</strong> in the Decatur
+                &amp; Grand Teton retail corridor.
               </p>
               <p>
-                Unlike most Las Vegas master plans, Iron Mountain Ranch villages operate under a{" "}
-                <strong>Landscape Maintenance Association (LMA)</strong> plus village associations,
-                keeping typical combined dues around <strong>$95–$185 per month</strong> — well
-                below the carrying cost of comparable Summerlin or Henderson communities. Combined
-                with roughly $235 per square foot pricing, Iron Mountain Ranch delivers some of the
-                strongest square-footage value in the northwest valley.
+                Dues are not one number here: the landscape association charges every home, and a
+                section association may add its own amount. Under Nevada law (NRS 116.4109) the seller
+                must give you the resale package with the budget and current fees, and you can cancel
+                in writing within five days of receiving it.
               </p>
 
               {/* Community Highlights */}
@@ -333,12 +335,12 @@ export default function IronMountainRanchPage() {
                 <div className="bg-slate-50 p-6 rounded-xl">
                   <div className="flex items-center mb-4">
                     <Shield className="h-8 w-8 text-blue-600 mr-3" />
-                    <h4 className="font-bold text-slate-900 text-lg">Gated Villages &amp; Large Lots</h4>
+                    <h4 className="font-bold text-slate-900 text-lg">Gated Sections &amp; Varied Lots</h4>
                   </div>
                   <p className="text-slate-600">
-                    Several of the 9 villages feature gated access with low-traffic interior
-                    streets. Homes sit on generous lots — many with room for pools, RV parking, and
-                    custom landscaping — a rarity at this price point in the Las Vegas Valley.
+                    Some sections have gated streets; others are open. Lot sizes vary by section,
+                    so check the Clark County Assessor record for the exact lot size, and the
+                    association rules before planning a pool or RV parking.
                   </p>
                 </div>
                 <div className="bg-slate-50 p-6 rounded-xl">
@@ -347,10 +349,9 @@ export default function IronMountainRanchPage() {
                     <h4 className="font-bold text-slate-900 text-lg">Gass Peak Views &amp; Open Desert</h4>
                   </div>
                   <p className="text-slate-600">
-                    Elevated northwest positioning gives many homes unobstructed views of Gass Peak
-                    and the Sheep Range. Community parks, green belts, and walking paths are
-                    maintained by the LMA, and Floyd Lamb Park and Tule Springs trails are minutes
-                    from every village.
+                    Many homes look north toward Gass Peak and the Sheep Range; views depend on the
+                    lot. Neighborhood parks and landscaped common areas are kept up by the landscape
+                    association, and Floyd Lamb Park is about 2.7 miles away in a straight line.
                   </p>
                 </div>
               </div>
@@ -358,52 +359,53 @@ export default function IronMountainRanchPage() {
               {/* Schools */}
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Schools Serving Iron Mountain Ranch</h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
-                <p className="text-slate-700">
-                  Iron Mountain Ranch is served by the <strong>Clark County School District</strong>,
-                  with several charter and private options in the surrounding Centennial Hills area.
-                  School zoning is address-specific and can differ between villages — Dr. Jan
-                  provides exact school assignments for any home you are considering before you
-                  write an offer. Call (702) 500-1955 for zoning on a specific address.
+                <p className="text-slate-700 mb-4">
+                  Clark County School District campuses within about a mile of the community:
+                </p>
+                <ul className="text-slate-700 space-y-1 mb-4">
+                  <li>• Kitty McDonough Ward Elementary, 5555 Horse Dr., 89131</li>
+                  <li>• Howard Heckethorn Elementary, 5150 Whispering Sands Dr., 89131</li>
+                  <li>• Anthony Saville Middle School, 8101 N. Torrey Pines Dr., 89131</li>
+                  <li>• Shadow Ridge High School, 5050 Brent Ln., 89131</li>
+                </ul>
+                <p className="text-slate-600 text-sm">
+                  Schools are assigned by address and can differ between sections. Check zoning for
+                  any home with CCSD before you write an offer.
                 </p>
               </div>
 
-              {/* Commute Times */}
-              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Drive Times from Iron Mountain Ranch</h3>
+              {/* Distances */}
+              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Distances from Iron Mountain Ranch</h3>
               <div className="not-prose overflow-x-auto">
                 <table className="w-full bg-white border border-slate-200 rounded-lg">
                   <thead className="bg-slate-50">
                     <tr>
                       <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Destination</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Approx. Drive Time</th>
+                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Straight-line distance</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-200">
-                    <tr><td className="px-4 py-3">Floyd Lamb Park</td><td className="px-4 py-3">~5 min</td></tr>
-                    <tr className="bg-slate-50">
-                      <td className="px-4 py-3">
-                        N Decatur Blvd retail corridor (Grand Teton)
-                      </td>
-                      <td className="px-4 py-3">~{DECATUR_RETAIL_CORRIDOR.driveMinutesFromImr} min</td>
-                    </tr>
-                    <tr><td className="px-4 py-3">Centennial Hills Hospital &amp; retail corridor</td><td className="px-4 py-3">~10 min</td></tr>
-                    <tr className="bg-slate-50"><td className="px-4 py-3">Downtown Summerlin</td><td className="px-4 py-3">~20 min</td></tr>
-                    <tr><td className="px-4 py-3">Las Vegas Strip</td><td className="px-4 py-3">~30 min</td></tr>
-                    <tr className="bg-slate-50"><td className="px-4 py-3">Harry Reid International Airport</td><td className="px-4 py-3">~35 min</td></tr>
+                    <tr><td className="px-4 py-3">Floyd Lamb Park at Tule Springs</td><td className="px-4 py-3">about 2.7 miles</td></tr>
+                    <tr className="bg-slate-50"><td className="px-4 py-3">Centennial Hills Park</td><td className="px-4 py-3">about 2.7 miles</td></tr>
+                    <tr><td className="px-4 py-3">Tule Springs Fossil Beds National Monument</td><td className="px-4 py-3">about 3.6 miles</td></tr>
+                    <tr className="bg-slate-50"><td className="px-4 py-3">Centennial Hills Hospital</td><td className="px-4 py-3">about 3.9 miles</td></tr>
+                    <tr><td className="px-4 py-3">Fremont Street, downtown Las Vegas</td><td className="px-4 py-3">about 10.8 miles</td></tr>
+                    <tr className="bg-slate-50"><td className="px-4 py-3">Harry Reid International Airport</td><td className="px-4 py-3">about 16.3 miles</td></tr>
                   </tbody>
                 </table>
               </div>
               <p className="text-sm text-slate-500 mt-2">
-                Approximate off-peak drive times via US-95 and the 215 Beltway.
+                Measured from map coordinates on December 26, 2026. Driving distances and times are
+                longer and depend on route and traffic.
               </p>
 
               <p className="mt-8">
-                The current Iron Mountain Ranch market shows roughly <strong>28 active listings</strong>{" "}
-                with a median of <strong>27 days on market</strong> and a median list price of{" "}
-                <strong>$535,000</strong>. Most resale activity falls between $550,000 and $725,000
-                for 2,200–3,400 square foot homes, with select estates exceeding $1 million.
-                Because inventory is thin and villages price differently, both buyers and sellers
-                gain a measurable edge from village-level comparable data — exactly what Dr. Jan
-                Duffy provides on every Iron Mountain Ranch transaction.
+                Iron Mountain Ranch sold {imr.homesSold12mo} homes from December 2025 through
+                November 2026 at an average of {imr.avgSalePriceFormatted}, according to Rechat market
+                data, with {imr.activeListingsNov2026} homes listed for sale in November 2026. Because
+                so few homes sell each month and sections price differently, both buyers and sellers
+                gain from looking at recent sales of similar homes nearby — exactly what Dr. Jan Duffy
+                provides on every Iron Mountain Ranch transaction.
               </p>
             </div>
           </section>
@@ -453,7 +455,7 @@ export default function IronMountainRanchPage() {
               </Link>
               <Link href="/neighborhoods/skye-canyon" className="bg-white border border-slate-200 rounded-lg p-5 hover:shadow-lg hover:border-blue-300 transition-all">
                 <h3 className="font-bold text-slate-900 mb-1">Skye Canyon</h3>
-                <p className="text-slate-600 text-sm">Newer construction and resort amenities, ~10 minutes west of Iron Mountain Ranch.</p>
+                <p className="text-slate-600 text-sm">Newer construction and a community center, west of Iron Mountain Ranch.</p>
               </Link>
               <Link href="/neighborhoods/north-las-vegas" className="bg-white border border-slate-200 rounded-lg p-5 hover:shadow-lg hover:border-blue-300 transition-all">
                 <h3 className="font-bold text-slate-900 mb-1">North Las Vegas</h3>
@@ -468,7 +470,7 @@ export default function IronMountainRanchPage() {
               Buy or Sell in Iron Mountain Ranch
             </h2>
             <p className="text-xl text-blue-100 mb-8">
-              Live comps, off-market alerts, and village-by-village expertise from Dr. Jan Duffy —
+              Recent sales, new-listing alerts, and section-by-section knowledge from Dr. Jan Duffy —
               your Iron Mountain Ranch REALTOR® — Homes by Dr. Jan Duffy, Homes by Dr. Jan Duffy Nevada
               Properties.
             </p>
@@ -493,7 +495,7 @@ export default function IronMountainRanchPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: August 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <Footer />
     </>

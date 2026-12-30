@@ -65,7 +65,7 @@ export const businessInfo = {
   // Services - Each creates searchable fields in GBP
   services: [
     // Core Services
-    { name: "Iron Mountain Ranch Buyer & Seller Representation", description: "Hyperlocal expertise across all 9 Iron Mountain Ranch villages in northwest Las Vegas (89131 & 89143)" },
+    { name: "Iron Mountain Ranch Buyer & Seller Representation", description: "Buyer and seller help in every section of Iron Mountain Ranch in northwest Las Vegas (89131 & 89143)" },
     { name: "Iron Mountain Ranch Home Valuations", description: "Free village-specific CMAs using live Iron Mountain Ranch comps" },
     { name: "Buyer Representation", description: "Full-service home buying assistance" },
     { name: "Seller Representation", description: "List and sell your home for top dollar" },
@@ -154,14 +154,14 @@ export const gbpDescription = {
 With $127 million in closed transactions and hundreds of satisfied clients, Dr. Jan has earned a reputation for integrity, market knowledge, and personalized service. Whether you're a first-time buyer navigating the process, a luxury home seeker exploring The Ridges or MacDonald Highlands, or a California family relocating for Nevada's tax advantages, Dr. Jan provides the guidance you need to make confident real estate decisions.`,
 
   // Section 2: What/why - Value proposition (~250 words)
-  whatWeDo: `What sets Dr. Jan apart is a commitment to education and advocacy. Clients receive comprehensive market analysis, expert negotiation, and honest advice—not sales pressure. As your Iron Mountain Ranch REALTOR®, Dr. Jan offers village-specific marketing for sellers and same-day listing alerts for buyers.
+  whatWeDo: `What sets Dr. Jan apart is a commitment to education and advocacy. Clients receive comprehensive market analysis, expert negotiation, and honest advice—not sales pressure. As your Iron Mountain Ranch REALTOR®, Dr. Jan offers section-by-section pricing and marketing for sellers and same-day listing alerts for buyers.
 
 Specialized services include: buyer and seller representation, luxury home sales, 55+ active adult community expertise (Sun City Summerlin, Sun City Anthem, Del Webb Lake Las Vegas), California relocation assistance, probate and divorce real estate, investment property consulting, new construction representation, and first-time buyer programs including FHA, VA, and down payment assistance guidance.
 
 Dr. Jan's approach is simple: treat every client like family, know the market inside and out, and never stop working until the deal closes successfully.`,
 
   // Section 3: Where - Areas served (~250 words)
-  whereWeServe: `Dr. Jan's hyperlocal specialty is Iron Mountain Ranch — the 850-acre master-planned community in northwest Las Vegas (89131 and 89143) with 9 villages, gated neighborhoods, and Gass Peak views — plus the surrounding Centennial Hills corridor. She also serves the entire Las Vegas Valley with specialized knowledge of Las Vegas, Summerlin, Henderson, North Las Vegas, and all of Clark County, including Summerlin's master-planned communities, Henderson's Green Valley and Inspirada, the luxury enclaves of The Ridges and Southern Highlands, Skye Canyon, and Mountains Edge.
+  whereWeServe: `Dr. Jan's hyperlocal specialty is Iron Mountain Ranch — a northwest Las Vegas community (89131 and 89143) of 1,703 homes under one landscape maintenance association, with gated sections and Gass Peak views — plus the surrounding Centennial Hills corridor. She also serves the entire Las Vegas Valley with specialized knowledge of Las Vegas, Summerlin, Henderson, North Las Vegas, and all of Clark County, including Summerlin's master-planned communities, Henderson's Green Valley and Inspirada, the luxury enclaves of The Ridges and Southern Highlands, Skye Canyon, and Mountains Edge.
 
 55+ active adult community specialization covers Sun City Summerlin (Nevada's largest 55+ community), Sun City Anthem in Henderson, Del Webb Lake Las Vegas, and Solera at Anthem. Investment property expertise spans single-family rentals, multi-family opportunities, and short-term rental analysis across the Las Vegas metro area.
 
@@ -176,15 +176,15 @@ export const gbpFAQs = [
   },
   {
     question: "Is Dr. Jan Duffy an Iron Mountain Ranch specialist?",
-    answer: "Yes. Dr. Jan tracks every listing and sale across Iron Mountain Ranch's 9 villages — gated access details, LMA dues, lot premiums, and floor plans. Iron Mountain Ranch currently lists at a median of about $535,000 with roughly 28 active listings. Call (702) 500-1955 for a live comp pull.",
+    answer: "Yes. Dr. Jan tracks listings and sales across Iron Mountain Ranch — gate access, association dues, lots, and floor plans. Rechat market data shows 64 sales at an average of $496,700 from December 2025 through November 2026, with 26 homes listed for sale in November 2026. Call (702) 500-1955 for recent sales near you.",
   },
   {
     question: "Does Dr. Jan help buyers relocating from California?",
-    answer: "Yes! California relocation is a specialty. Dr. Jan helps CA buyers understand Nevada's 0% state income tax advantage, compare home values (40-60% lower than comparable CA properties), and find the perfect Las Vegas neighborhood. Call (702) 500-1955 for California relocation assistance.",
+    answer: "Yes! California relocation is a specialty. Dr. Jan helps CA buyers understand Nevada's 0% state income tax advantage, compare home prices (the Las Vegas Valley single-family median was $476,000 in November 2026, per Las Vegas REALTORS®), and find the right Las Vegas neighborhood. Call (702) 500-1955 for California relocation assistance.",
   },
   {
     question: "What 55+ communities does Dr. Jan specialize in?",
-    answer: "Dr. Jan specializes in Sun City Summerlin (Nevada's largest 55+ community with 7,700+ homes), Sun City Anthem in Henderson, Del Webb Lake Las Vegas, and Solera at Anthem. Each community offers different amenities and price points for active adult living.",
+    answer: "Dr. Jan specializes in Sun City Summerlin, Sun City Anthem in Henderson, Del Webb Lake Las Vegas, and Solera at Anthem. Each community offers different amenities and price points for active adult living.",
   },
   {
     question: "Does Dr. Jan Duffy help with new construction?",
@@ -196,7 +196,7 @@ export const gbpFAQs = [
   },
   {
     question: "What is the average home price in Las Vegas in 2026?",
-    answer: "As of January 2026, the Las Vegas median home price is $450,000, up 4.2% year-over-year. Henderson's median is slightly higher at $485,000. Luxury communities like Summerlin average $625,000, while The Ridges averages $2.5 million. Contact Dr. Jan for current market data.",
+    answer: "In November 2026 the Las Vegas Valley single-family median was $476,000, down 2.7% from a year earlier, and the condo/townhome median was $263,500 (Las Vegas REALTORS®). Rechat market data put Henderson's November 2026 median at $472,375. Contact Dr. Jan for current figures for a specific area.",
   },
   {
     question: "Does Dr. Jan work with first-time home buyers?",
@@ -204,7 +204,7 @@ export const gbpFAQs = [
   },
   {
     question: "Why work with an Iron Mountain Ranch specialist?",
-    answer: "You get a hyperlocal Iron Mountain Ranch specialist who tracks every listing across all 9 villages — call (702) 500-1955.",
+    answer: "You get a hyperlocal Iron Mountain Ranch specialist who tracks every listing and sale in the community — call (702) 500-1955.",
   },
   {
     question: "How do I schedule a consultation with Dr. Jan Duffy?",
@@ -212,7 +212,7 @@ export const gbpFAQs = [
   },
   {
     question: "Does Dr. Jan help with investment properties in Las Vegas?",
-    answer: "Yes! Dr. Jan provides investment property consulting including rental property analysis, cap rate calculations, short-term rental regulations, and multi-family opportunities across the Las Vegas Valley. Contact (702) 500-1955 for investment property guidance.",
+    answer: "Yes! Dr. Jan provides investment property consulting including rental property analysis, rent and expense estimates, short-term rental regulations, and multi-family opportunities across the Las Vegas Valley. Contact (702) 500-1955 for investment property guidance.",
   },
 ];
 

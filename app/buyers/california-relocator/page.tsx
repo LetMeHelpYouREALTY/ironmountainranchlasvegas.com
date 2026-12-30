@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/buyers/california-relocator" },
   title: "California to Las Vegas Relocation | Iron Mountain Ranch & Northwest Las Vegas",
   description:
-    "Moving from California to Las Vegas? Zero state income tax and 40-60% lower home prices. Dr. Jan Duffy helps CA relocators discover Iron Mountain Ranch — gated villages at ~$235/sq ft in northwest Las Vegas. Call (702) 500-1955.",
+    "Moving from California to Las Vegas? Nevada has no state personal income tax. Iron Mountain Ranch homes averaged $214/sq ft over the 12 months to Nov 2026 (Rechat). Dr. Jan Duffy. Call (702) 500-1955.",
   keywords: [
     "California to Las Vegas relocation",
     "California buyers Iron Mountain Ranch",
@@ -43,7 +43,7 @@ const faqSchema = {
       name: "How much can I save moving from California to Nevada?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Nevada has zero state income tax, saving Californians 9.3%-13.3% depending on income bracket. Combined with 40-60% lower home prices, a family earning $200K buying a $600K home could save $150K+ over 5 years compared to staying in California.",
+        text: "Nevada has no state personal income tax. How much you save depends on your income and your California tax bracket, so ask a tax adviser for your own estimate. For home prices, the Las Vegas Valley single-family median was $476,000 in November 2026 (Las Vegas REALTORS®).",
       },
     },
     {
@@ -51,7 +51,7 @@ const faqSchema = {
       name: "What neighborhoods do California relocators prefer in Las Vegas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "California buyers typically gravitate toward Summerlin (similar to Irvine/coastal communities), Henderson (master-planned suburbs similar to San Diego's), and The Ridges (comparable to Newport Coast luxury). These areas offer the quality and amenities California buyers expect.",
+        text: "California buyers often look at Summerlin, Henderson, The Ridges and Iron Mountain Ranch. Compare square footage, lot size, parks, commute times and recent sales in each.",
       },
     },
     {
@@ -67,7 +67,7 @@ const faqSchema = {
       name: "What does my California home equity buy in Las Vegas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A typical $1.2M California home translates to $500K-$700K in Las Vegas with similar or better features. Many California sellers can buy a larger Las Vegas home AND pocket significant equity for retirement or investment.",
+        text: "Compare your home's value with Las Vegas sale prices: the valley single-family median was $476,000 in November 2026 (Las Vegas REALTORS®), and Iron Mountain Ranch homes sold at an average of $496,700 over the 12 months to November 2026 (Rechat market data). Dr. Jan can run the numbers for your situation.",
       },
     },
     {
@@ -75,7 +75,7 @@ const faqSchema = {
       name: "Are there direct flights from Las Vegas to California?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, Las Vegas has extensive flight options to California. Southwest, United, and other carriers offer dozens of daily flights to LAX, SFO, SAN, and other California airports. Flight times are typically 1-1.5 hours.",
+        text: "Yes. Harry Reid International Airport has nonstop flights to many California airports. Check airline schedules for current routes and times.",
       },
     },
   ],
@@ -127,21 +127,21 @@ export default function CaliforniaRelocatorPage() {
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-flex items-center bg-amber-100 text-amber-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
               <Sun className="h-4 w-4 mr-2" />
-              37% of Las Vegas Buyers Are From California
+              For California Buyers
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
               Relocating from California?<br />
               <span className="text-blue-600">Welcome to Iron Mountain Ranch</span>
             </h1>
             <p className="text-xl md:text-2xl text-slate-600 mb-8">
-              Zero state income tax. 40-60% lower home prices. Same sunshine.
+              No state personal income tax. Desert sunshine. A 1,703-home community in northwest Las Vegas.
             </p>
             <a
               href="tel:+17025001955"
               className="inline-flex items-center bg-blue-600 text-white px-8 py-4 rounded-md font-bold text-lg hover:bg-blue-700 transition-colors"
             >
               <Phone className="h-5 w-5 mr-2" />
-              Start Your Tax-Free Life → (702) 500-1955
+              Talk With Dr. Jan → (702) 500-1955
             </a>
           </div>
 
@@ -157,71 +157,49 @@ export default function CaliforniaRelocatorPage() {
               <div className="text-center bg-white/10 rounded-xl p-6">
                 <div className="text-4xl font-bold mb-2">0%</div>
                 <div className="text-green-100">Nevada State Income Tax</div>
-                <div className="text-sm text-green-200 mt-2">vs. CA 9.3%-13.3%</div>
+                <div className="text-sm text-green-200 mt-2">Federal taxes still apply</div>
               </div>
               <div className="text-center bg-white/10 rounded-xl p-6">
-                <div className="text-4xl font-bold mb-2">40-60%</div>
-                <div className="text-green-100">Lower Home Prices</div>
-                <div className="text-sm text-green-200 mt-2">Similar quality homes</div>
+                <div className="text-4xl font-bold mb-2">$476,000</div>
+                <div className="text-green-100">Valley Single-Family Median</div>
+                <div className="text-sm text-green-200 mt-2">November 2026 · Las Vegas REALTORS&reg;</div>
               </div>
               <div className="text-center bg-white/10 rounded-xl p-6">
-                <div className="text-4xl font-bold mb-2">$150K+</div>
-                <div className="text-green-100">5-Year Savings</div>
-                <div className="text-sm text-green-200 mt-2">$200K income example</div>
+                <div className="text-4xl font-bold mb-2">$214</div>
+                <div className="text-green-100">Iron Mountain Ranch $/Sq Ft</div>
+                <div className="text-sm text-green-200 mt-2">12-month average · Rechat market data</div>
               </div>
             </div>
             <div className="text-center">
               <p className="text-green-100 text-lg">
-                A California family earning $250,000/year saves <strong>$25,000+ annually</strong> in state income tax alone by moving to Nevada.
+                Your tax savings depend on your income. Ask a tax adviser for an estimate before you move.
               </p>
             </div>
           </section>
 
-          {/* What Your CA Equity Buys */}
+          {/* What Las Vegas Homes Sell For */}
           <section className="mb-16 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              What Your California Equity Buys in Las Vegas
+              What Las Vegas Homes Sell For
             </h2>
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-red-50 border border-red-200 rounded-xl p-6">
-                <div className="flex items-center mb-4">
-                  <MapPin className="h-6 w-6 text-red-600 mr-2" />
-                  <h3 className="font-bold text-lg text-red-900">In California</h3>
-                </div>
-                <ul className="space-y-3 text-red-800">
-                  <li className="flex items-start">
-                    <span className="font-bold mr-2">$1.2M:</span>
-                    <span>3BR/2BA 1,800 sq ft in decent suburb</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="font-bold mr-2">$800K:</span>
-                    <span>2BR condo or older townhome</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="font-bold mr-2">$600K:</span>
-                    <span>Fixer-upper or long commute</span>
-                  </li>
+            <div className="grid md:grid-cols-2 gap-6">
+              <div className="bg-white border border-slate-200 rounded-xl p-6">
+                <h3 className="font-bold text-slate-900 mb-3">Iron Mountain Ranch</h3>
+                <ul className="space-y-2 text-slate-700">
+                  <li><span className="font-bold mr-2">$496,700:</span>average of 64 sales, Dec 2025&ndash;Nov 2026</li>
+                  <li><span className="font-bold mr-2">$214:</span>average price per square foot</li>
+                  <li><span className="font-bold mr-2">45 days:</span>average time on market</li>
                 </ul>
+                <p className="text-xs text-slate-500 mt-3">Source: Rechat market data, &ldquo;Iron Mountain Ranch, Las Vegas Valley&rdquo;.</p>
               </div>
-              <div className="bg-green-50 border border-green-200 rounded-xl p-6">
-                <div className="flex items-center mb-4">
-                  <MapPin className="h-6 w-6 text-green-600 mr-2" />
-                  <h3 className="font-bold text-lg text-green-900">In Las Vegas</h3>
-                </div>
-                <ul className="space-y-3 text-green-800">
-                  <li className="flex items-start">
-                    <span className="font-bold mr-2">$700K:</span>
-                    <span>4BR/3BA 3,000 sq ft in Summerlin + $500K pocket</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="font-bold mr-2">$550K:</span>
-                    <span>Beautiful 4BR in Henderson + cash left over</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="font-bold mr-2">$450K:</span>
-                    <span>Brand new construction, turnkey ready</span>
-                  </li>
+              <div className="bg-white border border-slate-200 rounded-xl p-6">
+                <h3 className="font-bold text-slate-900 mb-3">Las Vegas Valley</h3>
+                <ul className="space-y-2 text-slate-700">
+                  <li><span className="font-bold mr-2">$476,000:</span>single-family median, down 2.7%</li>
+                  <li><span className="font-bold mr-2">$263,500:</span>condo median, down 13.3%</li>
+                  <li><span className="font-bold mr-2">~7 months:</span>of supply (5 a year ago)</li>
                 </ul>
+                <p className="text-xs text-slate-500 mt-3">Las Vegas Valley, November 2026 · Source: Las Vegas REALTORS&reg;</p>
               </div>
             </div>
           </section>
@@ -235,12 +213,12 @@ export default function CaliforniaRelocatorPage() {
               <div className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
                 <div className="bg-blue-600 text-white p-4">
                   <h3 className="font-bold text-xl">Summerlin</h3>
-                  <p className="text-blue-100 text-sm">Median: $726K</p>
+                  <p className="text-blue-100 text-sm">Median: $472,500 (Nov 2026, Rechat)</p>
                 </div>
                 <div className="p-6">
                   <p className="text-slate-600 mb-4">
-                    "The Irvine of Las Vegas" - Master-planned perfection with nearby public schools,
-                    Downtown Summerlin shopping, and Red Rock Canyon views.
+                    22,500-acre master plan with 300+ parks, 200+ miles of trails (Summerlin.com),
+                    Downtown Summerlin shopping and Red Rock Canyon views.
                   </p>
                   <div className="text-sm text-slate-500 mb-4">
                     <strong>Best for:</strong> Families from Orange County, coastal CA
@@ -271,12 +249,12 @@ export default function CaliforniaRelocatorPage() {
               <div className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
                 <div className="bg-green-600 text-white p-4">
                   <h3 className="font-bold text-xl">Henderson / Inspirada</h3>
-                  <p className="text-green-100 text-sm">Median: $530K</p>
+                  <p className="text-green-100 text-sm">Median: $472,375 (Nov 2026, Rechat)</p>
                 </div>
                 <div className="p-6">
                   <p className="text-slate-600 mb-4">
-                    Henderson = San Diego suburbs meets tech corridor. Google's data center,
-                    named public schools, and an online police crime map.
+                    Henderson&apos;s master-planned neighborhoods, parks and trails. Check school zoning
+                    with CCSD; crime data is public on the Henderson Police crime map.
                   </p>
                   <div className="text-sm text-slate-500 mb-4">
                     <strong>Popular with:</strong> Tech commuters, San Diego relocators
@@ -307,12 +285,11 @@ export default function CaliforniaRelocatorPage() {
               <div className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
                 <div className="bg-purple-600 text-white p-4">
                   <h3 className="font-bold text-xl">The Ridges</h3>
-                  <p className="text-purple-100 text-sm">$1.5M - $10M+</p>
+                  <p className="text-purple-100 text-sm">Average: $3.34M (12 mo, Rechat)</p>
                 </div>
                 <div className="p-6">
                   <p className="text-slate-600 mb-4">
-                    Newport Coast quality, Vegas prices. Guard-gated luxury with Strip views,
-                    celebrity neighbors, and custom estates.
+                    Guard-gated Summerlin village with custom estates and Strip views.
                   </p>
                   <div className="text-sm text-slate-500 mb-4">
                     <strong>Best for:</strong> Beverly Hills/Newport Beach luxury buyers
@@ -373,9 +350,8 @@ export default function CaliforniaRelocatorPage() {
               <div className="bg-white rounded-xl p-6 border border-slate-200">
                 <h3 className="font-bold text-slate-900 mb-4">Henderson Tech Corridor</h3>
                 <p className="text-slate-600 mb-4">
-                  Google's $600M data center. Amazon Web Services. Switch Supernap. Henderson is
-                  becoming a legitimate tech hub, with companies attracted by zero corporate
-                  income tax and quality of life.
+                  Henderson and the southern valley are home to data centers and tech employers.
+                  Check current openings in your field before you move.
                 </p>
                 <p className="text-sm text-slate-500">
                   Many California tech workers find themselves with <em>more</em> local job options
@@ -396,9 +372,9 @@ export default function CaliforniaRelocatorPage() {
                   How much can I save moving from California to Nevada?
                 </h3>
                 <p className="text-slate-600">
-                  Nevada has zero state income tax, saving Californians 9.3%-13.3% depending on
-                  income bracket. Combined with 40-60% lower home prices, a family earning $200K
-                  buying a $600K home could save $150K+ over 5 years compared to staying in California.
+                  Nevada has no state personal income tax. How much you save depends on your income
+                  and your California tax bracket, so ask a tax adviser for your own estimate. The Las
+                  Vegas Valley single-family median was $476,000 in November 2026 (Las Vegas REALTORS&reg;).
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -437,10 +413,9 @@ export default function CaliforniaRelocatorPage() {
                   What about schools compared to California?
                 </h3>
                 <p className="text-slate-600">
-                  Nevada public schools overall rank lower than California's, but individual schools
-                  in Summerlin and Henderson rate highly. Many California families choose areas with
-                  nearby public schools or consider private options. Dr. Jan provides school-specific
-                  guidance for every neighborhood.
+                  Look up each school by name and check zoning with the Clark County School District
+                  (CCSD). Dr. Jan can give you the names of the schools near any home you are
+                  considering.
                 </p>
               </div>
             </div>
@@ -492,7 +467,7 @@ export default function CaliforniaRelocatorPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="relocate" />
       <Footer />

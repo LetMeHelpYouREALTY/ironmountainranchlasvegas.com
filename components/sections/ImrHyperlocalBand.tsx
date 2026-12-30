@@ -26,7 +26,7 @@ type ImrHyperlocalBandProps = {
  */
 export default function ImrHyperlocalBand({
   topic = "general",
-  eyebrow = "Iron Mountain Ranch hyperlocal focus",
+  eyebrow = "Iron Mountain Ranch focus",
   showFaq = true,
 }: ImrHyperlocalBandProps) {
   const faqs = getImrTopicFaqs(topic);
@@ -68,13 +68,13 @@ export default function ImrHyperlocalBand({
 
         <div className="grid sm:grid-cols-3 gap-4 text-sm text-slate-600 mb-10">
           <p>
-            <span className="font-semibold text-slate-900">Market ({IMR_FACTS.lastUpdated}):</span>{" "}
-            {IMR_FACTS.medianPrice} median · ~{IMR_FACTS.activeListings} listings ·{" "}
-            {IMR_FACTS.daysOnMarket} DOM
+            <span className="font-semibold text-slate-900">Sales ({IMR_FACTS.marketPeriod}):</span>{" "}
+            {IMR_FACTS.homesSold12mo} homes · {IMR_FACTS.avgSalePrice} average ·{" "}
+            {IMR_FACTS.activeListings} listed in Nov. 2026 · Rechat market data
           </p>
           <p>
-            <span className="font-semibold text-slate-900">Community:</span> {IMR_FACTS.villages}{" "}
-            villages · ZIP {IMR_FACTS.zipCodes} · LMA ~{IMR_FACTS.lmaDues}
+            <span className="font-semibold text-slate-900">Community:</span> {IMR_FACTS.totalHomes}{" "}
+            homes · ZIP {IMR_FACTS.zipCodes} · association since {IMR_FACTS.lmaEstablished}
           </p>
           <p className="flex items-start gap-2">
             <MapPin className="h-4 w-4 mt-0.5 shrink-0 text-blue-600" aria-hidden />

@@ -18,9 +18,9 @@ import PageHeroImage from "@/components/sections/PageHeroImage";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/55-plus-communities/sun-city-aliante" },
-  title: "Sun City Aliante Homes for Sale | Most Affordable Sun City | Dr. Jan Duffy",
+  title: "Sun City Aliante Homes for Sale | North Las Vegas 55+ | Dr. Jan Duffy",
   description:
-    "Sun City Aliante - the most affordable Sun City in Las Vegas. Homes from $280K-$550K with full amenities. 18-hole golf course, pools, fitness center. Dr. Jan Duffy, local. Call (702) 500-1955.",
+    "Sun City Aliante: 2,028 age-restricted homes in North Las Vegas with a community center and an 18-hole golf course. 104 sales averaging $380,500 in the 12 months to Nov 2026. Dr. Jan Duffy. Call (702) 500-1955.",
   keywords: [
     "Sun City Aliante homes for sale",
     "Sun City Aliante Las Vegas",
@@ -30,9 +30,9 @@ export const metadata: Metadata = {
     "Sun City Aliante",
   ],
   openGraph: {
-    title: "Sun City Aliante - Most Affordable Sun City in Las Vegas",
+    title: "Sun City Aliante - 55+ Homes in North Las Vegas",
     description:
-      "Full amenities at the lowest price point. Golf, pools, fitness, 100+ clubs. From $280K. Dr. Jan Duffy.",
+      "2,028 homes, a community center and an 18-hole golf course. 104 sales averaging $380,500 in the 12 months to Nov 2026. Dr. Jan Duffy.",
     type: "website",
   },
 };
@@ -42,7 +42,7 @@ const communitySchema = {
   "@type": "Place",
   name: "Sun City Aliante",
   description:
-    "The most affordable Sun City community in Las Vegas with 2,800+ homes and full amenities",
+    "Age-restricted 55+ community of 2,028 homes in the Aliante area of North Las Vegas",
   address: {
     "@type": "PostalAddress",
     addressLocality: "North Las Vegas",
@@ -85,14 +85,14 @@ export default function SunCityAliantePage() {
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-flex items-center bg-green-100 text-green-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
               <DollarSign className="h-4 w-4 mr-2" />
-              Most Affordable Sun City in Las Vegas
+              55+ Community in North Las Vegas
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
               Sun City Aliante
             </h1>
             <p className="text-xl text-slate-600">
-              Full Sun City amenities at the best value. Golf, pools, fitness, and
-              100+ clubs—from $280K.
+              2,028 homes, a community center, tennis and pickleball, and an 18-hole
+              golf course that runs through the community.
             </p>
           </div>
 
@@ -106,25 +106,29 @@ export default function SunCityAliantePage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400 mb-1">
-                  $280K-$550K
+                  $380,500
                 </div>
-                <div className="text-slate-300 text-sm">Price Range</div>
+                <div className="text-slate-300 text-sm">Average Sale Price (12 mo)</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400 mb-1">
-                  $140-$175
+                  104
                 </div>
-                <div className="text-slate-300 text-sm">Monthly HOA</div>
+                <div className="text-slate-300 text-sm">Homes Sold (12 mo)</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">2,800+</div>
+                <div className="text-3xl font-bold mb-1">2,028</div>
                 <div className="text-slate-300 text-sm">Homes</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">55+</div>
-                <div className="text-slate-300 text-sm">Age Requirement</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">39 days</div>
+                <div className="text-slate-300 text-sm">Average Days on Market</div>
               </div>
             </div>
+            <p className="text-center text-slate-300 text-sm mt-6">
+              30 homes were listed for sale in November 2026. Average price per square foot over the 12 months: $266.
+            </p>
+            <p className="text-center text-slate-400 text-xs mt-2">Source: Rechat market data, &ldquo;Sun City Aliante, Las Vegas Valley&rdquo;, December 2025&ndash;November 2026 (all residential). Home count and amenities: Sun City Aliante community association.</p>
           </section>
 
           {/* About */}
@@ -134,25 +138,22 @@ export default function SunCityAliantePage() {
                 About Sun City Aliante
               </h2>
               <p>
-                <strong>Sun City Aliante</strong> proves you don't have to
-                sacrifice quality for value. Built by Del Webb from 2003-2010,
-                this 2,800+ home community in North Las Vegas delivers the full
-                Sun City experience—championship golf, resort pools, state-of-the-art
-                fitness, and 100+ clubs—at the lowest price point of any Sun City
-                in Las Vegas.
+                <strong>Sun City Aliante</strong> is an age-restricted community of
+                2,028 homes inside Aliante, a master plan of more than 6,600
+                single-family homes on the north edge of the Las Vegas Valley. The
+                association lists 40-plus clubs and special interest groups, from
+                tennis and pickleball to mahjong, line dancing and a veterans group.
               </p>
               <p>
-                The community's 18-hole championship golf course winds through the
-                neighborhood, offering beautiful views and affordable resident
-                rates. The 42,000 square foot recreation center rivals those of
-                more expensive communities, with multiple pools, a fitness center,
-                tennis and pickleball courts, and gathering spaces for the
-                community's many clubs and activities.
+                A city-owned 18-hole golf course runs through the community. The
+                community center has fitness facilities, and there are tennis and
+                pickleball courts. A hotel-casino with a movie theater and
+                restaurants is within walking distance.
               </p>
               <p>
                 <strong>Homes by Dr. Jan Duffy</strong>{" "}
-                helps buyers understand why Sun City Aliante represents
-                exceptional value. Dr. Jan Duffy guides clients through the
+                helps buyers compare Sun City Aliante with the other
+                Sun City communities. Dr. Jan Duffy guides clients through the
                 community's various floor plans and helps identify homes that
                 offer the best combination of features, location, and price.
               </p>
@@ -166,12 +167,12 @@ export default function SunCityAliantePage() {
                 <TrendingUp className="h-8 w-8 text-green-600 mr-4 flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="text-xl font-bold text-slate-900 mb-4">
-                    Why Sun City Aliante Is the Best Value
+                    How the Three Sun City Communities Compare
                   </h3>
                   <p className="text-slate-700 mb-4">
-                    Compare Sun City Aliante to other Sun City communities and the
-                    value becomes clear. You get the same lifestyle, amenities,
-                    and community feel—at significantly lower prices.
+                    Average sale prices for the 12 months from December 2025 to
+                    November 2026 (Source: Rechat market data, each community as
+                    named by Rechat). Averages mix floor plans and lot sizes.
                   </p>
                   <div className="grid md:grid-cols-3 gap-4">
                     <div className="bg-white rounded-lg p-4">
@@ -179,10 +180,10 @@ export default function SunCityAliantePage() {
                         Sun City Aliante
                       </div>
                       <div className="text-xl font-bold text-green-600">
-                        From $280K
+                        $380,500
                       </div>
                       <div className="text-xs text-slate-500">
-                        HOA: $140-$175/mo
+                        104 sales
                       </div>
                     </div>
                     <div className="bg-white rounded-lg p-4">
@@ -190,10 +191,10 @@ export default function SunCityAliantePage() {
                         Sun City Summerlin
                       </div>
                       <div className="text-xl font-bold text-slate-600">
-                        From $320K
+                        $504,400
                       </div>
                       <div className="text-xs text-slate-500">
-                        HOA: $155-$195/mo
+                        472 sales
                       </div>
                     </div>
                     <div className="bg-white rounded-lg p-4">
@@ -201,10 +202,10 @@ export default function SunCityAliantePage() {
                         Sun City Anthem
                       </div>
                       <div className="text-xl font-bold text-slate-600">
-                        From $350K
+                        $635,700
                       </div>
                       <div className="text-xs text-slate-500">
-                        HOA: $180-$230/mo
+                        339 sales
                       </div>
                     </div>
                   </div>
@@ -216,7 +217,7 @@ export default function SunCityAliantePage() {
           {/* Amenities */}
           <section className="mb-16 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Full Sun City Amenities
+              Sun City Aliante Amenities
             </h2>
             <div className="grid md:grid-cols-3 gap-6">
               <div className="bg-white border border-slate-200 rounded-xl p-6">
@@ -227,10 +228,10 @@ export default function SunCityAliantePage() {
                   18-Hole Golf Course
                 </h3>
                 <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• Championship layout</li>
-                  <li>• Affordable resident rates</li>
-                  <li>• Pro shop & instruction</li>
-                  <li>• Golf club memberships</li>
+                  <li>• City-owned course</li>
+                  <li>• Runs through the community</li>
+                  <li>• Ask the course about rates</li>
+                  <li>• Walking paths nearby</li>
                 </ul>
               </div>
               <div className="bg-white border border-slate-200 rounded-xl p-6">
@@ -238,13 +239,13 @@ export default function SunCityAliantePage() {
                   <Dumbbell className="h-6 w-6 text-blue-600" />
                 </div>
                 <h3 className="font-bold text-slate-900 mb-2">
-                  Recreation Center (42,000 sf)
+                  Community Center
                 </h3>
                 <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• Indoor & outdoor pools</li>
-                  <li>• Modern fitness center</li>
-                  <li>• Tennis & pickleball</li>
-                  <li>• Ballroom & meeting rooms</li>
+                  <li>• Fitness facilities</li>
+                  <li>• Tennis & pickleball courts</li>
+                  <li>• Meeting and activity rooms</li>
+                  <li>• Club events</li>
                 </ul>
               </div>
               <div className="bg-white border border-slate-200 rounded-xl p-6">
@@ -252,13 +253,13 @@ export default function SunCityAliantePage() {
                   <Users className="h-6 w-6 text-purple-600" />
                 </div>
                 <h3 className="font-bold text-slate-900 mb-2">
-                  100+ Clubs & Activities
+                  40+ Clubs & Groups
                 </h3>
                 <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• Sports leagues</li>
+                  <li>• Tennis & pickleball</li>
                   <li>• Arts & crafts</li>
-                  <li>• Travel groups</li>
-                  <li>• Social clubs</li>
+                  <li>• Line dancing & mahjong</li>
+                  <li>• Veterans group</li>
                 </ul>
               </div>
             </div>
@@ -278,8 +279,8 @@ export default function SunCityAliantePage() {
                       Easy Freeway Access
                     </h3>
                     <p className="text-slate-600 text-sm">
-                      Direct access to I-215 and US-95. Downtown Las Vegas and the
-                      Strip are just 20-25 minutes away.
+                      Near the 215 Beltway. The association puts the community about
+                      14 miles north of the Las Vegas Strip.
                     </p>
                   </div>
                 </div>
@@ -292,8 +293,8 @@ export default function SunCityAliantePage() {
                       Aliante Casino & Hotel
                     </h3>
                     <p className="text-slate-600 text-sm">
-                      Walking distance to Aliante Casino with dining, entertainment,
-                      and movie theater.
+                      The association says a hotel-casino with a 16-screen cinema and
+                      restaurants is within walking distance.
                     </p>
                   </div>
                 </div>
@@ -303,11 +304,11 @@ export default function SunCityAliantePage() {
                   <DollarSign className="h-6 w-6 text-blue-600 mr-3 flex-shrink-0" />
                   <div>
                     <h3 className="font-bold text-slate-900 mb-2">
-                      Lower Property Taxes
+                      Outdoor Recreation Nearby
                     </h3>
                     <p className="text-slate-600 text-sm">
-                      North Las Vegas offers some of the lowest property tax rates
-                      in the valley.
+                      The community sits just south of the Sheep Mountain Range and
+                      Tule Springs Fossil Beds National Monument.
                     </p>
                   </div>
                 </div>
@@ -317,11 +318,11 @@ export default function SunCityAliantePage() {
                   <TrendingUp className="h-6 w-6 text-blue-600 mr-3 flex-shrink-0" />
                   <div>
                     <h3 className="font-bold text-slate-900 mb-2">
-                      Growing Area
+                      VA Medical Center
                     </h3>
                     <p className="text-slate-600 text-sm">
-                      North Las Vegas is one of the fastest-growing cities in
-                      Nevada with ongoing development and improvements.
+                      The association says a VA Medical Center is about six miles
+                      away.
                     </p>
                   </div>
                 </div>
@@ -339,11 +340,11 @@ export default function SunCityAliantePage() {
                 <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
                 <div>
                   <strong className="text-slate-900">
-                    Lowest entry price of any Sun City
+                    Lowest average sale price of the three Sun Cities
                   </strong>
                   <p className="text-slate-600 text-sm">
-                    Homes starting around $280K—$40K-$70K less than other Sun City
-                    communities
+                    $380,500 average over the 12 months to November 2026, against
+                    $504,400 in Sun City Summerlin and $635,700 in Sun City Anthem (Rechat market data)
                   </p>
                 </div>
               </div>
@@ -351,10 +352,10 @@ export default function SunCityAliantePage() {
                 <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
                 <div>
                   <strong className="text-slate-900">
-                    Lowest HOA fees in the Sun City family
+                    Read the dues before you offer
                   </strong>
                   <p className="text-slate-600 text-sm">
-                    $140-$175/month—up to $75/month less than other communities
+                    Nevada law (NRS 116.4109) gives you the resale package with current dues and 5 days to cancel after you receive it
                   </p>
                 </div>
               </div>
@@ -362,11 +363,10 @@ export default function SunCityAliantePage() {
                 <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
                 <div>
                   <strong className="text-slate-900">
-                    Same amenities as more expensive communities
+                    Golf, fitness and clubs on site
                   </strong>
                   <p className="text-slate-600 text-sm">
-                    Golf, pools, fitness, 100+ clubs—everything you'd expect from
-                    Sun City
+                    A city-owned 18-hole course, a community center with fitness facilities, and 40-plus clubs
                   </p>
                 </div>
               </div>
@@ -374,11 +374,10 @@ export default function SunCityAliantePage() {
                 <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
                 <div>
                   <strong className="text-slate-900">
-                    Newer construction than Summerlin
+                    Part of the larger Aliante master plan
                   </strong>
                   <p className="text-slate-600 text-sm">
-                    Built 2003-2010, so homes have more modern floor plans and
-                    features
+                    The association says Aliante has more than 6,600 single-family homes
                   </p>
                 </div>
               </div>
@@ -409,8 +408,8 @@ export default function SunCityAliantePage() {
               Discover Sun City Aliante's Value
             </h2>
             <p className="text-xl text-green-100 mb-8">
-              See why Sun City Aliante offers the best value in Las Vegas 55+
-              living. Tour the community with Dr. Jan Duffy.
+              See Sun City Aliante in person. Tour the community with Dr. Jan
+              Duffy.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
               <a
@@ -442,9 +441,9 @@ export default function SunCityAliantePage() {
               Downsizing from a Larger Home?
             </h2>
             <p className="text-slate-600 text-sm mb-4">
-              Many 55+ buyers sell a larger home first. Dr. Jan Duffy is the hyperlocal specialist
-              for Iron Mountain Ranch in northwest Las Vegas (89131) &mdash; 2,000&ndash;4,500 sq ft
-              homes at a median near $535,000 &mdash; and can coordinate your sale and 55+ purchase
+              Many 55+ buyers sell a larger home first. Dr. Jan Duffy works in Iron Mountain Ranch in northwest Las Vegas (89131), a community of 1,703 homes
+              with 64 sales at an average of $496,700 in the 12 months to November 2026 (Source: Rechat market
+              data, &ldquo;Iron Mountain Ranch&rdquo;) &mdash; and can coordinate your sale and 55+ purchase
               together.
             </p>
             <Link
@@ -456,7 +455,7 @@ export default function SunCityAliantePage() {
           </div>
         </section>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: August 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <ImrHyperlocalBand topic="55plus" />

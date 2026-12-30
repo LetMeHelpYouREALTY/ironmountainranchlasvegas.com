@@ -67,7 +67,7 @@ export default function ContactPage() {
             </h1>
             <p className="text-xl text-slate-600 max-w-2xl mx-auto">
               Questions about Iron Mountain Ranch or northwest Las Vegas real estate? Your{" "}
-              <strong>Homes by Dr. Jan Duffy</strong> hyperlocal expert is here to help.
+              <strong>Homes by Dr. Jan Duffy</strong> local expert is here to help.
               Schedule an appointment or reach out directly.
             </p>
           </div>
@@ -83,7 +83,7 @@ export default function ContactPage() {
                 Las Vegas corridor, or considering an investment property, I'm here to provide
                 expert guidance backed by the trusted{" "}
                 <strong>Homes by Dr. Jan Duffy</strong> brand. Licensed since 2008 · 35 years in Las Vegas
-                with $127M+ in Dr. Duffy Group career sales — with hyperlocal focus on Iron Mountain Ranch
+                with $127M+ in Dr. Duffy Group career sales — with a local focus on Iron Mountain Ranch
                 (89131 &amp; 89143).
               </p>
 
@@ -224,7 +224,7 @@ export default function ContactPage() {
                   <div className="flex items-start">
                     <Shield className="h-5 w-5 text-blue-400 mr-3 mt-0.5 flex-shrink-0" />
                     <p className="text-slate-300 text-sm">
-                      <strong className="text-white">IMR Focus:</strong> Hyperlocal Iron Mountain Ranch representation
+                      <strong className="text-white">IMR Focus:</strong> Local Iron Mountain Ranch representation
                     </p>
                   </div>
                   <div className="flex items-start">
@@ -339,7 +339,7 @@ export default function ContactPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="general" />
       <Footer />

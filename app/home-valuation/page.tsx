@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/home-valuation" },
   title: "Free Iron Mountain Ranch Home Valuation | What's Your Home Worth? | Las Vegas 89131",
   description:
-    "What's your Iron Mountain Ranch home worth? Free village-specific CMA from Dr. Jan Duffy at Homes by Dr. Jan Duffy — live comps from all 9 villages, 89131 & 89143. Call (702) 500-1955.",
+    "What's your Iron Mountain Ranch home worth? Free comparative market analysis (CMA) from Dr. Jan Duffy at Homes by Dr. Jan Duffy — recent Iron Mountain Ranch sales, 89131 & 89143. Call (702) 500-1955.",
   keywords: [
     "Iron Mountain Ranch home value",
     "what is my Iron Mountain Ranch home worth",
@@ -33,7 +33,7 @@ const faqSchema = {
       name: "How accurate are online home value estimates like Zillow's Zestimate?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Online estimates like Zillow's Zestimate can be off by 5-15% or more, especially in markets like Las Vegas where home features vary significantly. They cannot account for upgrades, condition, views, or lot characteristics. A professional CMA from a local expert provides far more accurate pricing.",
+        text: "Online estimates like Zillow's Zestimate can miss by a wide margin, especially where home features vary a lot. They cannot account for upgrades, condition, views, or lot characteristics. A professional CMA from a local expert provides far more accurate pricing.",
       },
     },
     {
@@ -94,10 +94,10 @@ export default function HomeValuationPage() {
             </h1>
             <p className="text-xl text-slate-600">
               Get a free, no-obligation valuation from Dr. Jan Duffy at{" "}
-              <strong>Homes by Dr. Jan Duffy</strong> — built from live comps in your
-              specific Iron Mountain Ranch village, adjusted for lot size, upgrades, and floor plan.
-              Iron Mountain Ranch is currently listing at a median of about $535,000 ($235/sq ft),
-              but village-to-village spreads are significant.
+              <strong>Homes by Dr. Jan Duffy</strong> — built from recent sales near your home in
+              Iron Mountain Ranch, adjusted for lot size, upgrades, and floor plan. Over the 12 months
+              to November 2026, Iron Mountain Ranch homes sold for an average of $496,700, about
+              $214 a square foot (Rechat market data), but values differ a lot from section to section.
             </p>
           </div>
 
@@ -123,8 +123,8 @@ export default function HomeValuationPage() {
               <div className="bg-slate-900 text-white rounded-lg p-8">
                 <h2 className="text-2xl font-bold mb-4">Why Request a local Valuation?</h2>
                 <p className="text-slate-300 mb-6">
-                  Online estimators like Zillow's "Zestimate" can be off by 10% or more—that's
-                  $45,000+ on a typical Las Vegas home. Dr. Jan Duffy provides a comprehensive
+                  Online estimators like Zillow's "Zestimate" can miss by tens of thousands of dollars
+                  on a single home. Dr. Jan Duffy provides a comprehensive
                   market analysis using current MLS data, recent comparable sales, and her expertise
                   licensed since 2008 · 35 years in Las Vegas. The result? Accurate pricing that helps you sell
                   faster and for more money.
@@ -147,25 +147,26 @@ export default function HomeValuationPage() {
 
               {/* Market Stats */}
               <div className="bg-blue-50 rounded-lg p-8">
-                <h3 className="font-bold text-slate-900 mb-4">Las Vegas Market | January 2026</h3>
+                <h3 className="font-bold text-slate-900 mb-4">Las Vegas Valley | November 2026</h3>
                 <div className="grid grid-cols-2 gap-4">
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-blue-600">$450K</div>
-                    <div className="text-sm text-slate-600">Median Home Price</div>
+                    <div className="text-2xl font-bold text-blue-600">$476K</div>
+                    <div className="text-sm text-slate-600">Single-family median</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-green-600">+4.2%</div>
-                    <div className="text-sm text-slate-600">YoY Appreciation</div>
+                    <div className="text-2xl font-bold text-blue-600">-2.7%</div>
+                    <div className="text-sm text-slate-600">From a year earlier</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-blue-600">28 Days</div>
-                    <div className="text-sm text-slate-600">Avg. Days on Market</div>
+                    <div className="text-2xl font-bold text-blue-600">69.2%</div>
+                    <div className="text-sm text-slate-600">Sold within 60 days</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-blue-600">2.1 Mo</div>
-                    <div className="text-sm text-slate-600">Inventory</div>
+                    <div className="text-2xl font-bold text-blue-600">~7 Mo</div>
+                    <div className="text-sm text-slate-600">Supply</div>
                   </div>
                 </div>
+                <p className="text-xs text-slate-500 mt-4">Source: Las Vegas REALTORS®, November 2026 (released December 8, 2026).</p>
               </div>
 
               {/* Expert Quote */}
@@ -202,7 +203,7 @@ export default function HomeValuationPage() {
             <div className="prose prose-lg max-w-none text-slate-700">
               <p>
                 If you've checked Zillow, Redfin, or other online home value tools, you've likely
-                noticed the estimates can vary wildly—sometimes by $50,000 or more. That's because
+                noticed the estimates can vary widely from one site to the next. That's because
                 these automated valuation models (AVMs) rely on algorithms that can't see inside
                 your home or understand the nuances of the Las Vegas market.
               </p>
@@ -286,8 +287,8 @@ export default function HomeValuationPage() {
                 <MapPin className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">Location & Neighborhood</h3>
                 <p className="text-slate-600 text-sm">
-                  Summerlin commands 20-40% premiums over comparable homes in other areas. School
-                  zones, HOA quality, and proximity to amenities significantly impact value.
+                  Location matters: the community, the street, HOA dues and amenities, and the CCSD
+                  schools assigned to the address all affect value.
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 shadow-sm">
@@ -302,7 +303,7 @@ export default function HomeValuationPage() {
                 <TrendingUp className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">Upgrades & Condition</h3>
                 <p className="text-slate-600 text-sm">
-                  Updated kitchens and bathrooms return 60-80% of investment. Flooring, paint,
+                  Updated kitchens and bathrooms, flooring, paint,
                   fixtures, and overall maintenance affect buyer perception and offers.
                 </p>
               </div>
@@ -310,15 +311,15 @@ export default function HomeValuationPage() {
                 <DollarSign className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">Market Conditions</h3>
                 <p className="text-slate-600 text-sm">
-                  Interest rates, inventory levels, and seasonal demand fluctuate. January 2026
-                  shows 2.1 months inventory—still a seller's market but more balanced than 2021-2022.
+                  Interest rates, inventory levels, and seasonal demand change. In November 2026 the
+                  valley had nearly 7 months of single-family supply, up from 5 (Las Vegas REALTORS®).
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 shadow-sm">
                 <Calculator className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">Lot Characteristics</h3>
                 <p className="text-slate-600 text-sm">
-                  Lot size, views, privacy, and outdoor features like pools add 5-15% to value.
+                  Lot size, views, privacy, and outdoor features like pools can add value.
                   Corner lots, cul-de-sacs, and premium positions command higher prices.
                 </p>
               </div>
@@ -336,31 +337,31 @@ export default function HomeValuationPage() {
           {/* Neighborhood Values */}
           <section className="max-w-5xl mx-auto mb-16">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Las Vegas Neighborhood Home Values | January 2026
+              Las Vegas Area Home Sales | November 2026
             </h2>
             <div className="overflow-x-auto">
               <table className="w-full bg-white border border-slate-200 rounded-lg">
                 <thead className="bg-slate-50">
                   <tr>
                     <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Neighborhood</th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Median Price</th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">YoY Change</th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Avg $/SqFt</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Median Sale Price</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Change from Nov 2025</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">$/Sq Ft</th>
                   </tr>
                 </thead>
                 <tbody>
                   {[
-                    { area: "Summerlin", price: "$625,000", change: "+6.8%", sqft: "$285" },
-                    { area: "Henderson", price: "$485,000", change: "+5.1%", sqft: "$245" },
-                    { area: "Green Valley", price: "$520,000", change: "+4.5%", sqft: "$255" },
-                    { area: "Southern Highlands", price: "$750,000", change: "+5.5%", sqft: "$295" },
-                    { area: "North Las Vegas", price: "$385,000", change: "+3.2%", sqft: "$210" },
-                    { area: "Centennial Hills", price: "$495,000", change: "+4.8%", sqft: "$240" },
+                    { area: "Centennial Hills", price: "$470,000", change: "+5.0%", sqft: "$241" },
+                    { area: "Skye Canyon", price: "$549,000", change: "+4.9%", sqft: "$287" },
+                    { area: "North Las Vegas", price: "$408,000", change: "-4.0%", sqft: "$217" },
+                    { area: "Summerlin", price: "$472,500", change: "-10.1%", sqft: "$297" },
+                    { area: "Henderson", price: "$472,375", change: "-6.5%", sqft: "$257" },
+                    { area: "Green Valley", price: "$415,000", change: "-2.9%", sqft: "$240" },
                   ].map((row, index) => (
                     <tr key={row.area} className={index % 2 === 0 ? "bg-white" : "bg-slate-50"}>
                       <td className="px-6 py-4 font-medium text-slate-900">{row.area}</td>
                       <td className="px-6 py-4 text-slate-700">{row.price}</td>
-                      <td className="px-6 py-4 text-green-600 font-medium">{row.change}</td>
+                      <td className="px-6 py-4 text-slate-700 font-medium">{row.change}</td>
                       <td className="px-6 py-4 text-slate-700">{row.sqft}</td>
                     </tr>
                   ))}
@@ -368,7 +369,10 @@ export default function HomeValuationPage() {
               </table>
             </div>
             <p className="text-center text-slate-500 text-sm mt-4">
-              Values represent single-family homes. Your specific home may vary based on features and condition.
+              Source: Rechat market data (all residential), November 2026, each area as named in
+              Rechat. Iron Mountain Ranch sells too few homes a month for a stable median: 64 sales
+              averaged $496,700 over the 12 months to November 2026. Your home may vary based on
+              features and condition.
             </p>
           </section>
 
@@ -434,7 +438,7 @@ export default function HomeValuationPage() {
               {[
                 {
                   q: "How accurate are online home value estimates like Zillow's Zestimate?",
-                  a: "Online estimates like Zillow's Zestimate can be off by 5-15% or more, especially in markets like Las Vegas where home features vary significantly. They cannot account for upgrades, condition, views, or lot characteristics. A professional CMA from a local expert provides far more accurate pricing.",
+                  a: "Online estimates like Zillow's Zestimate can miss by a wide margin, especially where home features vary a lot. They cannot account for upgrades, condition, views, or lot characteristics. A professional CMA from a local expert provides far more accurate pricing.",
                 },
                 {
                   q: "What factors affect my Las Vegas home's value?",
@@ -491,7 +495,7 @@ export default function HomeValuationPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="value" />
       <Footer />

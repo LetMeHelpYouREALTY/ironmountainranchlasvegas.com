@@ -5,12 +5,13 @@ import { Phone, Shield, Star, Mountain, Home as HomeIcon } from "lucide-react";
 import type { Metadata } from "next";
 import ImrHyperlocalBand from "@/components/sections/ImrHyperlocalBand";
 import PageHeroImage from "@/components/sections/PageHeroImage";
+import AreaMarketStats from "@/components/sections/AreaMarketStats";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/neighborhoods/the-ridges" },
   title: "The Ridges Homes | Las Vegas Luxury Real Estate",
   description:
-    "Find luxury homes in The Ridges — Homes by Dr. Jan Duffy. Dr. Jan Duffy specializes in Summerlin's most exclusive guard-gated community. Median price $2.5M. Call (702) 500-1955.",
+    "Find luxury homes in The Ridges — Homes by Dr. Jan Duffy. Dr. Jan Duffy specializes in Summerlin's most exclusive guard-gated community. Call (702) 500-1955.",
   keywords: [
     "The Ridges Homes",
     "The Ridges homes for sale",
@@ -29,7 +30,7 @@ const faqSchema = {
       name: "What is the current median home price in The Ridges?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, The Ridges median home price is $2.5 million. Properties range from $1.5 million for smaller homes to over $15 million for custom estates with Strip and Red Rock views.",
+        text: "Rechat market data shows 56 The Ridges home sales from December 2025 through November 2026, at an average of $3.34 million ($662 a square foot) and about 49 days on market. 50 homes were listed for sale in November 2026.",
       },
     },
     {
@@ -37,15 +38,15 @@ const faqSchema = {
       name: "How exclusive is The Ridges community?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Ridges is a guard-gated Summerlin community with 24/7 staffed entry, only 900 home sites across six distinct villages, and strict architectural guidelines ensuring estate-quality construction throughout.",
+        text: "The Ridges is a guard-gated Summerlin community with staffed entry, several distinct villages, and architectural guidelines for every home.",
       },
     },
     {
       "@type": "Question",
-      name: "What celebrities and executives live in The Ridges?",
+      name: "How many homes sell in The Ridges?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "While privacy prevents naming residents, The Ridges is known for attracting professional athletes, entertainment executives, casino industry leaders, and high-net-worth individuals seeking privacy and luxury in Las Vegas.",
+        text: "Rechat market data shows 56 sales in The Ridges from December 2025 through November 2026, and 50 homes listed for sale in November 2026. With so few sales, prices for any one home depend heavily on the lot, views, and finishes.",
       },
     },
     {
@@ -96,30 +97,8 @@ export default function TheRidgesPage() {
 
           <PageHeroImage pathname="/neighborhoods/the-ridges" />
 
-          {/* Market Stats */}
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
-            <h2 className="text-2xl font-bold mb-8 text-center">
-              The Ridges Luxury Market | January 2026
-            </h2>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-              <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$2.5M</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">67 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold mb-1">42</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+8.2%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
-              </div>
-            </div>
-          </section>
+          {/* Market Stats — Rechat market data */}
+          <AreaMarketStats area="the-ridges" />
 
           {/* Main Content */}
           <section className="mb-16 max-w-5xl mx-auto">
@@ -138,8 +117,7 @@ export default function TheRidgesPage() {
               <p>
                 The Ridges comprises six distinctive villages—Bear's Best, Falcon Ridge, Azure, Talon Ridge,
                 Silver Ridge, and Eagle Hills—each offering its own character while maintaining the
-                community's legendary standards. With only 900 home sites across 793 acres, exclusivity is
-                built into The Ridges' DNA. Strict architectural guidelines ensure that every home meets
+                community's standards. Strict architectural guidelines ensure that every home meets
                 the community's exacting standards, protecting property values and ensuring a cohesive
                 aesthetic throughout.
               </p>
@@ -156,14 +134,11 @@ export default function TheRidgesPage() {
                 <div className="bg-slate-50 p-6 rounded-xl">
                   <div className="flex items-center mb-4">
                     <Shield className="h-8 w-8 text-blue-600 mr-3" />
-                    <h4 className="font-bold text-slate-900 text-lg">Unmatched Privacy & Security</h4>
+                    <h4 className="font-bold text-slate-900 text-lg">Guard Gate & Private Streets</h4>
                   </div>
                   <p className="text-slate-600">
-                    The Ridges offers 24/7 guard-gated security with roving patrols, giving residents
-                    the peace of mind they expect at this price point. The community's exclusivity—only
-                    900 homes across nearly 800 acres—ensures privacy that's impossible to find in
-                    higher-density developments. Many residents include celebrities, executives, and
-                    individuals for whom privacy is non-negotiable.
+                    The Ridges has a staffed guard gate and private streets, and homes sit on large
+                    custom lots, so there is far less traffic than in higher-density neighborhoods.
                   </p>
                 </div>
                 <div className="bg-slate-50 p-6 rounded-xl">
@@ -186,50 +161,30 @@ export default function TheRidgesPage() {
               <div className="not-prose grid md:grid-cols-2 lg:grid-cols-3 gap-4">
                 <div className="bg-white border border-slate-200 rounded-xl p-5">
                   <h5 className="font-bold text-slate-900 mb-2">Bear's Best</h5>
-                  <p className="text-slate-600 text-sm">Surrounds Bear's Best Golf Club. Premium golf course lots with Strip and mountain views. $2M-$8M.</p>
+                  <p className="text-slate-600 text-sm">Surrounds Bear's Best Golf Club. Premium golf course lots with Strip and mountain views.</p>
                 </div>
                 <div className="bg-white border border-slate-200 rounded-xl p-5">
                   <h5 className="font-bold text-slate-900 mb-2">Falcon Ridge</h5>
-                  <p className="text-slate-600 text-sm">Elevated position with panoramic views. Custom estates on large lots. $2.5M-$10M.</p>
+                  <p className="text-slate-600 text-sm">Elevated position with panoramic views. Custom estates on large lots.</p>
                 </div>
                 <div className="bg-white border border-slate-200 rounded-xl p-5">
                   <h5 className="font-bold text-slate-900 mb-2">Azure</h5>
-                  <p className="text-slate-600 text-sm">Contemporary architecture with dramatic Strip views. Modern luxury homes. $1.8M-$5M.</p>
+                  <p className="text-slate-600 text-sm">Contemporary architecture with dramatic Strip views. Modern luxury homes.</p>
                 </div>
                 <div className="bg-white border border-slate-200 rounded-xl p-5">
                   <h5 className="font-bold text-slate-900 mb-2">Talon Ridge</h5>
-                  <p className="text-slate-600 text-sm">Semi-custom homes with Red Rock backdrop. Entry to The Ridges lifestyle. $1.5M-$3M.</p>
+                  <p className="text-slate-600 text-sm">Semi-custom homes with Red Rock backdrop. Entry to The Ridges lifestyle.</p>
                 </div>
                 <div className="bg-white border border-slate-200 rounded-xl p-5">
                   <h5 className="font-bold text-slate-900 mb-2">Silver Ridge</h5>
-                  <p className="text-slate-600 text-sm">Exclusive custom lot community. Architectural masterpieces. $3M-$15M.</p>
+                  <p className="text-slate-600 text-sm">Exclusive custom lot community. Architectural masterpieces.</p>
                 </div>
                 <div className="bg-white border border-slate-200 rounded-xl p-5">
                   <h5 className="font-bold text-slate-900 mb-2">Eagle Hills</h5>
-                  <p className="text-slate-600 text-sm">Newest village with modern designs. Desert contemporary style. $2M-$6M.</p>
+                  <p className="text-slate-600 text-sm">Newest village with modern designs. Desert contemporary style.</p>
                 </div>
               </div>
 
-              {/* Commute & Location */}
-              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Location & Accessibility</h3>
-              <div className="not-prose overflow-x-auto">
-                <table className="w-full bg-white border border-slate-200 rounded-lg">
-                  <thead className="bg-slate-50">
-                    <tr>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Destination</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Distance</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Drive Time</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-slate-200">
-                    <tr><td className="px-4 py-3">Downtown Summerlin</td><td className="px-4 py-3">3 miles</td><td className="px-4 py-3">8 min</td></tr>
-                    <tr className="bg-slate-50"><td className="px-4 py-3">Red Rock Canyon</td><td className="px-4 py-3">4 miles</td><td className="px-4 py-3">10 min</td></tr>
-                    <tr><td className="px-4 py-3">Las Vegas Strip</td><td className="px-4 py-3">15 miles</td><td className="px-4 py-3">20 min</td></tr>
-                    <tr className="bg-slate-50"><td className="px-4 py-3">McCarran Airport (LAS)</td><td className="px-4 py-3">18 miles</td><td className="px-4 py-3">25 min</td></tr>
-                    <tr><td className="px-4 py-3">Private Aviation (HND)</td><td className="px-4 py-3">12 miles</td><td className="px-4 py-3">18 min</td></tr>
-                  </tbody>
-                </table>
-              </div>
 
               {/* Luxury Amenities */}
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Nearby Luxury Amenities</h3>
@@ -239,7 +194,7 @@ export default function TheRidgesPage() {
                   <ul className="text-slate-600 text-sm space-y-2">
                     <li><strong>Bear's Best Golf Club:</strong> Jack Nicklaus "tribute" course with 18 replica holes from his best designs.</li>
                     <li><strong>Red Rock Country Club:</strong> Two Arnold Palmer courses, just outside The Ridges gates.</li>
-                    <li><strong>TPC Las Vegas:</strong> 15 minutes away, hosts PGA Tour events.</li>
+                    <li><strong>TPC Las Vegas:</strong> Tournament Players Club course in Summerlin.</li>
                     <li><strong>Red Rock Canyon:</strong> World-class hiking, biking, and rock climbing minutes away.</li>
                   </ul>
                 </div>
@@ -265,8 +220,8 @@ export default function TheRidgesPage() {
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Public Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Palo Verde High School (8/10)</li>
-                      <li>• Sig Rogich Middle School (9/10)</li>
+                      <li>• Palo Verde High School</li>
+                      <li>• Sig Rogich Middle School</li>
                       <li>• Marion Earl Elementary</li>
                       <li>• Helen Smith Elementary</li>
                     </ul>
@@ -284,12 +239,7 @@ export default function TheRidgesPage() {
               </div>
 
               <p className="mt-8">
-                The current Ridges market shows <strong>42 active listings</strong> with homes averaging
-                <strong> 67 days on market</strong>—longer than the valley average, reflecting the careful
-                consideration luxury buyers give to properties at this level. The median price of
-                <strong> $2.5 million</strong> represents exceptional value compared to comparable
-                communities in California or Hawaii. Properties range from $1.5 million to over $15
-                million for the most spectacular custom estates.
+                Rechat market data shows 56 The Ridges home sales from December 2025 through November 2026, at an average of $3.34 million ($662 a square foot) and about 49 days on market. 50 homes were listed for sale in November 2026. Monthly figures move around, so Dr. Jan prices from recent sales of similar homes nearby.
               </p>
               <p>
                 Working with <strong>Homes by Dr. Jan Duffy</strong> in The Ridges means working
@@ -328,9 +278,7 @@ export default function TheRidgesPage() {
                   What is the current median home price in The Ridges?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, The Ridges median home price is $2.5 million. Properties range from
-                  $1.5 million for smaller homes to over $15 million for custom estates with Strip and
-                  Red Rock views.
+                  Rechat market data shows 56 The Ridges home sales from December 2025 through November 2026, at an average of $3.34 million ($662 a square foot) and about 49 days on market. 50 homes were listed for sale in November 2026.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -338,19 +286,15 @@ export default function TheRidgesPage() {
                   How exclusive is The Ridges community?
                 </h3>
                 <p className="text-slate-600">
-                  The Ridges is a guard-gated Summerlin community with 24/7 staffed entry,
-                  only 900 home sites across six distinct villages, and strict architectural guidelines
-                  ensuring estate-quality construction throughout.
+                  The Ridges is a guard-gated Summerlin community with staffed entry, several distinct villages, and architectural guidelines for every home.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What celebrities and executives live in The Ridges?
+                  How many homes sell in The Ridges?
                 </h3>
                 <p className="text-slate-600">
-                  While privacy prevents naming residents, The Ridges is known for attracting professional
-                  athletes, entertainment executives, casino industry leaders, and high-net-worth individuals
-                  seeking privacy and luxury in Las Vegas.
+                  Rechat market data shows 56 sales in The Ridges from December 2025 through November 2026, and 50 homes listed for sale in November 2026. With so few sales, prices for any one home depend heavily on the lot, views, and finishes.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -394,9 +338,9 @@ export default function TheRidgesPage() {
               Comparing with Iron Mountain Ranch?
             </h2>
             <p className="text-slate-600 text-sm mb-4">
-              Dr. Jan Duffy&apos;s hyperlocal specialty is Iron Mountain Ranch in northwest Las
-              Vegas (89131) — 9 gated villages, 2,000&ndash;4,500 sq ft homes, and a median list
-              price near $535,000 at about $235/sq ft.
+              Dr. Jan Duffy&apos;s home base is Iron Mountain Ranch in northwest Las
+              Vegas (89131 &amp; 89143) — 1,703 homes, with 64 sales at an average of $496,700
+              from December 2025 through November 2026 (Rechat market data).
             </p>
             <Link
               href="/neighborhoods/iron-mountain-ranch"
@@ -406,7 +350,7 @@ export default function TheRidgesPage() {
             </Link>
           </div>
         </section>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: August 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="neighborhood" />
       <Footer />

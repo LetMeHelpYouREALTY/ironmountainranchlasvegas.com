@@ -1,12 +1,11 @@
 import Navbar from "@/components/layouts/Navbar";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
-import WhyChooseUs from "@/components/sections/WhyChooseUs";
 import ReviewsSection from "@/components/sections/ReviewsSection";
 import FAQSection from "@/components/sections/FAQSection";
 import Footer from "@/components/layouts/Footer";
 import Link from "next/link";
 import Image from "next/image";
-import { Phone, Home as HomeIcon, TrendingUp, Shield, Users } from "lucide-react";
+import { Phone, Trees, MapPin, GraduationCap, Home as HomeIcon } from "lucide-react";
 import { getPageDomainConfig } from "@/lib/get-domain-config";
 import { getFaqsForDomain } from "@/lib/faq-config";
 import { agentInfo, agentStats, marketStats, officeInfo, siteConfig } from "@/lib/site-config";
@@ -68,16 +67,16 @@ export default async function Home() {
 
   const marketStatCards = isIMR
     ? [
-        { value: imr.medianPriceFormatted, label: "Median List Price", sub: marketStats.lastUpdated },
-        { value: String(imr.daysOnMarket), label: "Avg Days on Market", sub: "" },
-        { value: `~${imr.activeListings}`, label: "Active Listings", sub: "Community-wide" },
-        { value: imr.pricePerSqFtFormatted, label: "Price per Sq Ft", sub: "" },
+        { value: String(imr.homesSold12mo), label: "Homes sold", sub: "Dec 2025 – Nov 2026" },
+        { value: imr.avgSalePriceFormatted, label: "Average sale price", sub: "12 months" },
+        { value: `${imr.avgDaysOnMarket12mo} days`, label: "Average days on market", sub: "12 months" },
+        { value: String(imr.activeListingsNov2026), label: "Homes listed for sale", sub: "November 2026" },
       ]
     : [
-        { value: lv.medianPriceFormatted, label: "Median Price", sub: lv.yearOverYearChange },
-        { value: String(lv.daysOnMarket), label: "Avg Days on Market", sub: "" },
-        { value: lv.activeListings.toLocaleString(), label: "Active Listings", sub: "" },
-        { value: String(lv.inventoryMonths), label: "Months Inventory", sub: "" },
+        { value: lv.singleFamilyMedianFormatted, label: "Single-family median", sub: lv.singleFamilyYoY },
+        { value: lv.condoMedianFormatted, label: "Condo/townhome median", sub: lv.condoYoY },
+        { value: lv.singleFamilyWithoutOffers, label: "Single-family homes without offers", sub: "up 10.2%" },
+        { value: lv.monthsSupply, label: "Of supply", sub: "5 months a year ago" },
       ];
 
   const organizationSchema = {
@@ -196,32 +195,100 @@ export default async function Home() {
         {/* RealScout MLS carousel — directly below hero on every page */}
         <RealScoutListings compact />
 
-        {/* Value Proposition */}
-        <section className="py-16 md:py-20 bg-white">
+        {/* Iron Mountain Ranch at a glance — sourced local facts */}
+        <section className="py-16 md:py-20 bg-white" aria-labelledby="imr-glance">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
-                Why Work With Dr. Jan Duffy?
+              <h2 id="imr-glance" className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+                Iron Mountain Ranch at a Glance
               </h2>
               <p className="text-lg text-slate-600">
-                Iron Mountain Ranch | Homes by Dr. Jan Duffy — northwest Las Vegas real estate with village-by-village expertise.
+                A resale community of {imr.totalHomes} homes in northwest Las Vegas, ZIP codes{" "}
+                {imr.zipCodes.join(" and ")}, near Iron Mountain Road and N. Decatur Blvd.
               </p>
             </div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
-              {[
-                { icon: Shield, title: "IMR Specialist", desc: "Hyperlocal Iron Mountain Ranch expertise — village by village" },
-                { icon: Users, title: "Direct Access", desc: "Call or text Dr. Jan — she answers her own phone" },
-                { icon: TrendingUp, title: "$127M+ Sold", desc: "Proven results across every Las Vegas neighborhood" },
-                { icon: HomeIcon, title: "Full Service", desc: "Buying, selling, 55+, luxury, investment — one expert handles it all" },
-              ].map(({ icon: Icon, title, desc }) => (
-                <div key={title} className="text-center p-6">
-                  <div className="bg-blue-100 rounded-full p-4 w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                    <Icon className="h-8 w-8 text-blue-600" />
-                  </div>
-                  <h3 className="font-bold text-lg mb-2">{title}</h3>
-                  <p className="text-slate-600 text-sm">{desc}</p>
+            <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+              <div className="rounded-xl border border-slate-200 p-6">
+                <div className="flex items-center gap-3 mb-3">
+                  <HomeIcon className="h-6 w-6 text-blue-600" aria-hidden />
+                  <h3 className="font-bold text-lg text-slate-900">The community</h3>
                 </div>
-              ))}
+                <ul className="space-y-2 text-slate-700 text-sm">
+                  <li>
+                    • {imr.totalHomes} homes under the Iron Mountain Ranch Landscape Maintenance
+                    Association, established in {imr.lmaEstablished}. The association, managed by
+                    FirstService Residential, looks after the shared landscaping and parks.
+                  </li>
+                  <li>
+                    • Many sections also have their own association and dues, and some have gated
+                    streets. Gate access and dues differ from street to street.
+                  </li>
+                  <li>
+                    • Before you buy, the seller must give you the association resale package. Under
+                    Nevada law (NRS 116.4109) you can cancel in writing within five days of receiving it.
+                  </li>
+                </ul>
+                <p className="text-xs text-slate-500 mt-4">
+                  Source: Iron Mountain Ranch Landscape Maintenance Association resident portal;
+                  Nevada Revised Statutes 116.4109.
+                </p>
+              </div>
+              <div className="rounded-xl border border-slate-200 p-6">
+                <div className="flex items-center gap-3 mb-3">
+                  <Trees className="h-6 w-6 text-blue-600" aria-hidden />
+                  <h3 className="font-bold text-lg text-slate-900">Parks and open space nearby</h3>
+                </div>
+                <ul className="space-y-2 text-slate-700 text-sm">
+                  <li>
+                    • <strong>Floyd Lamb Park at Tule Springs</strong>, 9200 Tule Springs Rd., about
+                    2.7 miles away: a 680-acre City of Las Vegas park with fishing ponds, walking and
+                    jogging paths, horse trails, mountain bike trails, a BMX pump track, reservable
+                    picnic areas and the historic Tule Springs Ranch. Entry is $6 per vehicle, card only.
+                  </li>
+                  <li>
+                    • <strong>Tule Springs Fossil Beds National Monument</strong>, about 3.6 miles
+                    away, run by the National Park Service.
+                  </li>
+                  <li>
+                    • <strong>Centennial Hills Park</strong>, 7101 N. Buffalo Dr., about 2.7 miles away.
+                  </li>
+                </ul>
+                <p className="text-xs text-slate-500 mt-4">
+                  Source: City of Las Vegas, Floyd Lamb Park page. Distances are straight-line from
+                  map coordinates, checked December 26, 2026, not drive times.
+                </p>
+              </div>
+              <div className="rounded-xl border border-slate-200 p-6">
+                <div className="flex items-center gap-3 mb-3">
+                  <GraduationCap className="h-6 w-6 text-blue-600" aria-hidden />
+                  <h3 className="font-bold text-lg text-slate-900">Public schools within about a mile</h3>
+                </div>
+                <ul className="space-y-2 text-slate-700 text-sm">
+                  <li>• Kitty McDonough Ward Elementary, 5555 Horse Dr.</li>
+                  <li>• Howard Heckethorn Elementary, 5150 Whispering Sands Dr.</li>
+                  <li>• Anthony Saville Middle School, 8101 N. Torrey Pines Dr.</li>
+                  <li>• Shadow Ridge High School, 5050 Brent Ln.</li>
+                </ul>
+                <p className="text-xs text-slate-500 mt-4">
+                  Clark County School District assigns schools by address. Check zoning for any
+                  home with CCSD before you rely on it.
+                </p>
+              </div>
+              <div className="rounded-xl border border-slate-200 p-6">
+                <div className="flex items-center gap-3 mb-3">
+                  <MapPin className="h-6 w-6 text-blue-600" aria-hidden />
+                  <h3 className="font-bold text-lg text-slate-900">Distances (straight line)</h3>
+                </div>
+                <ul className="space-y-2 text-slate-700 text-sm">
+                  <li>• Centennial Hills Hospital, 6900 N. Durango Dr.: about 3.9 miles</li>
+                  <li>• Fremont Street, downtown Las Vegas: about 10.8 miles</li>
+                  <li>• Harry Reid International Airport: about 16.3 miles</li>
+                </ul>
+                <p className="text-xs text-slate-500 mt-4">
+                  Measured from map coordinates on December 26, 2026. Driving distance and time
+                  are longer and depend on route and traffic.
+                </p>
+              </div>
             </div>
           </div>
         </section>
@@ -231,12 +298,14 @@ export default async function Home() {
           <div className="container mx-auto px-4">
             <div className="text-center mb-10">
               <h2 className="text-3xl font-bold mb-3">
-                {config.neighborhood} Real Estate Market
+                {isIMR
+                  ? "Iron Mountain Ranch Home Sales, 12 Months to November 2026"
+                  : "Las Vegas Valley Home Sales, November 2026"}
               </h2>
               <p className="text-slate-400">
                 {isIMR
-                  ? `MLS and public market data — ${marketStats.lastUpdated}`
-                  : "Current data — updated regularly"}
+                  ? "Only a few homes sell here each month, so these are 12-month totals and averages."
+                  : lv.sourceLine}
               </p>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
@@ -249,14 +318,22 @@ export default async function Home() {
               ))}
             </div>
             {isIMR && (
-              <p className="text-center text-slate-500 text-xs mt-8 max-w-2xl mx-auto">
-                Source: MLS and public market data for Iron Mountain Ranch (89131 &amp; 89143),
-                verified {marketStats.lastUpdated}. Values vary by village —{" "}
-                <Link href="/neighborhoods/iron-mountain-ranch" className="text-blue-400 hover:underline">
-                  full community guide
-                </Link>
-                .
-              </p>
+              <div className="text-center text-slate-400 text-sm mt-8 max-w-2xl mx-auto space-y-2">
+                <p>
+                  Price per square foot averaged {imr.avgPricePerSqFtFormatted.replace("/sq ft", "")}.
+                  For the wider valley: the Las Vegas Valley single-family median was{" "}
+                  {lv.singleFamilyMedianFormatted} in November 2026, {lv.singleFamilyYoY}, with{" "}
+                  {lv.monthsSupply} of supply ({lv.sourceLine.replace("Las Vegas Valley, November 2026 · ", "")}).
+                </p>
+                <p className="text-slate-500 text-xs">
+                  {imr.sourceLine}. Rechat figures come from a third-party data provider and can
+                  differ from MLS counts. Updated {marketStats.lastUpdated}.{" "}
+                  <Link href="/neighborhoods/iron-mountain-ranch" className="text-blue-400 hover:underline">
+                    Full community guide
+                  </Link>
+                  .
+                </p>
+              </div>
             )}
             <div className="text-center mt-8">
               <Link href="/market-report" className="inline-block bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md font-semibold transition-colors">
@@ -266,7 +343,6 @@ export default async function Home() {
           </div>
         </section>
 
-        <WhyChooseUs />
         <ReviewsSection />
 
         <div id="faq">

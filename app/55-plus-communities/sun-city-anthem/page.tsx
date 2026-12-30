@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/55-plus-communities/sun-city-anthem" },
   title: "Sun City Anthem Homes for Sale | Homes by Dr. Jan Duffy",
   description:
-    "Henderson's premier 55+ community. Sun City Anthem homes from $350K-$1.2M. 2 championship golf courses, stunning mountain views. Dr. Jan Duffy. Call (702) 500-1955.",
+    "Sun City Anthem in Henderson: 7,144 single-story 55+ homes and three community centers. 339 sales averaging $635,700 in the 12 months to Nov 2026. Dr. Jan Duffy. Call (702) 500-1955.",
   keywords: [
     "Sun City Anthem homes for sale",
     "Sun City Anthem Henderson",
@@ -37,16 +37,16 @@ export const metadata: Metadata = {
 
 // Community amenities for schema
 const communityAmenities = [
-  { name: "Championship Golf Courses", description: "Anthem Country Club and Revere Golf Club" },
-  { name: "Anthem Center Clubhouse", description: "64,000 sq ft facility with pools, fitness, and dining" },
-  { name: "Indoor Swimming Pool", description: "Year-round heated indoor pool" },
-  { name: "Outdoor Swimming Pool", description: "Resort-style outdoor pool" },
-  { name: "Fitness Center", description: "State-of-the-art fitness equipment and classes" },
-  { name: "Tennis Courts", description: "Multiple lighted tennis courts" },
-  { name: "Pickleball Courts", description: "Dedicated pickleball facilities" },
-  { name: "Walking Trails", description: "Miles of walking and hiking trails" },
-  { name: "Restaurant", description: "On-site dining at the clubhouse" },
-  { name: "Social Clubs", description: "80+ clubs and activity groups" },
+  { name: "Golf Nearby", description: "Resident discounts at the neighboring public Revere Golf Club" },
+  { name: "Three Community Centers", description: "Anthem Center, Independence Center and Liberty Center" },
+  { name: "Swimming Pools", description: "Five heated pools and three spas" },
+  { name: "Fitness Centers", description: "Two fitness centers" },
+  { name: "Tennis Courts", description: "12 tennis courts" },
+  { name: "Pickleball Courts", description: "16 pickleball courts" },
+  { name: "Walking Paths", description: "Green belts, walking paths and bike and jogging paths" },
+  { name: "Restaurant", description: "On-site restaurant" },
+  { name: "Theater", description: "Production theater that seats 300" },
+  { name: "Social Clubs", description: "60+ chartered clubs and groups" },
 ];
 
 // FAQ data for schema
@@ -54,22 +54,22 @@ const sunCityAnthemFaqs = [
   {
     question: "What is the age requirement for Sun City Anthem?",
     answer:
-      "Sun City Anthem is a 55+ active adult community. At least one resident in each home must be 55 or older, and no residents under 19 are permitted.",
+      "Sun City Anthem is an age-restricted 55+ community. Ask for the association's current occupancy rules in the resale package before you buy.",
   },
   {
     question: "What are the HOA fees at Sun City Anthem?",
     answer:
-      "Monthly HOA fees at Sun City Anthem range from $180-$230 depending on the neighborhood and home type. Fees cover access to all community amenities, common area maintenance, and some utilities.",
+      "Dues depend on the home: the association has a main assessment, plus separate amounts for the gated Pinnacle Village (227 homes) and the villa homes (162). Under Nevada law (NRS 116.4109) you get the resale package with the current dues and have 5 days to cancel after you receive it.",
   },
   {
-    question: "What is the price range for homes in Sun City Anthem?",
+    question: "What have homes in Sun City Anthem sold for lately?",
     answer:
-      "Homes in Sun City Anthem range from approximately $350,000 to $1.2 million. The Liberty section offers more affordable options, while Heritage and Eagle's Landing feature premium homes with the best views.",
+      "In the 12 months from December 2025 to November 2026, 339 homes sold in Sun City Anthem at an average of $635,700 and about $299 per square foot, with homes on the market an average of 37 days (Source: Rechat market data, Sun City Anthem, Las Vegas Valley). Ask Dr. Jan Duffy for recent sales of the floor plan you want.",
   },
   {
-    question: "Does Sun City Anthem have golf courses?",
+    question: "Is there golf at Sun City Anthem?",
     answer:
-      "Yes, Sun City Anthem residents have access to two championship golf courses: Anthem Country Club (members-only) and the adjacent Revere Golf Club (public). Residents enjoy discounted rates and priority tee times.",
+      "The association says residents receive special discounts at the neighboring public Revere Golf Club. There is no association-owned golf course inside Sun City Anthem.",
   },
 ];
 
@@ -78,12 +78,11 @@ const pageSchemas = combineSchemas(
   generateSeniorCommunitySchema({
     name: "Sun City Anthem",
     description:
-      "Premier 55+ active adult community in Henderson, Nevada. Built by Del Webb, featuring 7,100+ homes, championship golf, 64,000 sq ft clubhouse, and stunning mountain views.",
-    priceRange: "$350,000 - $1,200,000",
-    numberOfHomes: 7100,
-    yearBuilt: "1998-2008",
+      "55+ active adult community in Henderson, Nevada, built by Del Webb starting in 1998, with 7,144 single-story homes and three community centers.",
+    priceRange: "Average sale $635,700, Dec 2025 to Nov 2026 (Rechat market data)",
+    numberOfHomes: 7144,
+    yearBuilt: "1998",
     amenities: communityAmenities,
-    hoaFees: "$180-$230/month",
     latitude: 35.9631,
     longitude: -115.0892,
     ageRestriction: "55+",
@@ -114,13 +113,13 @@ export default function SunCityAnthemPage() {
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-flex items-center bg-green-100 text-green-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
               <Mountain className="h-4 w-4 mr-2" />
-              Henderson's Premier 55+ Community
+              55+ Community in Henderson
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
               Sun City Anthem
             </h1>
             <p className="text-xl text-slate-600">
-              7,100+ homes. Mountain views. Henderson safety. Championship golf.
+              7,144 single-story homes. Three community centers. Mountain and valley views.
             </p>
           </div>
 
@@ -133,22 +132,26 @@ export default function SunCityAnthemPage() {
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">$350K-$1.2M</div>
-                <div className="text-slate-300 text-sm">Price Range</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">$635,700</div>
+                <div className="text-slate-300 text-sm">Average Sale Price (12 mo)</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">$180-$230</div>
-                <div className="text-slate-300 text-sm">Monthly HOA</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">339</div>
+                <div className="text-slate-300 text-sm">Homes Sold (12 mo)</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">7,100+</div>
+                <div className="text-3xl font-bold mb-1">7,144</div>
                 <div className="text-slate-300 text-sm">Homes</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">55+</div>
-                <div className="text-slate-300 text-sm">Age Requirement</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">37 days</div>
+                <div className="text-slate-300 text-sm">Average Days on Market</div>
               </div>
             </div>
+            <p className="text-center text-slate-300 text-sm mt-6">
+              138 homes were listed for sale in November 2026. Average price per square foot over the 12 months: $299.
+            </p>
+            <p className="text-center text-slate-400 text-xs mt-2">Source: Rechat market data, &ldquo;Sun City Anthem, Las Vegas Valley&rdquo;, December 2025&ndash;November 2026 (all residential). Home count and amenities: Sun City Anthem Community Association.</p>
           </section>
 
           {/* About */}
@@ -158,16 +161,16 @@ export default function SunCityAnthemPage() {
                 About Sun City Anthem
               </h2>
               <p>
-                <strong>Sun City Anthem</strong> brings the legendary Sun City lifestyle to Henderson,
-                Nevada's second-largest city. Built by Del Webb from 1998-2008, this
-                7,100+ home community offers stunning mountain views, championship golf, and
-                resort-caliber amenities—all within Henderson's renowned safety and quality of life.
+                <strong>Sun City Anthem</strong> is Del Webb's 55+ community in the Anthem area of
+                Henderson, established in 1998. The association counts 7,144 single-story homes and
+                about 13,000 residents, including 227 homes in the gated Pinnacle Village and 162
+                villa homes.
               </p>
               <p>
-                The community's centerpiece is the Anthem Center, a 64,000 sq ft clubhouse featuring
-                indoor and outdoor pools, fitness facilities, tennis and pickleball courts, a restaurant,
-                and numerous activity rooms. Two championship golf courses—Anthem Country Club and
-                the adjacent Revere Golf Club—provide world-class golf experiences.
+                The association runs three community centers, five heated pools and three spas, two
+                fitness centers, a 300-seat theater, 12 tennis courts, 16 pickleball courts and a
+                restaurant, and lists more than 60 chartered clubs. Residents get discounts at the
+                neighboring public Revere Golf Club.
               </p>
               <p>
                 <strong>Homes by Dr. Jan Duffy</strong> agents know Sun City Anthem intimately.
@@ -177,34 +180,20 @@ export default function SunCityAnthemPage() {
             </div>
           </section>
 
-          {/* Why Henderson */}
+          {/* Before You Buy */}
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="bg-green-50 border-l-4 border-green-600 rounded-r-xl p-8">
               <div className="flex items-start">
                 <Shield className="h-8 w-8 text-green-600 mr-4 flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="text-xl font-bold text-slate-900 mb-4">
-                    Why Henderson Matters
+                    Before You Buy in Sun City Anthem
                   </h3>
-                  <p className="text-slate-700 mb-4">
-                    Henderson Police publish crime data online. For 55+ buyers,
-                    this translates to peace of mind, stable property values, and a community that
-                    attracts similar residents who value safety and quality of life.
-                  </p>
-                  <div className="grid md:grid-cols-3 gap-4">
-                    <div className="text-center bg-white rounded-lg p-4">
-                      <div className="text-2xl font-bold text-green-600">#2</div>
-                      <div className="text-sm text-slate-600">Crime Map Online</div>
-                    </div>
-                    <div className="text-center bg-white rounded-lg p-4">
-                      <div className="text-2xl font-bold text-green-600">A+</div>
-                      <div className="text-sm text-slate-600">Livability Score</div>
-                    </div>
-                    <div className="text-center bg-white rounded-lg p-4">
-                      <div className="text-2xl font-bold text-green-600">Low</div>
-                      <div className="text-sm text-slate-600">Property Crime</div>
-                    </div>
-                  </div>
+                  <ul className="text-slate-700 space-y-2">
+                    <li>• Ask which assessment applies: main, Pinnacle Village or villa.</li>
+                    <li>• Read the resale package. Nevada law (NRS 116.4109) gives you 5 days to cancel after you receive it.</li>
+                    <li>• Crime data is public: the Henderson Police Department publishes a crime map online.</li>
+                  </ul>
                 </div>
               </div>
             </div>
@@ -220,23 +209,23 @@ export default function SunCityAnthemPage() {
                 <div className="bg-green-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
                   <Trophy className="h-6 w-6 text-green-600" />
                 </div>
-                <h3 className="font-bold text-slate-900 mb-2">Championship Golf</h3>
+                <h3 className="font-bold text-slate-900 mb-2">Golf and Paths</h3>
                 <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• Anthem Country Club (members)</li>
-                  <li>• Revere Golf Club (public)</li>
-                  <li>• Affordable resident rates</li>
-                  <li>• Pro shops & instruction</li>
+                  <li>• Revere Golf Club next door (public)</li>
+                  <li>• Resident discounts</li>
+                  <li>• Green belts and walking paths</li>
+                  <li>• Bike and jogging paths</li>
                 </ul>
               </div>
               <div className="bg-white border border-slate-200 rounded-xl p-6">
                 <div className="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
                   <Dumbbell className="h-6 w-6 text-blue-600" />
                 </div>
-                <h3 className="font-bold text-slate-900 mb-2">Anthem Center (64,000 sf)</h3>
+                <h3 className="font-bold text-slate-900 mb-2">Three Community Centers</h3>
                 <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• Indoor & outdoor pools</li>
-                  <li>• State-of-the-art fitness</li>
-                  <li>• Tennis & pickleball</li>
+                  <li>• Five heated pools, three spas</li>
+                  <li>• Two fitness centers</li>
+                  <li>• 12 tennis, 16 pickleball courts</li>
                   <li>• On-site restaurant</li>
                 </ul>
               </div>
@@ -246,46 +235,44 @@ export default function SunCityAnthemPage() {
                 </div>
                 <h3 className="font-bold text-slate-900 mb-2">Active Lifestyle</h3>
                 <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• 80+ clubs & groups</li>
-                  <li>• Organized travel</li>
-                  <li>• Social events weekly</li>
-                  <li>• Continuing education</li>
+                  <li>• 60+ chartered clubs</li>
+                  <li>• 300-seat theater</li>
+                  <li>• Woodshop and craft rooms</li>
+                  <li>• Library and computer lab</li>
                 </ul>
               </div>
             </div>
           </section>
 
-          {/* Neighborhoods */}
+          {/* Community Facts */}
           <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Sun City Anthem Neighborhoods
+              Sun City Anthem Community Facts
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <h3 className="font-bold text-slate-900 mb-2">Liberty</h3>
-                <p className="text-slate-600 text-sm mb-3">
-                  Original phase with established landscaping. Close to Anthem Center. Most
-                  affordable options starting around $350K.
+                <h3 className="font-bold text-slate-900 mb-2">Homes</h3>
+                <p className="text-slate-600 text-sm">
+                  7,144 single-story homes, including 227 in the gated Pinnacle Village and 162 villa homes.
                 </p>
               </div>
               <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <h3 className="font-bold text-slate-900 mb-2">Independence</h3>
-                <p className="text-slate-600 text-sm mb-3">
-                  Mid-range pricing with mountain views. Popular floor plans and good lot sizes.
-                  $450K-$700K range.
+                <h3 className="font-bold text-slate-900 mb-2">Community Centers</h3>
+                <p className="text-slate-600 text-sm">
+                  Anthem Center, Independence Center and Liberty Center, one with an indoor walking track.
                 </p>
               </div>
               <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <h3 className="font-bold text-slate-900 mb-2">Heritage</h3>
-                <p className="text-slate-600 text-sm mb-3">
-                  Premium section with larger custom homes. Best views, largest lots. $700K-$1M+.
+                <h3 className="font-bold text-slate-900 mb-2">Established</h3>
+                <p className="text-slate-600 text-sm">
+                  1998, with about 13,000 residents and about 220 acres maintained by the association.
                 </p>
               </div>
               <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <h3 className="font-bold text-slate-900 mb-2">Eagle's Landing</h3>
-                <p className="text-slate-600 text-sm mb-3">
-                  Elevated homes with panoramic Strip and mountain views. Luxury finishes
-                  throughout. $800K-$1.2M.
+                <h3 className="font-bold text-slate-900 mb-2">Recent Sales</h3>
+                <p className="text-slate-600 text-sm">
+                  339 homes sold in the 12 months to November 2026, at an average of $635,700
+                  (Rechat market data).
                 </p>
               </div>
             </div>
@@ -313,7 +300,7 @@ export default function SunCityAnthemPage() {
               Discover Sun City Anthem
             </h2>
             <p className="text-xl text-green-100 mb-8">
-              Experience Henderson's premier 55+ community. Dr. Jan Duffy provides tours and
+              See Sun City Anthem in person. Dr. Jan Duffy provides tours and
               expert guidance for Sun City Anthem home buyers.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -340,9 +327,9 @@ export default function SunCityAnthemPage() {
               Downsizing from a Larger Home?
             </h2>
             <p className="text-slate-600 text-sm mb-4">
-              Many 55+ buyers sell a larger home first. Dr. Jan Duffy is the hyperlocal specialist
-              for Iron Mountain Ranch in northwest Las Vegas (89131) &mdash; 2,000&ndash;4,500 sq ft
-              homes at a median near $535,000 &mdash; and can coordinate your sale and 55+ purchase
+              Many 55+ buyers sell a larger home first. Dr. Jan Duffy works in Iron Mountain Ranch in northwest Las Vegas (89131), a community of 1,703 homes
+              with 64 sales at an average of $496,700 in the 12 months to November 2026 (Source: Rechat market
+              data, &ldquo;Iron Mountain Ranch&rdquo;) &mdash; and can coordinate your sale and 55+ purchase
               together.
             </p>
             <Link
@@ -353,7 +340,7 @@ export default function SunCityAnthemPage() {
             </Link>
           </div>
         </section>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: August 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="55plus" />
       <Footer />

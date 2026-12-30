@@ -23,23 +23,24 @@ export const IMR_NAP = {
   siteUrl: siteConfig.url,
 } as const;
 
+const imr = marketStats.ironMountainRanch;
+
 export const IMR_FACTS = {
   lastUpdated: marketStats.lastUpdated,
-  acres: "850",
-  villages: marketStats.ironMountainRanch.villages,
-  totalHomes: marketStats.ironMountainRanch.totalHomes,
-  zipCodes: marketStats.ironMountainRanch.zipCodes.join(" & "),
-  medianPrice: marketStats.ironMountainRanch.medianPriceFormatted,
-  pricePerSqFt: marketStats.ironMountainRanch.pricePerSqFtFormatted,
-  daysOnMarket: marketStats.ironMountainRanch.daysOnMarket,
-  activeListings: marketStats.ironMountainRanch.activeListings,
-  lmaDues: marketStats.ironMountainRanch.lmaDues,
-  homeSizeRange: marketStats.ironMountainRanch.homeSizeRange,
-  priceRange: marketStats.ironMountainRanch.priceRange,
+  marketPeriod: imr.period,
+  marketSource: imr.sourceLine,
+  totalHomes: imr.totalHomes,
+  lmaEstablished: imr.lmaEstablished,
+  zipCodes: imr.zipCodes.join(" & "),
+  avgSalePrice: imr.avgSalePriceFormatted,
+  pricePerSqFt: imr.avgPricePerSqFtFormatted,
+  daysOnMarket: imr.avgDaysOnMarket12mo,
+  homesSold12mo: imr.homesSold12mo,
+  activeListings: imr.activeListingsNov2026,
 } as const;
 
 /** One-sentence atomic answer for AI citation / Speakable */
-export const IMR_TLDR = `Iron Mountain Ranch is an ${IMR_FACTS.acres}-acre master-planned community in northwest Las Vegas (ZIP ${IMR_FACTS.zipCodes}) with about ${IMR_FACTS.villages} villages and ${IMR_FACTS.totalHomes} homes. As of ${IMR_FACTS.lastUpdated}, the median list price is about ${IMR_FACTS.medianPrice} (~${IMR_FACTS.pricePerSqFt}), with roughly ${IMR_FACTS.activeListings} active listings and ${IMR_FACTS.daysOnMarket} median days on market. Dr. Jan Duffy offers Homes by Dr. Jan Duffy in Iron Mountain Ranch — call ${IMR_NAP.phoneDisplay}.`;
+export const IMR_TLDR = `Iron Mountain Ranch is a northwest Las Vegas community (ZIP ${IMR_FACTS.zipCodes}) whose landscape maintenance association, established in ${IMR_FACTS.lmaEstablished}, covers ${IMR_FACTS.totalHomes} homes. Rechat market data shows ${IMR_FACTS.homesSold12mo} sales from December 2025 through November 2026 at an average of ${IMR_FACTS.avgSalePrice} (about ${IMR_FACTS.pricePerSqFt}) and about ${IMR_FACTS.daysOnMarket} days on market, with ${IMR_FACTS.activeListings} homes listed for sale in November 2026. Dr. Jan Duffy helps buyers and sellers here — call ${IMR_NAP.phoneDisplay}.`;
 
 export type ImrGeoTopic =
   | "general"
@@ -53,153 +54,158 @@ export type ImrGeoTopic =
   | "55plus"
   | "neighborhood";
 
+const SALES_LINE = `${IMR_FACTS.homesSold12mo} sales from December 2025 through November 2026 at an average of ${IMR_FACTS.avgSalePrice} (Rechat market data)`;
+const DUES_ANSWER =
+  "Every home pays the Iron Mountain Ranch Landscape Maintenance Association, and many sections also have their own association with separate dues. Amounts differ by section, so get the exact figures from the resale package. Under Nevada law (NRS 116.4109) the seller must give you that package, and you can cancel in writing within five days of receiving it.";
+
 const TOPIC_FAQS: Record<ImrGeoTopic, FAQItem[]> = {
   general: [
     {
       question: "Who is the REALTOR® for Iron Mountain Ranch Las Vegas?",
-      answer: `Dr. Jan Duffy specializes in Iron Mountain Ranch (89131 & 89143). Call ${IMR_NAP.phoneDisplay} for village-specific guidance.`,
+      answer: `Dr. Jan Duffy specializes in Iron Mountain Ranch (89131 & 89143). Call ${IMR_NAP.phoneDisplay} for section-by-section guidance.`,
     },
     {
-      question: "What is the median home price in Iron Mountain Ranch?",
-      answer: `As of ${IMR_FACTS.lastUpdated}, the median list price is about ${IMR_FACTS.medianPrice} at roughly ${IMR_FACTS.pricePerSqFt}. Most resale activity falls in the ${IMR_FACTS.priceRange} range for ${IMR_FACTS.homeSizeRange} homes.`,
+      question: "What do homes sell for in Iron Mountain Ranch?",
+      answer: `Rechat market data shows ${SALES_LINE}, about ${IMR_FACTS.pricePerSqFt}. Only a few homes sell each month, so a single month's median can swing widely.`,
     },
     {
       question: "Where is Iron Mountain Ranch located?",
-      answer: `Iron Mountain Ranch sits in northwest Las Vegas / Centennial Hills, ZIP codes ${IMR_FACTS.zipCodes}, along Iron Mountain Road with access to US-95 and the 215 Beltway.`,
+      answer: `Iron Mountain Ranch is in northwest Las Vegas, ZIP codes ${IMR_FACTS.zipCodes}, near Iron Mountain Road and N. Decatur Blvd. Floyd Lamb Park at Tule Springs is about 2.7 miles west in a straight line.`,
     },
     {
-      question: "Where do Iron Mountain Ranch residents shop and dine nearby?",
+      question: "Which schools are near Iron Mountain Ranch?",
       answer:
-        "Daily needs are covered by the Iron Mountain Road commercial center. The northwest office is at 7960 N Decatur Blvd, Suite B (about 8 minutes) in the Decatur & Grand Teton retail corridor, with Centennial Hills retail and hospital about 10 minutes south.",
+        "Clark County School District campuses within about a mile include Kitty McDonough Ward Elementary (5555 Horse Dr.), Howard Heckethorn Elementary (5150 Whispering Sands Dr.), Anthony Saville Middle (8101 N. Torrey Pines Dr.) and Shadow Ridge High (5050 Brent Ln.). Schools are assigned by address, so check zoning for a specific home with CCSD.",
     },
   ],
   buy: [
     {
       question: "How do I buy a home in Iron Mountain Ranch?",
-      answer: `Get pre-approved, pick target villages (gated vs open, lot size), then work with Dr. Jan for same-day MLS alerts — inventory is thin (~${IMR_FACTS.activeListings} listings). Call ${IMR_NAP.phoneDisplay}.`,
+      answer: `Get pre-approved, choose the sections you like (gated or open streets, lot size), and set up instant listing alerts — ${IMR_FACTS.activeListings} homes were listed for sale in November 2026. Call ${IMR_NAP.phoneDisplay}.`,
     },
     {
-      question: "Are Iron Mountain Ranch villages gated?",
+      question: "Are Iron Mountain Ranch neighborhoods gated?",
       answer:
-        "Several of the 9 villages have gated access. Dr. Jan confirms gate status, LMA dues, and school zoning for any address before you offer.",
+        "Some sections have gated streets and others do not. Dr. Jan confirms gate access, association dues, and school zoning for any address before you offer.",
     },
     {
-      question: "What are HOA or LMA dues in Iron Mountain Ranch?",
-      answer: `Typical combined Landscape Maintenance Association (LMA) plus village dues run about ${IMR_FACTS.lmaDues} as of ${IMR_FACTS.lastUpdated} — confirm the exact assessment before offering.`,
+      question: "What are HOA dues in Iron Mountain Ranch?",
+      answer: DUES_ANSWER,
     },
   ],
   sell: [
     {
       question: "How do I sell my Iron Mountain Ranch home?",
-      answer: `Use village-specific comps (not zip averages), professional marketing, and precise pricing. Well-priced homes here often sell near ${IMR_FACTS.daysOnMarket} days on market. Call Dr. Jan at ${IMR_NAP.phoneDisplay} for a free village CMA.`,
+      answer: `Price from recent sales in your section, not ZIP-code averages, and market the home well. Iron Mountain Ranch homes averaged about ${IMR_FACTS.daysOnMarket} days on market over the 12 months to November 2026 (Rechat market data). Call Dr. Jan at ${IMR_NAP.phoneDisplay} for a free comparative market analysis (a CMA: a price estimate built from recent nearby sales).`,
     },
     {
       question: "What is my Iron Mountain Ranch home worth?",
-      answer: `Value depends on village, lot, upgrades, and floor plan. Dr. Jan provides a free live CMA using recent Iron Mountain Ranch closed sales — call ${IMR_NAP.phoneDisplay}.`,
+      answer: `Value depends on section, lot, upgrades, and floor plan. Dr. Jan prepares a free CMA from recent Iron Mountain Ranch closed sales — call ${IMR_NAP.phoneDisplay}.`,
     },
     {
       question: "How fast do Iron Mountain Ranch homes sell?",
-      answer: `Median days on market is about ${IMR_FACTS.daysOnMarket} with roughly ${IMR_FACTS.activeListings} active listings community-wide (${IMR_FACTS.lastUpdated}).`,
+      answer: `About ${IMR_FACTS.daysOnMarket} days on market on average over the 12 months to November 2026, with ${IMR_FACTS.activeListings} homes listed for sale in November 2026 (Rechat market data). Individual months ranged widely because so few homes sell each month.`,
     },
   ],
   value: [
     {
       question: "How do I get an Iron Mountain Ranch home valuation?",
-      answer: `Request a free village-specific CMA from Dr. Jan Duffy — adjusted for lot, upgrades, and floor plan, not an automated estimate. Call ${IMR_NAP.phoneDisplay} or use the home valuation form.`,
+      answer: `Request a free CMA from Dr. Jan Duffy — adjusted for lot, upgrades, and floor plan, not an automated estimate. Call ${IMR_NAP.phoneDisplay} or use the home valuation form.`,
     },
     {
       question: "What is price per square foot in Iron Mountain Ranch?",
-      answer: `About ${IMR_FACTS.pricePerSqFt} median as of ${IMR_FACTS.lastUpdated}. Premiums apply for larger lots, Gass Peak views, and upgraded villages.`,
+      answer: `About ${IMR_FACTS.pricePerSqFt} on average over the 12 months to November 2026 (Rechat market data). Lot size, views, and upgrades move a specific home above or below that.`,
     },
     {
       question: "Do automated home value estimates work for Iron Mountain Ranch?",
       answer:
-        "Automated estimates often miss village and lot differences across the 9 villages. A live MLS comp pull is more accurate for pricing or offers.",
+        "Automated estimates often miss differences between sections and lots. A pull of recent nearby sales is more accurate for pricing or offers.",
     },
   ],
   relocate: [
     {
-      question: "Is Iron Mountain Ranch good for relocating to Las Vegas?",
-      answer: `Yes for buyers who want northwest Las Vegas gated villages, larger lots, and ${IMR_FACTS.homeSizeRange} homes near Floyd Lamb Park and the 215 Beltway. Dr. Jan specializes in out-of-state moves — call ${IMR_NAP.phoneDisplay}.`,
+      question: "What is Iron Mountain Ranch like for someone moving to Las Vegas?",
+      answer: `It is a northwest Las Vegas resale community of ${IMR_FACTS.totalHomes} homes with neighborhood parks, some gated sections, and Floyd Lamb Park and Tule Springs Fossil Beds National Monument a few miles away. Dr. Jan handles out-of-state moves — call ${IMR_NAP.phoneDisplay}.`,
     },
     {
       question: "What ZIP codes cover Iron Mountain Ranch?",
-      answer: `Primarily ${IMR_FACTS.zipCodes} in northwest Las Vegas / Centennial Hills.`,
+      answer: `${IMR_FACTS.zipCodes} in northwest Las Vegas.`,
     },
     {
-      question: "How far is Iron Mountain Ranch from the Strip and airport?",
+      question: "How far is Iron Mountain Ranch from downtown and the airport?",
       answer:
-        "About 30 minutes to the Las Vegas Strip and about 35 minutes to Harry Reid International Airport in off-peak traffic via US-95 / 215.",
+        "In a straight line, about 10.8 miles to Fremont Street downtown and about 16.3 miles to Harry Reid International Airport (map coordinates, checked December 26, 2026). Drive times depend on route and traffic.",
     },
   ],
   invest: [
     {
-      question: "Is Iron Mountain Ranch good for investment properties?",
-      answer: `Larger lots and ${IMR_FACTS.homeSizeRange} homes appeal to long-term tenants; inventory is limited (~${IMR_FACTS.activeListings} listings). Dr. Jan runs ROI analysis before purchase — call ${IMR_NAP.phoneDisplay}.`,
+      question: "Is Iron Mountain Ranch an option for a rental property?",
+      answer: `It can be. Check each section's association rules on leasing first. Inventory is small (${IMR_FACTS.activeListings} homes listed in November 2026). Dr. Jan reviews rents, dues, and rules with you before you buy — call ${IMR_NAP.phoneDisplay}.`,
     },
     {
       question: "What do homes cost in Iron Mountain Ranch for investors?",
-      answer: `Median list about ${IMR_FACTS.medianPrice} (${IMR_FACTS.lastUpdated}), with a typical range of ${IMR_FACTS.priceRange}.`,
+      answer: `Rechat market data shows ${SALES_LINE}.`,
     },
     {
-      question: "What are carrying costs (HOA/LMA) for Iron Mountain Ranch rentals?",
-      answer: `Combined LMA + village dues typically ${IMR_FACTS.lmaDues}. Confirm the exact assessment and rental rules per village before buying.`,
+      question: "What are the carrying costs (HOA dues) for Iron Mountain Ranch rentals?",
+      answer: DUES_ANSWER,
     },
   ],
   luxury: [
     {
-      question: "Are there luxury homes in Iron Mountain Ranch?",
-      answer: `Select estates exceed $1M within the community; most activity is ${IMR_FACTS.priceRange}. For ultra-luxury Summerlin alternatives, compare The Ridges — Dr. Jan covers both. Call ${IMR_NAP.phoneDisplay}.`,
+      question: "Are there higher-end homes in Iron Mountain Ranch?",
+      answer: `Prices vary by section and lot; over the 12 months to November 2026 the average sale was ${IMR_FACTS.avgSalePrice} (Rechat market data). For guard-gated luxury, compare The Ridges in Summerlin — Dr. Jan covers both. Call ${IMR_NAP.phoneDisplay}.`,
     },
     {
       question: "What lot sizes are available in Iron Mountain Ranch?",
       answer:
-        "Lots are larger than average for the Las Vegas Valley at this price point — many support pools, RV parking, and custom landscaping. Village varies.",
+        "Lot sizes vary by section, from standard tract lots to larger lots on the edges of the community. Check the county assessor record for the exact lot size of any home.",
     },
     {
       question: "Does Iron Mountain Ranch have mountain views?",
       answer:
-        "Many homes overlook Gass Peak and the Sheep Range. View premiums vary by village and lot orientation.",
+        "Many homes look toward Gass Peak and the Sheep Range to the north. Views depend on the lot and which way the home faces.",
     },
   ],
   "new-construction": [
     {
       question: "Is there new construction in Iron Mountain Ranch?",
-      answer: `Iron Mountain Ranch was built primarily 2001–2008; most inventory is resale. Nearby northwest options include Skye Canyon new construction. Call ${IMR_NAP.phoneDisplay} for current builder incentives.`,
+      answer: `Iron Mountain Ranch is a resale community; its landscape maintenance association dates to ${IMR_FACTS.lmaEstablished}. Nearby northwest options for new homes include Skye Canyon. Call ${IMR_NAP.phoneDisplay} to compare.`,
     },
     {
       question: "Should I buy resale in Iron Mountain Ranch or new nearby?",
       answer:
-        "Resale IMR often delivers more square footage and larger lots per dollar; new builds nearby may offer modern floor plans and warranties. Dr. Jan compares both with live comps.",
+        "Resale often gives mature landscaping and settled streets; new builds nearby offer current floor plans and builder warranties. Dr. Jan compares both with recent sales.",
     },
     {
       question: "What is the Iron Mountain Ranch market like right now?",
-      answer: `${IMR_FACTS.lastUpdated}: median list ${IMR_FACTS.medianPrice}, ~${IMR_FACTS.activeListings} active listings, ~${IMR_FACTS.daysOnMarket} days on market.`,
+      answer: `${IMR_FACTS.activeListings} homes were listed for sale in November 2026, and Rechat market data shows ${SALES_LINE}.`,
     },
   ],
   "55plus": [
     {
       question: "Is Iron Mountain Ranch a 55+ community?",
-      answer: `No — Iron Mountain Ranch is an all-ages master-planned community. For 55+ near northwest Las Vegas, ask about Sun City Aliante and other Del Webb options. Call ${IMR_NAP.phoneDisplay}.`,
+      answer: `No — Iron Mountain Ranch has no age restriction. For age-restricted 55+ communities in the northwest, ask about Sun City Aliante and Sun City Summerlin. Call ${IMR_NAP.phoneDisplay}.`,
     },
     {
-      question: "Can active adults buy in Iron Mountain Ranch?",
+      question: "Are there single-story homes in Iron Mountain Ranch?",
       answer:
-        "Yes. Many buyers choose IMR for single-story floor plans, gated villages, and lower LMA dues versus resort-style 55+ HOAs.",
+        "Yes, the community has both one- and two-story homes. Dr. Jan can set up a search for single-story homes only.",
     },
     {
       question: "How does Iron Mountain Ranch compare to Sun City communities?",
-      answer: `IMR has no age restriction, larger lots in many villages, and typical dues around ${IMR_FACTS.lmaDues}. Sun City communities offer age-restricted amenities and clubhouses.`,
+      answer:
+        "Iron Mountain Ranch has no age restriction and no central clubhouse; Sun City communities are age-restricted and include clubhouses and recreation centers paid for through their dues.",
     },
   ],
   neighborhood: [
     {
       question: "How does this area compare to Iron Mountain Ranch?",
-      answer: `Iron Mountain Ranch (ZIP ${IMR_FACTS.zipCodes}) offers ~${IMR_FACTS.villages} villages, ${IMR_FACTS.totalHomes} homes, and a ${IMR_FACTS.lastUpdated} median list near ${IMR_FACTS.medianPrice}. Compare village by village with Dr. Jan — ${IMR_NAP.phoneDisplay}.`,
+      answer: `Iron Mountain Ranch (ZIP ${IMR_FACTS.zipCodes}) had ${SALES_LINE}. Compare section by section with Dr. Jan — ${IMR_NAP.phoneDisplay}.`,
     },
     {
-      question: "Which northwest Las Vegas community has the best value?",
-      answer: `Iron Mountain Ranch often delivers strong square-footage value at ~${IMR_FACTS.pricePerSqFt} with LMA dues around ${IMR_FACTS.lmaDues}. Skye Canyon and Centennial Hills are nearby alternatives.`,
+      question: "What does a square foot cost in Iron Mountain Ranch?",
+      answer: `About ${IMR_FACTS.pricePerSqFt} on average over the 12 months to November 2026 (Rechat market data). Skye Canyon and Centennial Hills are nearby alternatives.`,
     },
     {
       question: "Who should I call for Iron Mountain Ranch comps?",
@@ -207,6 +213,7 @@ const TOPIC_FAQS: Record<ImrGeoTopic, FAQItem[]> = {
     },
   ],
 };
+
 
 export function getImrTopicFaqs(topic: ImrGeoTopic = "general"): FAQItem[] {
   return TOPIC_FAQS[topic] ?? TOPIC_FAQS.general;

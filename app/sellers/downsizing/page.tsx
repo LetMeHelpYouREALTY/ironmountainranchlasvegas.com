@@ -83,10 +83,11 @@ export default function DownsizingPage() {
                   Your Current Home
                 </h3>
                 <p className="text-slate-300 mb-4">
-                  Large family home you've owned for 15+ years. 4-5 bedrooms, big yard,
-                  endless maintenance. Kids are gone, and it's more space than you need.
+                  A larger home with 4-5 bedrooms, a big yard and plenty of upkeep, and more
+                  space than you need now.
                 </p>
-                <div className="text-2xl font-bold text-blue-400">Value: $650K-$900K</div>
+                <div className="text-2xl font-bold text-blue-400">Iron Mountain Ranch average: $496,700</div>
+                <div className="text-sm text-blue-300 mt-1">64 sales, Dec 2025&ndash;Nov 2026 (Rechat market data)</div>
               </div>
               <div className="bg-white/10 rounded-xl p-6">
                 <h3 className="font-bold text-xl mb-4 flex items-center">
@@ -97,13 +98,13 @@ export default function DownsizingPage() {
                   Low-maintenance 55+ community or modern condo. 2-3 bedrooms, no yard work,
                   resort amenities. Travel when you want.
                 </p>
-                <div className="text-2xl font-bold text-green-400">Cost: $400K-$550K</div>
-                <div className="text-sm text-green-300 mt-1">+ $150K-$350K in your pocket</div>
+                <div className="text-2xl font-bold text-green-400">Sun City Aliante average: $380,500</div>
+                <div className="text-sm text-green-300 mt-1">104 sales, Dec 2025&ndash;Nov 2026 (Rechat market data)</div>
               </div>
             </div>
             <p className="text-center text-slate-300 text-lg">
-              Many downsizers walk away with <strong>$150,000-$350,000+ in equity</strong> while
-              upgrading their lifestyle.
+              What you keep depends on your sale price, your loan balance and your costs.
+              <strong> Dr. Jan prepares a projection for your home.</strong>
             </p>
           </section>
 
@@ -119,10 +120,10 @@ export default function DownsizingPage() {
                 </div>
                 <h3 className="font-bold text-lg text-slate-900 mb-2">55+ Communities</h3>
                 <p className="text-slate-600 text-sm mb-4">
-                  Sun City Summerlin, Del Webb, Heritage at Stonebridge. Active lifestyle,
-                  built-in social network, exterior maintenance included.
+                  Sun City Summerlin, Sun City Anthem, Sun City Aliante, Solera, Del Webb at Lake
+                  Las Vegas and Heritage at Stonebridge. Clubs, pools and fitness centers.
                 </p>
-                <div className="text-blue-600 font-semibold">$375K - $650K</div>
+                <div className="text-blue-600 font-semibold">$380,500&ndash;$635,700 average (12 mo)</div>
                 <Link
                   href="/55-plus-communities"
                   className="block mt-3 text-sm text-blue-600 hover:text-blue-700"
@@ -140,7 +141,7 @@ export default function DownsizingPage() {
                   Right-sized single-story in older neighborhoods. No stairs,
                   smaller yard, lower utility costs. Age-in-place features available.
                 </p>
-                <div className="text-blue-600 font-semibold">$400K - $600K</div>
+                <div className="text-blue-600 font-semibold">Ask for recent sales</div>
                 <Link
                   href="/contact"
                   className="block mt-3 text-sm text-blue-600 hover:text-blue-700"
@@ -155,10 +156,10 @@ export default function DownsizingPage() {
                 </div>
                 <h3 className="font-bold text-lg text-slate-900 mb-2">Lock-and-Leave Condos</h3>
                 <p className="text-slate-600 text-sm mb-4">
-                  Secure, zero-maintenance living. Travel for months without worry.
+                  Low-maintenance living that is easy to leave when you travel.
                   Guard-gated options available in Summerlin and Henderson.
                 </p>
-                <div className="text-blue-600 font-semibold">$275K - $500K</div>
+                <div className="text-blue-600 font-semibold">$263,500 valley condo median (Nov 2026)</div>
                 <Link
                   href="/contact"
                   className="block mt-3 text-sm text-blue-600 hover:text-blue-700"
@@ -256,18 +257,19 @@ export default function DownsizingPage() {
                 <thead className="bg-slate-50">
                   <tr>
                     <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Community</th>
-                    <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Price Range</th>
-                    <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">HOA/Mo</th>
+                    <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Average Sale (12 mo)</th>
+                    <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Homes</th>
                     <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Top Amenity</th>
                   </tr>
                 </thead>
                 <tbody>
                   {[
-                    { name: "Sun City Summerlin", price: "$375K-$650K", hoa: "$165-$220", amenity: "4 golf courses" },
-                    { name: "Sun City Anthem", price: "$400K-$700K", hoa: "$150-$200", amenity: "Mountain views" },
-                    { name: "Heritage at Stonebridge", price: "$450K-$600K", hoa: "$175-$225", amenity: "Resort pool" },
-                    { name: "Del Webb Lake Las Vegas", price: "$400K-$650K", hoa: "$180-$250", amenity: "Lake access" },
-                    { name: "Solera at Anthem", price: "$375K-$550K", hoa: "$140-$180", amenity: "Smaller, intimate" },
+                    { name: "Sun City Summerlin", price: "$504,400", hoa: "7,781", amenity: "3 golf courses" },
+                    { name: "Sun City Anthem", price: "$635,700", hoa: "7,144", amenity: "3 community centers" },
+                    { name: "Sun City Aliante", price: "$380,500", hoa: "2,028", amenity: "City-owned golf course" },
+                    { name: "Solera at Anthem", price: "$421,600", hoa: "Ask", amenity: "Indoor pool" },
+                    { name: "Heritage at Stonebridge", price: "Ask", hoa: "~420", amenity: "8,000 sq ft clubhouse" },
+                    { name: "Del Webb Lake Las Vegas", price: "Ask", hoa: "~460", amenity: "10,000 sq ft clubhouse" },
                   ].map((community, index) => (
                     <tr key={community.name} className={index % 2 === 0 ? "bg-white" : "bg-slate-50"}>
                       <td className="px-4 py-3 font-medium text-slate-900">{community.name}</td>
@@ -279,6 +281,10 @@ export default function DownsizingPage() {
                 </tbody>
               </table>
             </div>
+            <p className="text-center text-xs text-slate-500 mt-3">
+              Average sale price, December 2025&ndash;November 2026, all residential. Source: Rechat market data,
+              each community as Rechat names it. Home counts: each association, the builder or Summerlin.
+            </p>
             <p className="text-center mt-4">
               <Link href="/55-plus-communities" className="text-blue-600 hover:text-blue-700 font-semibold">
                 View Detailed 55+ Community Guide →
@@ -298,7 +304,7 @@ export default function DownsizingPage() {
                   <li className="flex items-start">
                     <DollarSign className="h-5 w-5 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
                     <div>
-                      <strong>HOA Fees:</strong> 55+ communities range from $140-$250/month. Ensure you understand what's included (landscaping, exterior maintenance, amenities).
+                      <strong>HOA Dues:</strong> Dues differ by community and home. Nevada law (NRS 116.4109) gives you the resale package with the current dues and 5 days to cancel after you receive it.
                     </div>
                   </li>
                   <li className="flex items-start">
@@ -403,7 +409,7 @@ export default function DownsizingPage() {
               {[
                 {
                   q: "How much can I expect to pocket when downsizing?",
-                  a: "Most downsizers moving from large family homes ($650K-$900K) to 55+ communities or condos ($400K-$550K) walk away with $150,000-$350,000+ in net equity after all costs. Dr. Jan provides a detailed projection based on your specific situation.",
+                  a: "It depends on your sale price, your loan balance and your costs on both sides. Dr. Jan prepares a comparative market analysis (CMA), a report of recent nearby sales, and a net-proceeds projection for your situation.",
                 },
                 {
                   q: "What if my home needs repairs before selling?",
@@ -473,7 +479,7 @@ export default function DownsizingPage() {
             </div>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="sell" />
       <Footer />

@@ -20,9 +20,9 @@ import PageHeroImage from "@/components/sections/PageHeroImage";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/buyers/luxury-homes-las-vegas" },
-  title: "Luxury Homes Las Vegas | Iron Mountain Ranch Estates & Guard-Gated Communities",
+  title: "Luxury Homes Las Vegas | The Ridges, MacDonald Highlands & More",
   description:
-    "Las Vegas luxury real estate from $1M to $10M+ — including Iron Mountain Ranch estates over $1M in northwest Las Vegas. Guard-gated estates, Strip penthouses, and custom homes. Dr. Jan Duffy provides discrete, expert representation. Call (702) 500-1955.",
+    "Las Vegas luxury real estate: The Ridges averaged $3.34M across 56 sales in the 12 months to Nov 2026 (Rechat). Guard-gated estates, Strip high-rises and custom homes. Dr. Jan Duffy. Call (702) 500-1955.",
   keywords: [
     "luxury homes Las Vegas",
     "Iron Mountain Ranch estates",
@@ -42,7 +42,7 @@ const faqSchema = {
       name: "What is the luxury home market like in Las Vegas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Las Vegas luxury ($1M+) has appreciated 161% since 2015, making it #4 nationally for luxury growth. The December 2025 luxury median is $1.45M. Cash buyers represent approximately 60% of luxury transactions.",
+        text: "Buyers have more choice than a year ago: the Las Vegas Valley had nearly 7 months of supply in November 2026, and 26.7% of sales were cash (Las Vegas REALTORS®). In The Ridges, 56 homes sold in the 12 months to November 2026 at an average of $3.34 million (Source: Rechat market data, The Ridges, Las Vegas Valley).",
       },
     },
     {
@@ -50,7 +50,7 @@ const faqSchema = {
       name: "What are the most exclusive luxury communities in Las Vegas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Ridges in Summerlin ($1.5M-$10M+) is the valley's most prestigious address. MacDonald Highlands and Ascaya in Henderson ($2M-$15M) offer Strip views. For high-rise luxury, Waldorf Astoria, Veer Towers, and Panorama Towers dominate the Strip corridor.",
+        text: "Buyers often look at The Ridges in Summerlin, MacDonald Highlands and Ascaya in Henderson, Southern Highlands, and high-rise towers near the Strip such as Waldorf Astoria, Veer Towers and Panorama Towers. Ask Dr. Jan Duffy for recent sales in each.",
       },
     },
     {
@@ -89,13 +89,13 @@ export default function LuxuryHomesPage() {
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-flex items-center bg-slate-900 text-white px-4 py-2 rounded-full text-sm font-semibold mb-6">
               <Star className="h-4 w-4 mr-2" />
-              $1.2M - $10M+
+              Luxury Homes, December 2026
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
-              Luxury Homes in Iron Mountain Ranch & Las Vegas
+              Luxury Homes in Las Vegas
             </h1>
             <p className="text-xl text-slate-600 mb-8">
-              Guard-gated estates. Strip penthouses. Uncompromising privacy.
+              Guard-gated estates, Strip high-rises and custom homes.
             </p>
             <a
               href="tel:+17025001955"
@@ -111,29 +111,30 @@ export default function LuxuryHomesPage() {
           {/* Market Performance */}
           <section className="mb-16 bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold mb-8 text-center">
-              Las Vegas Luxury Market Performance
+              Luxury Market Snapshot
             </h2>
             <div className="grid md:grid-cols-4 gap-6 mb-8">
               <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">+161%</div>
-                <div className="text-slate-300 text-sm">Appreciation Since 2015</div>
+                <div className="text-4xl font-bold text-amber-400 mb-2">$3.34M</div>
+                <div className="text-slate-300 text-sm">The Ridges average sale (12 mo)</div>
               </div>
               <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">#4</div>
-                <div className="text-slate-300 text-sm">National Luxury Growth</div>
+                <div className="text-4xl font-bold text-amber-400 mb-2">56</div>
+                <div className="text-slate-300 text-sm">The Ridges sales (12 mo)</div>
               </div>
               <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">$1.45M</div>
-                <div className="text-slate-300 text-sm">Luxury Median (Dec 2025)</div>
+                <div className="text-4xl font-bold text-amber-400 mb-2">$637,500</div>
+                <div className="text-slate-300 text-sm">Southern Highlands median (Nov 2026)</div>
               </div>
               <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">60%</div>
-                <div className="text-slate-300 text-sm">Cash Transactions</div>
+                <div className="text-4xl font-bold text-amber-400 mb-2">26.7%</div>
+                <div className="text-slate-300 text-sm">Valley cash sales (Nov 2026)</div>
               </div>
             </div>
             <p className="text-center text-slate-300">
-              Las Vegas luxury real estate continues to outperform national averages, driven by
-              California migration, favorable tax environment, and world-class amenities.
+              Sources: Rechat market data, &ldquo;The Ridges, Las Vegas Valley&rdquo; (December 2025&ndash;November 2026)
+              and &ldquo;Southern Highlands, Las Vegas Valley&rdquo; (November 2026); Las Vegas Valley, November
+              2026 · Source: Las Vegas REALTORS&reg;.
             </p>
           </section>
 
@@ -147,11 +148,11 @@ export default function LuxuryHomesPage() {
               <div className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-lg">
                 <div className="bg-gradient-to-r from-amber-600 to-amber-700 text-white p-6">
                   <h3 className="font-bold text-2xl mb-1">The Ridges</h3>
-                  <p className="text-amber-100">Summerlin's Most Prestigious Address</p>
+                  <p className="text-amber-100">Guard-Gated Village in Summerlin</p>
                 </div>
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-4">
-                    <span className="text-2xl font-bold text-slate-900">$1.5M - $10M+</span>
+                    <span className="text-2xl font-bold text-slate-900">$3.34M avg (12 mo)</span>
                     <span className="bg-amber-100 text-amber-700 px-3 py-1 rounded-full text-xs font-semibold">
                       Guard-Gated
                     </span>
@@ -191,11 +192,11 @@ export default function LuxuryHomesPage() {
               <div className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-lg">
                 <div className="bg-gradient-to-r from-purple-600 to-purple-700 text-white p-6">
                   <h3 className="font-bold text-2xl mb-1">MacDonald Highlands / Ascaya</h3>
-                  <p className="text-purple-100">Henderson's Finest Addresses</p>
+                  <p className="text-purple-100">Hillside Communities in Henderson</p>
                 </div>
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-4">
-                    <span className="text-2xl font-bold text-slate-900">$2M - $15M+</span>
+                    <span className="text-2xl font-bold text-slate-900">Ask for recent sales</span>
                     <span className="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-xs font-semibold">
                       Strip Views
                     </span>
@@ -219,7 +220,7 @@ export default function LuxuryHomesPage() {
                     </li>
                     <li className="flex items-center text-sm text-slate-700">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                      Henderson safety & schools
+                      Mountain and city views
                     </li>
                   </ul>
                   <Link
@@ -239,7 +240,7 @@ export default function LuxuryHomesPage() {
                 </div>
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-4">
-                    <span className="text-2xl font-bold text-slate-900">$1M - $15M+</span>
+                    <span className="text-2xl font-bold text-slate-900">Ask for recent sales</span>
                     <span className="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-xs font-semibold">
                       Full Service
                     </span>
@@ -283,7 +284,7 @@ export default function LuxuryHomesPage() {
                 </div>
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-4">
-                    <span className="text-2xl font-bold text-slate-900">$750K - $3M+</span>
+                    <span className="text-2xl font-bold text-slate-900">$637,500 median (Nov 2026)</span>
                     <span className="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-semibold">
                       Golf Community
                     </span>
@@ -413,7 +414,7 @@ export default function LuxuryHomesPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="luxury" />
       <Footer />

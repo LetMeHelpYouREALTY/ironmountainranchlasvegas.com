@@ -1,16 +1,17 @@
 import Navbar from "@/components/layouts/Navbar";
 import Footer from "@/components/layouts/Footer";
 import Link from "next/link";
-import { MapPin, Phone, Home, Users, GraduationCap } from "lucide-react";
+import { MapPin, Phone, Home, GraduationCap } from "lucide-react";
 import type { Metadata } from "next";
 import ImrHyperlocalBand from "@/components/sections/ImrHyperlocalBand";
 import PageHeroImage from "@/components/sections/PageHeroImage";
+import { AREA_MARKET } from "@/lib/area-market";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/neighborhoods" },
   title: "Iron Mountain Ranch & Las Vegas Neighborhoods | Homes by Dr. Jan Duffy",
   description:
-    "Explore Iron Mountain Ranch — our hyperlocal northwest Las Vegas specialty — plus Centennial Hills, Skye Canyon, Summerlin, Henderson, and more with Dr. Jan Duffy at Homes by Dr. Jan Duffy.",
+    "Explore Iron Mountain Ranch — our northwest Las Vegas home base — plus Centennial Hills, Skye Canyon, Summerlin, Henderson, and more with Dr. Jan Duffy at Homes by Dr. Jan Duffy.",
   keywords: [
     "Iron Mountain Ranch Las Vegas",
     "Las Vegas neighborhoods",
@@ -21,106 +22,85 @@ export const metadata: Metadata = {
   ],
 };
 
+// Prices: Rechat market data (see lib/area-market.ts). November 2026 median unless noted.
 const neighborhoods = [
   {
     name: "Iron Mountain Ranch",
     slug: "iron-mountain-ranch",
-    medianPrice: "$535,000",
-    priceChange: "+4.0%",
     description:
-      "Our hyperlocal specialty — 850-acre master plan with 9 villages, gated neighborhoods, large lots, and Gass Peak views",
-    highlights: ["9 Gated Villages", "Gass Peak Views", "Low LMA Dues", "Large Lots"],
-    bestFor: "Buyers seeking gated privacy and square-footage value in the northwest",
+      "Our home base — 1,703 homes near Iron Mountain Road, gated streets in some sections, neighborhood parks, and Gass Peak views",
+    highlights: ["Some Gated Sections", "Gass Peak Views", "Neighborhood Parks", "Near Floyd Lamb Park"],
+    features: "Resale homes; landscape association since 2002",
   },
   {
     name: "Summerlin",
     slug: "summerlin",
-    medianPrice: "$625,000",
-    priceChange: "+6.8%",
-    description: "Premier master-planned community with parks, trails, and nearby public schools",
-    highlights: ["150+ Parks", "Nearby Public Schools", "Red Rock Views", "Downtown Summerlin"],
-    bestFor: "Families, professionals, outdoor enthusiasts",
+    description: "Master-planned community on the west side with parks, trails, and Downtown Summerlin",
+    highlights: ["Parks & Trails", "Red Rock Views", "Downtown Summerlin", "Golf Courses"],
+    features: "Parks, trail network, mix of resale and new homes",
   },
   {
     name: "Henderson",
     slug: "henderson",
-    medianPrice: "$485,000",
-    priceChange: "+5.1%",
-    description: "Nevada's second-largest city known for parks, schools, and master-planned living",
-    highlights: ["Public Crime Maps", "Nearby Public Schools", "Lake Las Vegas", "Green Valley"],
-    bestFor: "Families, retirees, commuters",
+    description: "Nevada's second-largest city with many master-planned neighborhoods",
+    highlights: ["Lake Las Vegas", "Green Valley", "Parks & Trails", "Master-Planned Areas"],
+    features: "Wide range of home sizes and prices",
   },
   {
     name: "Green Valley",
     slug: "green-valley",
-    medianPrice: "$520,000",
-    priceChange: "+4.8%",
-    description: "Established Henderson community with mature landscaping and excellent amenities",
+    description: "Henderson neighborhoods with mature landscaping, golf courses, and The District",
     highlights: ["Golf Courses", "Walking Trails", "The District", "Mature Trees"],
-    bestFor: "Established families, golfers, professionals",
+    features: "Mature landscaping, golf courses, walking trails",
   },
   {
     name: "The Ridges",
     slug: "the-ridges",
-    medianPrice: "$2,500,000",
-    priceChange: "+8.5%",
-    description: "Ultra-luxury guard-gated community with custom estates and celebrity residents",
+    description: "Guard-gated Summerlin community of custom estates",
     highlights: ["Guard-Gated", "Custom Estates", "Bear's Best Golf", "Strip Views"],
-    bestFor: "Luxury buyers, celebrities, executives",
+    features: "Custom estates, guard gate, golf nearby",
   },
   {
     name: "Southern Highlands",
     slug: "southern-highlands",
-    medianPrice: "$750,000",
-    priceChange: "+7.2%",
-    description: "Master-planned luxury community with championship golf and mountain views",
-    highlights: ["Golf Community", "Guard-Gated", "Mountain Views", "Luxury Amenities"],
-    bestFor: "Golfers, luxury buyers, families",
+    description: "Master-planned southwest community with golf and mountain views",
+    highlights: ["Golf Community", "Guard-Gated Sections", "Mountain Views", "Parks"],
+    features: "Golf course, guard-gated and open sections",
   },
   {
     name: "North Las Vegas",
     slug: "north-las-vegas",
-    medianPrice: "$385,000",
-    priceChange: "+3.2%",
-    description: "Rapidly growing area with affordable new construction communities",
-    highlights: ["New Construction", "Affordable", "Growing Area"],
-    bestFor: "First-time buyers, move-up buyers, investors",
+    description: "Separate city north of Las Vegas with resale homes and new construction",
+    highlights: ["New Construction", "Lower Entry Prices", "Aliante", "Craig Ranch Park"],
+    features: "New construction and resale, lower entry prices",
   },
   {
     name: "Skye Canyon",
     slug: "skye-canyon",
-    medianPrice: "$550,000",
-    priceChange: "+5.5%",
     description: "Newer master-planned community in northwest Las Vegas with mountain views",
-    highlights: ["New Homes", "Mountain Views", "Skye Center", "Nearby public schools"],
-    bestFor: "Move-up buyers, outdoor enthusiasts, commuters",
+    highlights: ["New Homes", "Mountain Views", "Skye Center", "Trails"],
+    features: "Newer homes, community center, trails",
   },
   {
     name: "Centennial Hills",
     slug: "centennial-hills",
-    medianPrice: "$495,000",
-    priceChange: "+4.8%",
-    description: "Northwest Las Vegas community with mountain proximity and family amenities",
-    highlights: ["Mountain Access", "Parks", "Shopping"],
-    bestFor: "Families, outdoor lovers, professionals",
+    description: "Northwest Las Vegas area with parks, shopping, and mountain access",
+    highlights: ["Mountain Access", "Centennial Hills Park", "Shopping"],
+    features: "Parks, shopping, hospital nearby",
   },
   {
     name: "Inspirada",
     slug: "inspirada",
-    medianPrice: "$525,000",
-    priceChange: "+5.0%",
-    description: "Henderson master-planned community with resort-style living and modern homes",
-    highlights: ["Resort Pools", "Walking Trails", "New Construction", "Nearby public schools"],
-    bestFor: "Families, active adults, new home buyers",
+    description: "Henderson master-planned community with pools, parks, and newer homes",
+    highlights: ["Community Pools", "Walking Trails", "New Construction", "Parks"],
+    features: "Newer homes, community pools, parks",
   },
   {
     name: "Mountains Edge",
     slug: "mountains-edge",
-    medianPrice: "$475,000",
-    priceChange: "+4.5%",
     description: "Southwest Las Vegas master-planned community with mountain views and parks",
-    highlights: ["Mountain Views", "Parks", "Growing Area", "Affordable Luxury"],
-    bestFor: "Families, commuters, value-seekers",
+    highlights: ["Mountain Views", "Parks", "Trails"],
+    features: "Parks, trails, mountain views",
   },
 ];
 
@@ -139,7 +119,7 @@ export default function NeighborhoodsPage() {
               Iron Mountain Ranch &amp; Las Vegas Neighborhoods
             </h1>
             <p className="text-xl text-slate-600">
-              Hyperlocal expertise in <strong>Iron Mountain Ranch</strong> and northwest Las Vegas,
+              Day-to-day knowledge of <strong>Iron Mountain Ranch</strong> and northwest Las Vegas,
               plus every major Southern Nevada community, with Dr. Jan Duffy, your{" "}
               <strong>Homes by Dr. Jan Duffy</strong> neighborhood expert
             </p>
@@ -161,11 +141,15 @@ export default function NeighborhoodsPage() {
                       <h2 className="text-xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors">
                         {neighborhood.name}
                       </h2>
-                      <p className="text-sm text-slate-500">{neighborhood.bestFor}</p>
+                      <p className="text-sm text-slate-500">{neighborhood.features}</p>
                     </div>
                     <div className="text-right">
-                      <div className="font-bold text-slate-900">{neighborhood.medianPrice}</div>
-                      <div className="text-sm text-green-600">{neighborhood.priceChange} YoY</div>
+                      <div className="font-bold text-slate-900">{AREA_MARKET[neighborhood.slug]?.price}</div>
+                      <div className="text-xs text-slate-500">
+                        {AREA_MARKET[neighborhood.slug]?.basis === "twelveMonth"
+                          ? "avg. sale, 12 mo. to Nov 2026"
+                          : "median sale, Nov 2026"}
+                      </div>
                     </div>
                   </div>
                   <p className="text-slate-600 text-sm mb-4">{neighborhood.description}</p>
@@ -182,6 +166,10 @@ export default function NeighborhoodsPage() {
                 </Link>
               ))}
             </div>
+            <p className="text-xs text-slate-500 mt-4 text-center">
+              Prices: Rechat market data (all residential), each area as named in Rechat. One month
+              of sales in a small community can move the median a lot.
+            </p>
           </section>
 
           {/* Expert Quote */}
@@ -216,7 +204,7 @@ export default function NeighborhoodsPage() {
                 <GraduationCap className="h-12 w-12 text-blue-400 mx-auto mb-3" />
                 <h3 className="font-bold mb-2">School Research</h3>
                 <p className="text-slate-400 text-sm">
-                  Detailed school district information, ratings, and enrollment guidance
+                  School names near each home and how to check CCSD zoning by address
                 </p>
               </div>
               <div className="text-center">
@@ -252,7 +240,7 @@ export default function NeighborhoodsPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="neighborhood" />
       <Footer />

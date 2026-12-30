@@ -4,36 +4,29 @@ import Link from "next/link";
 import ImrHyperlocalBand from "@/components/sections/ImrHyperlocalBand";
 import {
   Phone,
-  MapPin,
-  Shield,
   Home as HomeIcon,
   Dumbbell,
-  Users,
   CheckCircle,
-  ShoppingBag,
-  Mountain,
-  Star,
 } from "lucide-react";
 import type { Metadata } from "next";
 import PageHeroImage from "@/components/sections/PageHeroImage";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/55-plus-communities/heritage-stonebridge" },
-  title: "Heritage at Stonebridge Homes for Sale | Guard-Gated 55+ Summerlin | Dr. Jan Duffy",
+  title: "Heritage at Stonebridge Homes for Sale | Summerlin 55+ | Dr. Jan Duffy",
   description:
-    "Heritage at Stonebridge - boutique guard-gated 55+ community in Summerlin. Homes from $400K-$750K. Near Downtown Summerlin, Red Rock Canyon. Dr. Jan Duffy, local. Call (702) 500-1955.",
+    "Heritage at Stonebridge: a gated Lennar 55+ neighborhood in Summerlin with nearly 420 single-story homes and an 8,000 sq ft clubhouse. Dr. Jan Duffy. Call (702) 500-1955.",
   keywords: [
     "Heritage at Stonebridge homes for sale",
     "Heritage Stonebridge Summerlin",
-    "guard-gated 55+ community Las Vegas",
     "Summerlin 55+ communities",
-    "boutique 55+ community Las Vegas",
+    "Lennar Heritage Summerlin",
     "Heritage Stonebridge",
   ],
   openGraph: {
-    title: "Heritage at Stonebridge - Guard-Gated 55+ Living in Summerlin",
+    title: "Heritage at Stonebridge - 55+ Homes in Summerlin",
     description:
-      "Boutique community with premium Summerlin location. Guard-gated security, near Downtown Summerlin. From $400K. Dr. Jan Duffy, local.",
+      "Nearly 420 single-story Lennar homes and an 8,000 sq ft clubhouse in the Summerlin village of Stonebridge. Dr. Jan Duffy.",
     type: "website",
   },
 };
@@ -43,7 +36,7 @@ const communitySchema = {
   "@type": "Place",
   name: "Heritage at Stonebridge",
   description:
-    "Guard-gated 55+ community in Summerlin with 1,100+ homes and premium location",
+    "Gated 55+ neighborhood by Lennar in the Summerlin village of Stonebridge, opened in 2021",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Las Vegas",
@@ -85,49 +78,48 @@ export default function HeritageAtStonebridgePage() {
           {/* Hero */}
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-flex items-center bg-purple-100 text-purple-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
-              <Shield className="h-4 w-4 mr-2" />
-              Guard-Gated Summerlin 55+ Community
+              <HomeIcon className="h-4 w-4 mr-2" />
+              55+ Community in Summerlin
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
               Heritage at Stonebridge
             </h1>
             <p className="text-xl text-slate-600">
-              Boutique 55+ living with guard-gated privacy in the heart of
-              Summerlin.
+              Single-story Lennar homes in the Summerlin village of Stonebridge, with an 8,000 sq ft clubhouse.
             </p>
           </div>
 
           <PageHeroImage pathname="/55-plus-communities/heritage-stonebridge" />
 
-          {/* Quick Stats */}
+          {/* Quick Facts */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
               Heritage at Stonebridge at a Glance
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-purple-400 mb-1">
-                  $400K-$750K
-                </div>
-                <div className="text-slate-300 text-sm">Price Range</div>
+                <div className="text-3xl font-bold text-purple-400 mb-1">~420</div>
+                <div className="text-slate-300 text-sm">Single-Family Homes</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-purple-400 mb-1">
-                  $175-$220
-                </div>
-                <div className="text-slate-300 text-sm">Monthly HOA</div>
+                <div className="text-3xl font-bold text-purple-400 mb-1">2021</div>
+                <div className="text-slate-300 text-sm">Opened</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">1,100+</div>
-                <div className="text-slate-300 text-sm">Homes</div>
+                <div className="text-3xl font-bold text-purple-400 mb-1">9</div>
+                <div className="text-slate-300 text-sm">Single-Story Floor Plans</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-purple-400 mb-1">
-                  Guard-Gated
-                </div>
-                <div className="text-slate-300 text-sm">24/7 Security</div>
+                <div className="text-3xl font-bold text-purple-400 mb-1">1,232+</div>
+                <div className="text-slate-300 text-sm">Square Feet</div>
               </div>
             </div>
+            <p className="text-center text-slate-300 text-sm mt-6">
+              For recent sale prices, ask Dr. Jan Duffy for the closed sales of the floor plan you want.
+            </p>
+            <p className="text-center text-slate-400 text-xs mt-2">
+              Sources: Summerlin (The Howard Hughes Corporation) age-qualified neighborhood overview and its March 10, 2023 article. No Rechat area was available for this community.
+            </p>
           </section>
 
           {/* About */}
@@ -137,237 +129,90 @@ export default function HeritageAtStonebridgePage() {
                 About Heritage at Stonebridge
               </h2>
               <p>
-                <strong>Heritage at Stonebridge</strong> offers what larger 55+
-                communities can't—a boutique, guard-gated experience in one of
-                Las Vegas's most desirable locations. With just over 1,100 homes,
-                this intimate community provides the security and exclusivity of
-                a private enclave while still offering resort-style amenities.
+                <strong>Heritage at Stonebridge</strong> is a gated 55+ neighborhood built by Lennar in
+                Stonebridge, a village of Summerlin. Summerlin's developer says it opened in August 2021
+                with nearly 420 single-family homes in three collections.
               </p>
               <p>
-                The community's prime Summerlin location puts residents minutes
-                from Downtown Summerlin's world-class shopping, dining, and
-                entertainment, while Red Rock Canyon's hiking trails are a short
-                drive away. The TPC Las Vegas and several other championship golf
-                courses are nearby for residents who prefer to pay-as-you-play
-                rather than committing to a community course.
+                Lennar offered nine single-story floor plans from 1,232 to 2,873 square feet. The largest
+                plan includes a NextGen suite, and RV garages were offered on select homesites.
               </p>
               <p>
-                <strong>Homes by Dr. Jan Duffy</strong>{" "}
-                helps buyers who value privacy and location over massive amenity
-                complexes. Dr. Jan Duffy understands why Heritage at Stonebridge
-                appeals to buyers seeking a more exclusive, intimate 55+
-                experience.
+                <strong>Homes by Dr. Jan Duffy</strong> helps buyers compare Heritage with the other 55+
+                neighborhoods in Summerlin.
               </p>
             </div>
           </section>
 
-          {/* Guard-Gated Security */}
-          <section className="mb-16 max-w-5xl mx-auto">
-            <div className="bg-purple-50 border-l-4 border-purple-600 rounded-r-xl p-8">
-              <div className="flex items-start">
-                <Shield className="h-8 w-8 text-purple-600 mr-4 flex-shrink-0 mt-1" />
-                <div>
-                  <h3 className="text-xl font-bold text-slate-900 mb-4">
-                    Guard-Gated Security & Privacy
-                  </h3>
-                  <p className="text-slate-700 mb-4">
-                    Unlike many 55+ communities with simple gate codes, Heritage
-                    at Stonebridge features 24/7 guard-gated security. Every
-                    visitor is screened, providing genuine privacy and peace of
-                    mind.
-                  </p>
-                  <div className="grid md:grid-cols-3 gap-4">
-                    <div className="bg-white rounded-lg p-4 text-center">
-                      <div className="text-xl font-bold text-purple-600">24/7</div>
-                      <div className="text-sm text-slate-600">
-                        Manned Guard Gate
-                      </div>
-                    </div>
-                    <div className="bg-white rounded-lg p-4 text-center">
-                      <div className="text-xl font-bold text-purple-600">
-                        Visitor
-                      </div>
-                      <div className="text-sm text-slate-600">
-                        Verification Required
-                      </div>
-                    </div>
-                    <div className="bg-white rounded-lg p-4 text-center">
-                      <div className="text-xl font-bold text-purple-600">
-                        Patrol
-                      </div>
-                      <div className="text-sm text-slate-600">
-                        Regular Security Rounds
-                      </div>
-                    </div>
-                  </div>
-                </div>
+          {/* Facts */}
+          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+            <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
+              Community Facts
+            </h2>
+            <div className="grid md:grid-cols-2 gap-6">
+              <div className="bg-white rounded-xl p-6 border border-slate-200">
+                <h3 className="font-bold text-slate-900 mb-2">Homes</h3>
+                <p className="text-slate-600 text-sm">
+                  Nearly 420 single-family homes in three collections, according to Summerlin.
+                </p>
+              </div>
+              <div className="bg-white rounded-xl p-6 border border-slate-200">
+                <h3 className="font-bold text-slate-900 mb-2">Entry</h3>
+                <p className="text-slate-600 text-sm">
+                  Summerlin describes the neighborhood as staff-gated.
+                </p>
+              </div>
+              <div className="bg-white rounded-xl p-6 border border-slate-200">
+                <h3 className="font-bold text-slate-900 mb-2">Clubhouse</h3>
+                <p className="text-slate-600 text-sm">
+                  8,000 sq ft clubhouse with pool, spa and fitness center.
+                </p>
+              </div>
+              <div className="bg-white rounded-xl p-6 border border-slate-200">
+                <h3 className="font-bold text-slate-900 mb-2">Location</h3>
+                <p className="text-slate-600 text-sm">
+                  In the Summerlin village of Stonebridge, on the west side of Las Vegas.
+                </p>
               </div>
             </div>
           </section>
 
           {/* Amenities */}
-          <section className="mb-16 max-w-5xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Community Amenities
-            </h2>
-            <div className="grid md:grid-cols-3 gap-6">
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
-                <div className="bg-purple-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
-                  <HomeIcon className="h-6 w-6 text-purple-600" />
-                </div>
-                <h3 className="font-bold text-slate-900 mb-2">Clubhouse</h3>
-                <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• Community gathering space</li>
-                  <li>• Meeting rooms</li>
-                  <li>• Social event venue</li>
-                  <li>• Kitchen facilities</li>
-                </ul>
-              </div>
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
-                <div className="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
-                  <Dumbbell className="h-6 w-6 text-blue-600" />
-                </div>
-                <h3 className="font-bold text-slate-900 mb-2">Pool, Spa & Fitness</h3>
-                <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• Resort-style pool</li>
-                  <li>• Relaxing spa</li>
-                  <li>• Fitness center</li>
-                  <li>• Outdoor spaces</li>
-                </ul>
-              </div>
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
-                <div className="bg-green-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
-                  <Users className="h-6 w-6 text-green-600" />
-                </div>
-                <h3 className="font-bold text-slate-900 mb-2">Social Activities</h3>
-                <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• Organized clubs</li>
-                  <li>• Community events</li>
-                  <li>• Holiday parties</li>
-                  <li>• Interest groups</li>
-                </ul>
-              </div>
-            </div>
-          </section>
-
-          {/* Location Benefits */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Premium Summerlin Location
-            </h2>
-            <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <div className="flex items-start">
-                  <ShoppingBag className="h-6 w-6 text-purple-600 mr-3 flex-shrink-0" />
-                  <div>
-                    <h3 className="font-bold text-slate-900 mb-2">
-                      Downtown Summerlin
-                    </h3>
-                    <p className="text-slate-600 text-sm">
-                      Minutes from 125+ stores, restaurants, and entertainment.
-                      Major retailers, fine dining, and a vibrant social scene.
-                    </p>
-                  </div>
-                </div>
-              </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <div className="flex items-start">
-                  <Mountain className="h-6 w-6 text-purple-600 mr-3 flex-shrink-0" />
-                  <div>
-                    <h3 className="font-bold text-slate-900 mb-2">
-                      Red Rock Canyon
-                    </h3>
-                    <p className="text-slate-600 text-sm">
-                      World-class hiking and scenic drives just 15 minutes away.
-                      Stunning desert landscapes and outdoor recreation.
-                    </p>
-                  </div>
-                </div>
-              </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <div className="flex items-start">
-                  <Star className="h-6 w-6 text-purple-600 mr-3 flex-shrink-0" />
-                  <div>
-                    <h3 className="font-bold text-slate-900 mb-2">
-                      TPC Las Vegas & Golf
-                    </h3>
-                    <p className="text-slate-600 text-sm">
-                      Multiple championship courses nearby. Pay-as-you-play
-                      flexibility without mandatory golf memberships.
-                    </p>
-                  </div>
-                </div>
-              </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <div className="flex items-start">
-                  <MapPin className="h-6 w-6 text-purple-600 mr-3 flex-shrink-0" />
-                  <div>
-                    <h3 className="font-bold text-slate-900 mb-2">
-                      Central to Everything
-                    </h3>
-                    <p className="text-slate-600 text-sm">
-                      Easy access to the Strip, airport, hospitals, and all major
-                      Las Vegas attractions and services.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          {/* Why Choose Heritage */}
           <section className="mb-16 max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Why Buyers Choose Heritage at Stonebridge
+            <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
+              Clubhouse Amenities
+            </h2>
+            <div className="bg-white border border-slate-200 rounded-xl p-6">
+              <div className="flex items-start">
+                <Dumbbell className="h-6 w-6 text-purple-600 mr-3 flex-shrink-0" />
+                <ul className="text-slate-600 space-y-1">
+                  <li>• Pool and spa</li>
+                  <li>• Fitness center</li>
+                  <li>• Bocce and pickleball courts</li>
+                  <li>• Fire pit and picnic area</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          {/* Before You Buy */}
+          <section className="mb-16 max-w-4xl mx-auto">
+            <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
+              Before You Buy
             </h2>
             <div className="space-y-4">
               <div className="flex items-start">
                 <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
-                <div>
-                  <strong className="text-slate-900">
-                    True guard-gated security
-                  </strong>
-                  <p className="text-slate-600 text-sm">
-                    24/7 manned gate with visitor verification—genuine privacy, not
-                    just a keypad
-                  </p>
-                </div>
+                <p className="text-slate-600">
+                  Read the resale package. Nevada law (NRS 116.4109) gives you the current dues and
+                  5 days to cancel after you receive it.
+                </p>
               </div>
               <div className="flex items-start">
                 <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
-                <div>
-                  <strong className="text-slate-900">
-                    Boutique community feel
-                  </strong>
-                  <p className="text-slate-600 text-sm">
-                    1,100+ homes means you know your neighbors—intimate atmosphere
-                    vs. massive 7,000+ home developments
-                  </p>
-                </div>
-              </div>
-              <div className="flex items-start">
-                <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
-                <div>
-                  <strong className="text-slate-900">
-                    Unbeatable Summerlin location
-                  </strong>
-                  <p className="text-slate-600 text-sm">
-                    Downtown Summerlin, Red Rock Canyon, and top golf courses all
-                    minutes away
-                  </p>
-                </div>
-              </div>
-              <div className="flex items-start">
-                <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
-                <div>
-                  <strong className="text-slate-900">
-                    No mandatory golf fees
-                  </strong>
-                  <p className="text-slate-600 text-sm">
-                    Lower HOA because you're not subsidizing a golf course—play
-                    when and where you want
-                  </p>
-                </div>
+                <p className="text-slate-600">
+                  Ask whether the home has a NextGen suite or an RV garage, and compare closed sales for the same floor plan.
+                </p>
               </div>
             </div>
           </section>
@@ -393,11 +238,11 @@ export default function HeritageAtStonebridgePage() {
           {/* CTA */}
           <section className="text-center bg-purple-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Experience Guard-Gated 55+ Living
+              See Heritage at Stonebridge
             </h2>
             <p className="text-xl text-purple-100 mb-8">
-              Discover why Heritage at Stonebridge offers the privacy and location
-              discerning buyers seek. Tour with Dr. Jan Duffy.
+              Tour Heritage at Stonebridge and compare it with the other Summerlin
+              55+ neighborhoods. Tour with Dr. Jan Duffy.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
               <a
@@ -429,9 +274,9 @@ export default function HeritageAtStonebridgePage() {
               Downsizing from a Larger Home?
             </h2>
             <p className="text-slate-600 text-sm mb-4">
-              Many 55+ buyers sell a larger home first. Dr. Jan Duffy is the hyperlocal specialist
-              for Iron Mountain Ranch in northwest Las Vegas (89131) &mdash; 2,000&ndash;4,500 sq ft
-              homes at a median near $535,000 &mdash; and can coordinate your sale and 55+ purchase
+              Many 55+ buyers sell a larger home first. Dr. Jan Duffy works in Iron Mountain Ranch in northwest Las Vegas (89131), a community of 1,703 homes
+              with 64 sales at an average of $496,700 in the 12 months to November 2026 (Source: Rechat market
+              data, &ldquo;Iron Mountain Ranch&rdquo;) &mdash; and can coordinate your sale and 55+ purchase
               together.
             </p>
             <Link
@@ -443,7 +288,7 @@ export default function HeritageAtStonebridgePage() {
           </div>
         </section>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: August 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <ImrHyperlocalBand topic="55plus" />

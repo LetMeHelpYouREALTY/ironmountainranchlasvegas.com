@@ -5,12 +5,13 @@ import { Phone, Mountain, TreePine, DollarSign, Home as HomeIcon } from "lucide-
 import type { Metadata } from "next";
 import ImrHyperlocalBand from "@/components/sections/ImrHyperlocalBand";
 import PageHeroImage from "@/components/sections/PageHeroImage";
+import AreaMarketStats from "@/components/sections/AreaMarketStats";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/neighborhoods/mountains-edge" },
   title: "Mountains Edge Homes | Southwest Las Vegas",
   description:
-    "Find Mountains Edge homes — Homes by Dr. Jan Duffy. Dr. Jan Duffy specializes in this southwest Las Vegas community. Median price $475K. Call (702) 500-1955.",
+    "Find Mountains Edge homes — Homes by Dr. Jan Duffy. Dr. Jan Duffy specializes in this southwest Las Vegas community. Call (702) 500-1955.",
   keywords: [
     "Mountains Edge Homes",
     "Mountains Edge homes for sale",
@@ -29,7 +30,7 @@ const faqSchema = {
       name: "What is the current median home price in Mountains Edge?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Mountains Edge's median home price is $475,000, up 4.5% year-over-year. Prices range from $380,000 for smaller homes to over $750,000 for larger properties with mountain and Strip views.",
+        text: "In November 2026 the median Mountains Edge sale price was $482,450, up 7.4% from November 2025, with 14 homes sold, 38 days on market and 139 homes listed for sale (Rechat market data). 375 homes sold there from December 2025 through November 2026.",
       },
     },
     {
@@ -37,7 +38,7 @@ const faqSchema = {
       name: "What makes Mountains Edge different from other Las Vegas communities?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mountains Edge offers the largest park in the Las Vegas Valley—the 120-acre Exploration Peak Park with stunning views—plus master-planned amenities at prices below Summerlin or Henderson. It's ideal for buyers seeking value without sacrificing lifestyle.",
+        text: "Mountains Edge has Exploration Peak Park with its summit trail and views, plus neighborhood parks and trails. Its November 2026 median sale price was $482,450 from 14 sales (Rechat market data).",
       },
     },
     {
@@ -45,7 +46,7 @@ const faqSchema = {
       name: "How is the commute from Mountains Edge?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mountains Edge provides easy access to I-215 and I-15, making commutes to the Strip (15-20 minutes), airport (20 minutes), and Henderson (25 minutes) straightforward. The southwest location offers multiple route options.",
+        text: "Mountains Edge has quick access to I-215 and I-15 for trips to the Strip, the airport, and Henderson. Drive times depend on where you start and on traffic.",
       },
     },
     {
@@ -96,30 +97,8 @@ export default function MountainsEdgePage() {
 
           <PageHeroImage pathname="/neighborhoods/mountains-edge" />
 
-          {/* Market Stats */}
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
-            <h2 className="text-2xl font-bold mb-8 text-center">
-              Mountains Edge Market | January 2026
-            </h2>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-              <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$475,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">27 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold mb-1">234</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+4.5%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
-              </div>
-            </div>
-          </section>
+          {/* Market Stats — Rechat market data */}
+          <AreaMarketStats area="mountains-edge" />
 
           {/* Main Content */}
           <section className="mb-16 max-w-5xl mx-auto">
@@ -130,14 +109,12 @@ export default function MountainsEdgePage() {
               <p>
                 <strong>Mountains Edge</strong> delivers what many Las Vegas buyers are seeking:
                 master-planned community amenities at prices significantly below Summerlin or
-                Henderson. This 3,500-acre community in southwest Las Vegas offers mountain views,
-                exceptional parks, and modern homes—without the premium prices of the valley's
-                more established luxury markets. <strong>Homes by Dr. Jan Duffy</strong>
+                Henderson. This southwest Las Vegas community offers mountain views, large parks, and
+                newer homes: its November 2026 median sale price was $482,450 (Rechat market data). <strong>Homes by Dr. Jan Duffy</strong>
                 helps value-conscious buyers discover Mountains Edge's potential.
               </p>
               <p>
-                The community's crown jewel is Exploration Peak Park—120 acres of open space that
-                stands as the Las Vegas Valley's largest park. From the park's summit, residents
+                The community's best-known park is Exploration Peak Park. From the park's summit, residents
                 enjoy panoramic views of the Las Vegas Strip, surrounding mountains, and the desert
                 floor stretching to the horizon. It's a daily reminder that Mountains Edge offers
                 something special: the combination of suburban convenience with genuine connection
@@ -147,8 +124,8 @@ export default function MountainsEdgePage() {
                 <strong>Homes by Dr. Jan Duffy</strong> serves Mountains
                 Edge buyers with the same commitment to excellence we bring to the valley's luxury
                 markets. Dr. Jan Duffy understands that value doesn't mean compromise—it means
-                finding the right home at the right price. For families priced out of Summerlin
-                or Henderson, Mountains Edge delivers comparable lifestyle at accessible prices.
+                finding the right home at the right price. For buyers comparing Summerlin or Henderson,
+                Mountains Edge offers parks, trails, and newer homes at a lower median price.
               </p>
 
               {/* Community Highlights */}
@@ -160,22 +137,19 @@ export default function MountainsEdgePage() {
                     <h4 className="font-bold text-slate-900 text-lg">Exploration Peak Park</h4>
                   </div>
                   <p className="text-slate-600">
-                    The valley's largest park spans 120 acres with hiking trails, picnic areas,
-                    playgrounds, and an iconic summit offering 360-degree views of Las Vegas. On
-                    clear days, you can see the Strip's towers glittering against the mountain
-                    backdrop—a view that never gets old. This park alone makes Mountains Edge unique.
+                    Exploration Peak Park has hiking trails, picnic areas, playgrounds, and a summit
+                    with views across the valley to the Strip.
                   </p>
                 </div>
                 <div className="bg-slate-50 p-6 rounded-xl">
                   <div className="flex items-center mb-4">
                     <DollarSign className="h-8 w-8 text-blue-600 mr-3" />
-                    <h4 className="font-bold text-slate-900 text-lg">Exceptional Value</h4>
+                    <h4 className="font-bold text-slate-900 text-lg">Prices</h4>
                   </div>
                   <p className="text-slate-600">
-                    Mountains Edge's median price of $475,000 is roughly $150,000 less than Summerlin
-                    and $50,000 less than Henderson for comparable homes. Buyers get modern
-                    construction, master-planned amenities, and mountain views at prices that
-                    allow for better financial flexibility. It's affordable luxury done right.
+                    In November 2026 the Mountains Edge median sale price was $482,450 from 14 sales,
+                    about $220 a square foot (Rechat market data). Small monthly samples move around,
+                    so compare recent sales of similar homes.
                   </p>
                 </div>
               </div>
@@ -212,36 +186,12 @@ export default function MountainsEdgePage() {
                       <li>• Pinecrest Academy</li>
                       <li>• Coral Academy of Science</li>
                       <li>• Somerset Academy</li>
-                      <li>• Bishop Gorman (15 min)</li>
+                      <li>• Bishop Gorman High School</li>
                     </ul>
                   </div>
                 </div>
               </div>
 
-              {/* Commute Times */}
-              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Commute Times from Mountains Edge</h3>
-              <div className="not-prose overflow-x-auto">
-                <table className="w-full bg-white border border-slate-200 rounded-lg">
-                  <thead className="bg-slate-50">
-                    <tr>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Destination</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Distance</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Drive Time</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Rush Hour</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-slate-200">
-                    <tr><td className="px-4 py-3">Las Vegas Strip</td><td className="px-4 py-3">10 miles</td><td className="px-4 py-3">15 min</td><td className="px-4 py-3">20-30 min</td></tr>
-                    <tr className="bg-slate-50"><td className="px-4 py-3">McCarran Airport (LAS)</td><td className="px-4 py-3">12 miles</td><td className="px-4 py-3">18 min</td><td className="px-4 py-3">25-35 min</td></tr>
-                    <tr><td className="px-4 py-3">Downtown Las Vegas</td><td className="px-4 py-3">15 miles</td><td className="px-4 py-3">22 min</td><td className="px-4 py-3">30-40 min</td></tr>
-                    <tr className="bg-slate-50"><td className="px-4 py-3">Henderson</td><td className="px-4 py-3">15 miles</td><td className="px-4 py-3">20 min</td><td className="px-4 py-3">25-35 min</td></tr>
-                    <tr><td className="px-4 py-3">Southern Highlands</td><td className="px-4 py-3">5 miles</td><td className="px-4 py-3">10 min</td><td className="px-4 py-3">12-15 min</td></tr>
-                  </tbody>
-                </table>
-              </div>
-              <p className="text-slate-600 text-sm mt-2 not-prose">
-                Mountains Edge's I-215 access provides excellent connectivity to both I-15 and the entire valley.
-              </p>
 
               {/* Shopping & Amenities */}
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Shopping, Dining & Healthcare</h3>
@@ -250,16 +200,16 @@ export default function MountainsEdgePage() {
                   <h5 className="font-bold text-slate-900 mb-3">Shopping & Entertainment</h5>
                   <ul className="text-slate-600 text-sm space-y-2">
                     <li><strong>Mountains Edge Marketplace:</strong> Smith's, CVS, restaurants, services within community</li>
-                    <li><strong>Town Square Las Vegas:</strong> 10 min—Whole Foods, Apple, AMC Theatre, 150+ stores</li>
-                    <li><strong>Las Vegas Premium Outlets South:</strong> 10 min—Designer outlet shopping</li>
-                    <li><strong>M Resort Spa Casino:</strong> 10 min—Gaming, dining, spa, entertainment</li>
+                    <li><strong>Town Square Las Vegas:</strong> outdoor mall with shops, dining, and a movie theater</li>
+                    <li><strong>Las Vegas Premium Outlets South:</strong> outlet shopping</li>
+                    <li><strong>M Resort Spa Casino:</strong> gaming, dining, spa, entertainment</li>
                   </ul>
                 </div>
                 <div className="bg-slate-50 rounded-xl p-6">
                   <h5 className="font-bold text-slate-900 mb-3">Healthcare & Services</h5>
                   <ul className="text-slate-600 text-sm space-y-2">
-                    <li><strong>Southern Hills Hospital:</strong> Full-service hospital, 24/7 ER, 10 minutes</li>
-                    <li><strong>St. Rose Dominican - Siena:</strong> Comprehensive healthcare, 12 minutes</li>
+                    <li><strong>Southern Hills Hospital:</strong> full-service hospital with an emergency room</li>
+                    <li><strong>St. Rose Dominican - Siena:</strong> hospital</li>
                     <li><strong>Southwest Medical:</strong> Multiple clinics throughout southwest valley</li>
                     <li><strong>Dignity Health:</strong> Urgent care and primary care locations</li>
                   </ul>
@@ -274,7 +224,7 @@ export default function MountainsEdgePage() {
                 </p>
                 <div className="grid md:grid-cols-2 gap-4">
                   <ul className="text-slate-600 text-sm space-y-2">
-                    <li><strong>Exploration Peak Park:</strong> 120 acres—valley's largest park. Hiking trails to summit with 360° views of Strip and mountains.</li>
+                    <li><strong>Exploration Peak Park:</strong> Hiking trails to the summit with views of the Strip and mountains.</li>
                     <li><strong>Mountains Edge Regional Park:</strong> Sports fields, playground, splash pad, walking trails</li>
                     <li><strong>Community Pools:</strong> Multiple pool facilities throughout the community</li>
                   </ul>
@@ -287,16 +237,12 @@ export default function MountainsEdgePage() {
               </div>
 
               <p className="mt-8">
-                The current market shows <strong>234 active listings</strong> with homes averaging
-                <strong> 27 days on market</strong>. The median price of <strong>$475,000</strong>
-                represents steady 4.5% year-over-year appreciation—sustainable growth that suggests
-                continuing value. Properties range from $380,000 for entry-level homes to over
-                $750,000 for larger properties with premium views and upgraded features.
+                In November 2026 the median Mountains Edge sale price was $482,450, up 7.4% from November 2025, with 14 homes sold, 38 days on market and 139 homes listed for sale (Rechat market data). 375 homes sold there from December 2025 through November 2026. Monthly figures move around, so Dr. Jan prices from recent sales of similar homes nearby.
               </p>
               <p>
                 Working with <strong>Homes by Dr. Jan Duffy</strong> in Mountains Edge means
                 getting honest guidance about where the community offers the best value. Dr. Jan Duffy
-                helps buyers identify neighborhoods with the strongest appreciation potential, homes
+                helps buyers compare neighborhoods using recent sales, homes
                 with the best views, and properties that represent genuine value rather than
                 superficial appeal. That expertise—combined with Dr. Jan's commitment to client
                 service—ensures Mountains Edge buyers make informed decisions.
@@ -330,9 +276,7 @@ export default function MountainsEdgePage() {
                   What is the current median home price in Mountains Edge?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Mountains Edge's median home price is $475,000, up 4.5%
-                  year-over-year. Prices range from $380,000 for smaller homes to over $750,000
-                  for larger properties with mountain and Strip views.
+                  In November 2026 the median Mountains Edge sale price was $482,450, up 7.4% from November 2025, with 14 homes sold, 38 days on market and 139 homes listed for sale (Rechat market data). 375 homes sold there from December 2025 through November 2026.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -340,10 +284,7 @@ export default function MountainsEdgePage() {
                   What makes Mountains Edge different from other Las Vegas communities?
                 </h3>
                 <p className="text-slate-600">
-                  Mountains Edge offers the largest park in the Las Vegas Valley—the 120-acre
-                  Exploration Peak Park with stunning views—plus master-planned amenities at prices
-                  below Summerlin or Henderson. It's ideal for buyers seeking value without
-                  sacrificing lifestyle.
+                  Mountains Edge has Exploration Peak Park with its summit trail and views, plus neighborhood parks and trails. Its November 2026 median sale price was $482,450 from 14 sales (Rechat market data).
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -351,9 +292,7 @@ export default function MountainsEdgePage() {
                   How is the commute from Mountains Edge?
                 </h3>
                 <p className="text-slate-600">
-                  Mountains Edge provides easy access to I-215 and I-15, making commutes to the
-                  Strip (15-20 minutes), airport (20 minutes), and Henderson (25 minutes)
-                  straightforward. The southwest location offers multiple route options.
+                  Mountains Edge has quick access to I-215 and I-15 for trips to the Strip, the airport, and Henderson. Drive times depend on where you start and on traffic.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -397,9 +336,9 @@ export default function MountainsEdgePage() {
               Comparing with Iron Mountain Ranch?
             </h2>
             <p className="text-slate-600 text-sm mb-4">
-              Dr. Jan Duffy&apos;s hyperlocal specialty is Iron Mountain Ranch in northwest Las
-              Vegas (89131) — 9 gated villages, 2,000&ndash;4,500 sq ft homes, and a median list
-              price near $535,000 at about $235/sq ft.
+              Dr. Jan Duffy&apos;s home base is Iron Mountain Ranch in northwest Las
+              Vegas (89131 &amp; 89143) — 1,703 homes, with 64 sales at an average of $496,700
+              from December 2025 through November 2026 (Rechat market data).
             </p>
             <Link
               href="/neighborhoods/iron-mountain-ranch"
@@ -409,7 +348,7 @@ export default function MountainsEdgePage() {
             </Link>
           </div>
         </section>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: August 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="neighborhood" />
       <Footer />

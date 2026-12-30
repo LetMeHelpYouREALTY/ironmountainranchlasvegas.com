@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/faq" },
   title: "FAQ | Iron Mountain Ranch & Las Vegas Real Estate | Homes by Dr. Jan Duffy",
   description:
-    "Frequently asked questions about Iron Mountain Ranch and Las Vegas real estate — buying, selling, LMA dues, gated villages, and working with Dr. Jan Duffy at Homes by Dr. Jan Duffy.",
+    "Frequently asked questions about Iron Mountain Ranch and Las Vegas real estate — buying, selling, association dues, gated sections, and working with Dr. Jan Duffy at Homes by Dr. Jan Duffy.",
   keywords: [
     "Iron Mountain Ranch FAQ",
     "Iron Mountain Ranch HOA questions",
@@ -29,23 +29,23 @@ export const metadata: Metadata = {
 
 const faqCategories = [
   {
-    title: "Iron Mountain Ranch — Our Hyperlocal Specialty",
+    title: "Iron Mountain Ranch — Our Home Base",
     faqs: [
       {
-        q: "What is the current median home price in Iron Mountain Ranch?",
-        a: "As of mid-2026, the median list price in Iron Mountain Ranch is roughly $535,000 at about $235 per square foot, with homes ranging from around $400,000 to over $1M. Dr. Jan tracks every sale in all 9 villages — call (702) 500-1955 for a live comp pull.",
+        q: "What do homes sell for in Iron Mountain Ranch?",
+        a: "Rechat market data shows 64 Iron Mountain Ranch sales from December 2025 through November 2026, at an average of $496,700, or about $214 a square foot. Only a few homes sell each month, so call (702) 500-1955 for recent sales near a specific home.",
       },
       {
         q: "Where is Iron Mountain Ranch located?",
-        a: "Iron Mountain Ranch is an 850-acre master-planned community in northwest Las Vegas (ZIP codes 89131 and 89143), inside the Centennial Hills area north of Providence, along Iron Mountain Road with quick access to US-95 and the 215 Beltway.",
+        a: "Iron Mountain Ranch is in northwest Las Vegas (ZIP codes 89131 and 89143), near Iron Mountain Road and N. Decatur Blvd. The Iron Mountain Ranch Landscape Maintenance Association, established in 2002, covers 1,703 homes (association portal, FirstService Residential).",
       },
       {
         q: "Does Iron Mountain Ranch have an HOA?",
-        a: "The community operates under a Landscape Maintenance Association (LMA) plus village-level associations, with typical combined dues around $95–$185/month as of 2026 — lower than most Summerlin or Henderson master plans.",
+        a: "Yes. Every home is in the Iron Mountain Ranch Landscape Maintenance Association, and many sections also have their own association with separate dues, so totals differ by street. Under Nevada law (NRS 116.4109) the seller must give you the resale package with current fees, and you can cancel in writing within five days of receiving it.",
       },
       {
         q: "Are Iron Mountain Ranch neighborhoods gated?",
-        a: "Several of the 9 villages have gated access. Homes are mostly 1- and 2-story single-family houses of roughly 2,000–4,500 square feet, built primarily between 2001 and 2008, many with Gass Peak views.",
+        a: "Some sections have gated streets and others do not. The community has one- and two-story homes, and many look north toward Gass Peak. Dr. Jan confirms gate access for any address before you offer.",
       },
     ],
   },
@@ -54,15 +54,15 @@ const faqCategories = [
     faqs: [
       {
         q: "Why should I choose your Iron Mountain Ranch REALTOR®?",
-        a: "Iron Mountain Ranch has roughly 28 active listings across 9 villages. Village-level comps, gate details, and LMA dues knowledge protect your offer — that is what Dr. Jan tracks daily.",
+        a: "Iron Mountain Ranch had 26 homes listed for sale in November 2026 (Rechat market data). Section-by-section comps, gate details, and association dues knowledge protect your offer — that is what Dr. Jan tracks.",
       },
       {
         q: "What makes Homes by Dr. Jan Duffy different?",
-        a: "This site is focused on Iron Mountain Ranch and northwest Las Vegas (89131 & 89143) — not a generic valley-wide brand pitch. You get hyperlocal guidance and direct access to Dr. Jan Duffy.",
+        a: "This site is focused on Iron Mountain Ranch and northwest Las Vegas (89131 & 89143) — not a generic valley-wide brand pitch. You get local guidance and direct access to Dr. Jan Duffy.",
       },
       {
         q: "What areas does Homes by Dr. Jan Duffy serve?",
-        a: "Dr. Jan Duffy's hyperlocal focus is Iron Mountain Ranch and the surrounding northwest Las Vegas corridor (89131 and 89143), including Centennial Hills, Providence, and Skye Canyon. She also serves Las Vegas, Henderson, and North Las Vegas.",
+        a: "Dr. Jan Duffy's home base is Iron Mountain Ranch and the surrounding northwest Las Vegas corridor (89131 and 89143), including Centennial Hills, Providence, and Skye Canyon. She also serves Las Vegas, Henderson, and North Las Vegas.",
       },
       {
         q: "Does using Dr. Jan Duffy cost more?",
@@ -104,7 +104,7 @@ const faqCategories = [
       },
       {
         q: "How long will it take to sell my home?",
-        a: "Currently, well-priced homes in Las Vegas are selling in an average of 28 days. Luxury homes may take longer (45+ days). Pricing strategy is crucial—overpriced homes can sit for months.",
+        a: "In November 2026, 69.2% of Las Vegas Valley homes that sold went under contract within 60 days (Las Vegas REALTORS®), and Iron Mountain Ranch homes averaged about 45 days on market over the 12 months to November (Rechat market data). Overpriced homes sit longer.",
       },
       {
         q: "What do I need to do to prepare my home for sale?",
@@ -112,11 +112,11 @@ const faqCategories = [
       },
       {
         q: "How does Dr. Jan market my home?",
-        a: "Dr. Jan provides professional photography, virtual tours, MLS syndication to 100+ websites, social media promotion, buyer outreach, and targeted digital advertising.",
+        a: "Dr. Jan provides professional photography, virtual tours, MLS syndication to major home-search websites, social media promotion, buyer outreach, and targeted digital advertising.",
       },
       {
         q: "Should I wait for prices to go higher?",
-        a: "Current appreciation of 4.2% YoY suggests prices are stable with gradual increases. Timing the market is difficult—most sellers do better by listing when ready rather than waiting. Dr. Jan can provide a personalized market analysis.",
+        a: "No one can promise where prices go. In November 2026 the Las Vegas Valley single-family median was $476,000, down 2.7% from a year earlier, with nearly 7 months of supply (Las Vegas REALTORS®). Most sellers do better listing when they are ready. Dr. Jan can provide a personalized market analysis.",
       },
     ],
   },
@@ -125,11 +125,11 @@ const faqCategories = [
     faqs: [
       {
         q: "Is Las Vegas good for real estate investing?",
-        a: "Yes. Las Vegas offers strong rental yields, appreciation potential, no state income tax, and a growing population. However, not all areas perform equally—Dr. Jan can identify neighborhoods with the best investment potential.",
+        a: "It can be. Nevada has no state income tax, but rents, prices, HOA rules and dues vary a lot by area. Dr. Jan can run the numbers for specific properties.",
       },
       {
         q: "What kind of returns can I expect?",
-        a: "Returns vary by property type and location. Typical Las Vegas rental properties generate 5-8% cash-on-cash returns. Dr. Jan can analyze specific opportunities and provide realistic projections.",
+        a: "Returns depend on the price, rent, dues, taxes and financing of each property, so there is no typical number to rely on. Dr. Jan can analyze specific opportunities with current rents.",
       },
       {
         q: "Does local help with rental properties?",
@@ -145,8 +145,8 @@ const faqCategories = [
         a: "Absolutely! Dr. Jan makes relocations to northwest Las Vegas seamless. Dr. Jan can coordinate with experienced agents in your current city while providing expert guidance on Las Vegas neighborhoods, schools, and communities.",
       },
       {
-        q: "What are the best neighborhoods for families?",
-        a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills are top choices for families, offering nearby public schools, parks, and community amenities. Dr. Jan can match you with the right neighborhood based on your priorities.",
+        q: "How do I choose a Las Vegas neighborhood?",
+        a: "Start with what you need: home size and bedrooms, commute, parks and trails, HOA dues, and the schools assigned to the address (check zoning with CCSD). Summerlin, Henderson (Green Valley, Inspirada), Centennial Hills and Iron Mountain Ranch differ on each. Dr. Jan can compare them for your priorities.",
       },
       {
         q: "How is the cost of living in Las Vegas?",
@@ -257,7 +257,7 @@ export default function FAQPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="general" />
       <Footer />

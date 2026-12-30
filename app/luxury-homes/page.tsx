@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/luxury-homes" },
   title: "Luxury Homes Iron Mountain Ranch & Las Vegas | Homes by Dr. Jan Duffy",
   description:
-    "Luxury real estate with Dr. Jan Duffy at Homes by Dr. Jan Duffy — Iron Mountain Ranch estates over $1M, plus The Ridges, MacDonald Highlands, and Summerlin. Call (702) 500-1955.",
+    "Luxury real estate with Dr. Jan Duffy at Homes by Dr. Jan Duffy — The Ridges, Southern Highlands, MacDonald Highlands, and Summerlin, with dated sales figures, plus Iron Mountain Ranch. Call (702) 500-1955.",
   keywords: [
     "Iron Mountain Ranch luxury homes",
     "Iron Mountain Ranch estates",
@@ -55,15 +55,15 @@ const luxuryNeighborhoods = [
   {
     name: "The Ridges",
     location: "Summerlin",
-    priceRange: "$2M - $15M+",
+    priceRange: "$3.34M avg. sale, 12 mo. to Nov 2026",
     description:
-      "Ultra-exclusive guard-gated community with custom estates, celebrity residents, and Bear's Best Golf Club. One of the most prestigious addresses in Las Vegas with stunning Red Rock views.",
-    features: ["Guard-gated", "Custom estates", "Celebrity homes", "Golf course"],
+      "Guard-gated Summerlin community of custom estates near Bear's Best Golf Club, with Red Rock views. Rechat market data shows 56 sales from December 2025 through November 2026.",
+    features: ["Guard-gated", "Custom estates", "Red Rock views", "Golf nearby"],
   },
   {
     name: "MacDonald Highlands",
     location: "Henderson",
-    priceRange: "$1.5M - $10M+",
+    priceRange: "Ask for recent sales",
     description:
       "Prestigious hillside community with Dragon Ridge Country Club and panoramic Strip views. Features modern contemporary architecture and exclusive amenities.",
     features: ["Hillside location", "Strip views", "Country club", "Private lots"],
@@ -71,7 +71,7 @@ const luxuryNeighborhoods = [
   {
     name: "Southern Highlands",
     location: "Las Vegas",
-    priceRange: "$800K - $5M+",
+    priceRange: "$637,500 median, Nov 2026",
     description:
       "Guard-gated luxury community featuring championship golf, stunning mountain views, and resort-style living. Multiple neighborhoods within the community.",
     features: ["Guard-gated", "Golf community", "Mountain views", "Multiple villages"],
@@ -79,15 +79,15 @@ const luxuryNeighborhoods = [
   {
     name: "The Summit Club",
     location: "Summerlin",
-    priceRange: "$3M - $20M+",
+    priceRange: "Ask for recent sales",
     description:
-      "Ultra-private Tom Fazio golf community with only 250 homesites. Las Vegas's most exclusive address with membership by invitation only.",
-    features: ["Private golf", "250 homesites", "Invitation only", "Tom Fazio design"],
+      "Private Tom Fazio-designed golf community in Summerlin with club membership.",
+    features: ["Private golf", "Club membership", "Custom estates", "Tom Fazio design"],
   },
   {
     name: "Ascaya",
     location: "Henderson",
-    priceRange: "$2M - $12M+",
+    priceRange: "Ask for recent sales",
     description:
       "Modern architectural community with panoramic views and contemporary custom homes. Known for innovative design and dramatic hillside settings.",
     features: ["Modern architecture", "Panoramic views", "Custom homes", "Hillside lots"],
@@ -95,9 +95,9 @@ const luxuryNeighborhoods = [
   {
     name: "Lake Las Vegas",
     location: "Henderson",
-    priceRange: "$800K - $8M+",
+    priceRange: "Ask for recent sales",
     description:
-      "Resort-style living on a 320-acre private lake with Mediterranean-inspired architecture. Golf, water sports, and a European village atmosphere.",
+      "Resort-style living around a private lake with Mediterranean-inspired architecture, golf, and water sports.",
     features: ["Lakefront living", "Resort amenities", "Golf courses", "Mediterranean style"],
   },
 ];
@@ -150,7 +150,7 @@ export default function LuxuryHomesPage() {
           {/* Luxury Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-4 text-center">
-              Las Vegas Luxury Market Statistics | January 2026
+              Las Vegas Luxury Market | 12 Months to November 2026
             </h2>
             <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
               The Las Vegas luxury market continues to attract affluent buyers from California, 
@@ -159,22 +159,26 @@ export default function LuxuryHomesPage() {
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$1.2M</div>
-                <div className="text-slate-300 text-sm">Median Luxury Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$3.34M</div>
+                <div className="text-slate-300 text-sm">The Ridges average sale, 12 months</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+8.5%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">56</div>
+                <div className="text-slate-300 text-sm">The Ridges sales, 12 months</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">890</div>
-                <div className="text-slate-300 text-sm">Active $1M+ Listings</div>
+                <div className="text-3xl font-bold mb-1">49 Days</div>
+                <div className="text-slate-300 text-sm">The Ridges average days on market</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">45 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
+                <div className="text-3xl font-bold mb-1">$637,500</div>
+                <div className="text-slate-300 text-sm">Southern Highlands median, Nov 2026</div>
               </div>
             </div>
+            <p className="text-center text-slate-400 text-xs mt-6">
+              Source: Rechat market data (all residential): The Ridges, December 2025 – November
+              2026; Southern Highlands, November 2026 (10 sales).
+            </p>
           </section>
 
           {/* Why Dr. Jan for Luxury */}
@@ -389,7 +393,7 @@ export default function LuxuryHomesPage() {
                 },
                 {
                   q: "How long do luxury homes take to sell in Las Vegas?",
-                  a: "Luxury homes average 45 days on market, longer than the overall market average of 28 days. However, exceptional properties priced correctly can sell quickly, sometimes within weeks. Marketing strategy and pricing are crucial at this level—overpricing can lead to properties sitting for months.",
+                  a: "In The Ridges, homes averaged about 49 days on market over the 12 months to November 2026 (Rechat market data); across the whole valley, 69.2% of homes sold in November 2026 went under contract within 60 days (Las Vegas REALTORS®). Exceptional properties priced correctly can sell quickly. Marketing strategy and pricing are crucial at this level—overpricing can lead to properties sitting for months.",
                 },
                 {
                   q: "Can I sell my luxury home privately without public listing?",
@@ -448,7 +452,7 @@ export default function LuxuryHomesPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="luxury" />
       <Footer />

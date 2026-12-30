@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/listings" },
   title: "Iron Mountain Ranch Homes for Sale | MLS Property Search | Las Vegas 89131",
   description:
-    "Browse Iron Mountain Ranch and northwest Las Vegas homes for sale with live MLS listings. Search 9 gated villages by price and features. Dr. Jan Duffy. Call (702) 500-1955.",
+    "Browse Iron Mountain Ranch and northwest Las Vegas homes for sale with live MLS listings. Search Iron Mountain Ranch by price and features. Dr. Jan Duffy. Call (702) 500-1955.",
   keywords: [
     "Iron Mountain Ranch homes for sale",
     "Iron Mountain Ranch MLS listings",
@@ -55,58 +55,58 @@ const listingsSchema = {
 };
 
 const popularSearches = [
-  { name: "Iron Mountain Ranch Homes", href: "/neighborhoods/iron-mountain-ranch", count: "28+" },
-  { name: "Centennial Hills", href: "/neighborhoods/centennial-hills", count: "270+" },
-  { name: "Skye Canyon", href: "/neighborhoods/skye-canyon", count: "124+" },
-  { name: "Summerlin Homes", href: "/neighborhoods/summerlin", count: "1,200+" },
-  { name: "55+ Communities", href: "/55-plus-communities", count: "320+" },
-  { name: "New Construction", href: "/new-construction", count: "600+" },
+  { name: "Iron Mountain Ranch Homes", href: "/neighborhoods/iron-mountain-ranch", count: "26" },
+  { name: "Centennial Hills", href: "/neighborhoods/centennial-hills", count: "1,066" },
+  { name: "Skye Canyon", href: "/neighborhoods/skye-canyon", count: "136" },
+  { name: "Summerlin Homes", href: "/neighborhoods/summerlin", count: "417" },
+  { name: "55+ Communities", href: "/55-plus-communities", count: "" },
+  { name: "New Construction", href: "/new-construction", count: "" },
 ];
 
 const priceRanges = [
-  { range: "Under $400K", description: "Starter homes, condos, townhomes", count: "1,500+" },
-  { range: "$400K - $600K", description: "Family homes, older neighborhoods", count: "2,100+" },
-  { range: "$600K - $1M", description: "Premium locations, larger homes", count: "1,200+" },
-  { range: "$1M - $2M", description: "Luxury homes, guard-gated communities", count: "450+" },
-  { range: "$2M+", description: "Ultra-luxury estates, custom builds", count: "180+" },
+  { range: "Under $400K", description: "Condos, townhomes and smaller homes", count: "" },
+  { range: "$400K - $600K", description: "Single-family homes, many in older neighborhoods", count: "" },
+  { range: "$600K - $1M", description: "Larger homes and newer master plans", count: "" },
+  { range: "$1M - $2M", description: "Luxury homes, guard-gated communities", count: "" },
+  { range: "$2M+", description: "Custom estates and high-rise residences", count: "" },
 ];
 
 const neighborhoods = [
   {
     name: "Iron Mountain Ranch",
-    description: "9 gated villages with 2,000–4,500 sq ft homes, large lots, and Gass Peak views",
-    medianPrice: "$535,000",
-    daysOnMarket: 27,
+    description: "1,703 homes in northwest Las Vegas (89131), with gated sections and Gass Peak views",
+    medianPrice: "$496,700 avg (12 mo)",
+    daysOnMarket: 45,
   },
   {
     name: "Centennial Hills",
     description: "Northwest district surrounding Iron Mountain Ranch — retail, hospital, parks",
-    medianPrice: "$495,000",
-    daysOnMarket: 25,
+    medianPrice: "$470,000",
+    daysOnMarket: 37,
   },
   {
     name: "Skye Canyon",
     description: "Newer master-planned community with modern amenities and mountain access",
-    medianPrice: "$550,000",
-    daysOnMarket: 20,
+    medianPrice: "$549,000",
+    daysOnMarket: 41,
   },
   {
     name: "Summerlin",
-    description: "Master-planned community with Red Rock views and 150+ parks",
-    medianPrice: "$625,000",
-    daysOnMarket: 22,
+    description: "Master-planned community with Red Rock views and 300+ parks (Summerlin.com)",
+    medianPrice: "$472,500",
+    daysOnMarket: 40,
   },
   {
     name: "North Las Vegas",
-    description: "Lower-priced new construction and growing infrastructure",
-    medianPrice: "$385,000",
-    daysOnMarket: 18,
+    description: "City north of downtown with resale homes and new construction",
+    medianPrice: "$408,000",
+    daysOnMarket: 35,
   },
   {
     name: "Henderson",
-    description: "Nevada's second-largest city with established master-planned communities",
-    medianPrice: "$485,000",
-    daysOnMarket: 24,
+    description: "City southeast of Las Vegas with master-planned neighborhoods",
+    medianPrice: "$472,375",
+    daysOnMarket: 37,
   },
 ];
 
@@ -130,7 +130,7 @@ export default function ListingsPage() {
             </h1>
             <p className="text-xl text-slate-600 mb-8">
               Search every Iron Mountain Ranch listing — plus Centennial Hills, Skye Canyon, and the
-              full Las Vegas Valley — with live MLS data updated every 15 minutes. Hyperlocal
+              full Las Vegas Valley — with live MLS data updated every 15 minutes. Local
               guidance from Dr. Jan Duffy with <strong>Homes by Dr. Jan Duffy</strong>.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm text-slate-500">
@@ -166,7 +166,9 @@ export default function ListingsPage() {
                     <h3 className="font-bold text-slate-900 group-hover:text-blue-600">
                       {search.name}
                     </h3>
-                    <span className="text-sm text-slate-500">{search.count} listings</span>
+                    {search.count ? (
+                      <span className="text-sm text-slate-500">{search.count} listed Nov 2026</span>
+                    ) : null}
                   </div>
                   <ArrowRight className="h-5 w-5 text-slate-400 group-hover:text-blue-600" />
                 </Link>
@@ -180,10 +182,9 @@ export default function ListingsPage() {
               Las Vegas Home Price Guide
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              The Las Vegas real estate market offers exceptional value compared to California and 
-              other western states. With no state income tax and housing prices 40-60% lower than 
-              coastal cities, your dollar stretches further in Southern Nevada. Here's what you can 
-              expect at different price points in the current January 2026 market.
+              Nevada has no state personal income tax, and the Las Vegas Valley single-family median
+              was $476,000 in November 2026 (Las Vegas REALTORS&reg;). Here is what you can expect
+              at different price points.
             </p>
             <div className="space-y-4">
               {priceRanges.map((price, index) => (
@@ -198,7 +199,6 @@ export default function ListingsPage() {
                       <p className="text-sm text-slate-600">{price.description}</p>
                     </div>
                   </div>
-                  <span className="text-blue-600 font-semibold">{price.count} homes</span>
                 </div>
               ))}
             </div>
@@ -225,12 +225,16 @@ export default function ListingsPage() {
                   <h3 className="font-bold text-lg text-slate-900 mb-2">{neighborhood.name}</h3>
                   <p className="text-slate-600 text-sm mb-4">{neighborhood.description}</p>
                   <div className="flex justify-between text-sm">
-                    <span className="text-slate-500">Median: <strong className="text-slate-900">{neighborhood.medianPrice}</strong></span>
+                    <span className="text-slate-500">Price: <strong className="text-slate-900">{neighborhood.medianPrice}</strong></span>
                     <span className="text-slate-500">DOM: <strong className="text-slate-900">{neighborhood.daysOnMarket} days</strong></span>
                   </div>
                 </div>
               ))}
             </div>
+            <p className="text-center text-xs text-slate-500 mt-4">
+              November 2026 median sale price and days on market, all residential; Iron Mountain Ranch shows the
+              12-month average (December 2025&ndash;November 2026). Source: Rechat market data, each area as Rechat names it.
+            </p>
             <div className="text-center mt-8">
               <Link
                 href="/neighborhoods"
@@ -294,30 +298,28 @@ export default function ListingsPage() {
           {/* Market Stats */}
           <section className="mb-16 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              Las Vegas Real Estate Market Statistics
+              Las Vegas Valley Market, November 2026
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              The Las Vegas housing market remains strong heading into 2026, with steady appreciation 
-              and healthy inventory levels. Understanding current market conditions helps buyers 
-              make informed decisions about timing, pricing, and negotiation strategies. Here's a 
-              snapshot of the current market as of January 2026.
+              Buyers have more choice than a year ago. Here is a snapshot of the Las Vegas Valley market
+              for November 2026. Las Vegas Valley, November 2026 · Source: Las Vegas REALTORS&reg;.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">$450K</div>
-                <div className="text-sm text-slate-600">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-600 mb-1">$476,000</div>
+                <div className="text-sm text-slate-600">Single-Family Median (down 2.7%)</div>
               </div>
               <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">28</div>
-                <div className="text-sm text-slate-600">Avg Days on Market</div>
+                <div className="text-3xl font-bold text-blue-600 mb-1">69.2%</div>
+                <div className="text-sm text-slate-600">Homes Sold Within 60 Days</div>
               </div>
               <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">4,850</div>
-                <div className="text-sm text-slate-600">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-600 mb-1">7,753</div>
+                <div className="text-sm text-slate-600">Homes Without Offers</div>
               </div>
               <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">+4.2%</div>
-                <div className="text-sm text-slate-600">Year-Over-Year</div>
+                <div className="text-3xl font-bold text-blue-600 mb-1">~7 mo</div>
+                <div className="text-sm text-slate-600">Supply (5 a year ago)</div>
               </div>
             </div>
           </section>
@@ -410,13 +412,12 @@ export default function ListingsPage() {
             <div className="space-y-4">
               <div className="bg-slate-50 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  How competitive is the Las Vegas housing market in 2026?
+                  How competitive is the Las Vegas housing market right now?
                 </h3>
                 <p className="text-slate-600">
-                  The Las Vegas market is moderately competitive with 2.1 months of inventory—a 
-                  slight seller's market. Well-priced homes in desirable areas like Summerlin and 
-                  Henderson often receive multiple offers within the first week. Having a 
-                  pre-approval and experienced agent gives you a significant advantage.
+                  In November 2026 the Las Vegas Valley had nearly 7 months of supply (5 a year earlier),
+                  and 69.2% of single-family homes sold within 60 days (Las Vegas REALTORS&reg;).
+                  Buyers have more room to negotiate, but a pre-approval still helps you move fast.
                 </p>
               </div>
               <div className="bg-slate-50 rounded-lg p-6">
@@ -446,9 +447,9 @@ export default function ListingsPage() {
                   Are Las Vegas HOA fees expensive?
                 </h3>
                 <p className="text-slate-600">
-                  HOA fees in Las Vegas range from $25/month for basic community maintenance to 
-                  $400+/month for guard-gated luxury communities with extensive amenities. Most 
-                  standard neighborhoods fall between $50-$150/month. Dr. Jan always reviews HOA 
+                  It depends on the community; guard-gated communities with more amenities usually
+                  cost more. Nevada law (NRS 116.4109) gives you the resale package with the current
+                  dues and 5 days to cancel after you receive it. Dr. Jan always reviews HOA
                   documents to ensure you understand what's included and any special assessments.
                 </p>
               </div>
@@ -487,7 +488,7 @@ export default function ListingsPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="buy" />
       <Footer />

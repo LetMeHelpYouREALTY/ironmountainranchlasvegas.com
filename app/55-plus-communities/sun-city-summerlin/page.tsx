@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/55-plus-communities/sun-city-summerlin" },
   title: "Sun City Summerlin Homes for Sale | Homes by Dr. Jan Duffy",
   description:
-    "Nevada's largest 55+ community. Sun City Summerlin homes from $320K-$850K. 3 golf courses, 4 rec centers, 100+ clubs. Dr. Jan Duffy, local specialist. Call (702) 500-1955.",
+    "Sun City Summerlin: a 55+ community of 7,781 homes with three golf courses and four community centers. 472 sales averaging $504,400 in the 12 months to Nov 2026. Dr. Jan Duffy. Call (702) 500-1955.",
   keywords: [
     "Sun City Summerlin homes for sale",
     "Sun City Summerlin Las Vegas",
@@ -35,7 +35,7 @@ const communitySchema = {
   "@context": "https://schema.org",
   "@type": "Place",
   name: "Sun City Summerlin",
-  description: "Nevada's largest 55+ active adult community with 7,700+ homes",
+  description: "55+ active adult community in Summerlin, Las Vegas, with 7,781 homes, opened in 1989",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Las Vegas",
@@ -74,13 +74,13 @@ export default function SunCitySummerlinPage() {
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-flex items-center bg-amber-100 text-amber-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
               <Trophy className="h-4 w-4 mr-2" />
-              Nevada's Largest 55+ Community
+              55+ Community in Summerlin Since 1989
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
               Sun City Summerlin
             </h1>
             <p className="text-xl text-slate-600">
-              7,700+ homes. 3 golf courses. 4 recreation centers. The gold standard of active adult living.
+              7,781 homes. Three 18-hole golf courses. Four community centers. Opened in 1989.
             </p>
           </div>
 
@@ -93,22 +93,26 @@ export default function SunCitySummerlinPage() {
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-amber-400 mb-1">$320K-$850K</div>
-                <div className="text-slate-300 text-sm">Price Range</div>
+                <div className="text-3xl font-bold text-amber-400 mb-1">$504,400</div>
+                <div className="text-slate-300 text-sm">Average Sale Price (12 mo)</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-amber-400 mb-1">$155-$195</div>
-                <div className="text-slate-300 text-sm">Monthly HOA</div>
+                <div className="text-3xl font-bold text-amber-400 mb-1">472</div>
+                <div className="text-slate-300 text-sm">Homes Sold (12 mo)</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">7,700+</div>
+                <div className="text-3xl font-bold mb-1">7,781</div>
                 <div className="text-slate-300 text-sm">Homes</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">55+</div>
-                <div className="text-slate-300 text-sm">Age Requirement</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">34 days</div>
+                <div className="text-slate-300 text-sm">Average Days on Market</div>
               </div>
             </div>
+            <p className="text-center text-slate-300 text-sm mt-6">
+              186 homes were listed for sale in November 2026. Average price per square foot over the 12 months: $296.
+            </p>
+            <p className="text-center text-slate-400 text-xs mt-2">Source: Rechat market data, &ldquo;Sun City Summerlin, Las Vegas Valley&rdquo;, December 2025&ndash;November 2026 (all residential). Home count and amenities: Sun City Summerlin Community Association.</p>
           </section>
 
           {/* About */}
@@ -118,17 +122,16 @@ export default function SunCitySummerlinPage() {
                 About Sun City Summerlin
               </h2>
               <p>
-                <strong>Sun City Summerlin</strong> isn't just Nevada's largest 55+ community—it's
-                the model by which all others are measured. Established by Del Webb in 1989, this
-                2,400-acre community against the Spring Mountains has evolved into a self-contained
-                city for active adults, with amenities that rival any resort.
+                <strong>Sun City Summerlin</strong> is a 55+ community on the west side of Las Vegas,
+                opened by Del Webb in 1989. The community association counts 7,781 homes and about
+                12,500 residents, and says it has more amenities than any other active adult
+                community in Las Vegas.
               </p>
               <p>
-                The community's three championship golf courses—Highland Falls, Palm Valley, and
-                Eagle Crest—offer varied terrain and challenges. Four recreation centers provide
-                fitness equipment, pools, tennis and pickleball courts, craft rooms, and gathering
-                spaces. Over 100 clubs cover everything from golf and tennis to hiking, ceramics,
-                woodworking, and ballroom dancing.
+                The community has three 18-hole golf courses, Highland Falls, Palm Valley and Eagle
+                Crest: two full championship courses and one executive course. The association lists four fitness
+                centers and five indoor and outdoor pools, including an outdoor Olympic-size pool,
+                plus resident clubs that range from ceramics and woodworking to pickleball.
               </p>
               <p>
                 <strong>Homes by Dr. Jan Duffy</strong> has helped
@@ -142,7 +145,7 @@ export default function SunCitySummerlinPage() {
           {/* Amenities */}
           <section className="mb-16 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              World-Class Amenities
+              Amenities
             </h2>
             <div className="grid md:grid-cols-3 gap-6">
               <div className="bg-white border border-slate-200 rounded-xl p-6">
@@ -151,17 +154,17 @@ export default function SunCitySummerlinPage() {
                 </div>
                 <h3 className="font-bold text-slate-900 mb-2">3 Golf Courses</h3>
                 <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• Highland Falls (executive)</li>
-                  <li>• Palm Valley (championship)</li>
-                  <li>• Eagle Crest (championship)</li>
-                  <li>• Affordable resident rates</li>
+                  <li>• Highland Falls</li>
+                  <li>• Palm Valley</li>
+                  <li>• Eagle Crest</li>
+                  <li>• 2 championship, 1 executive</li>
                 </ul>
               </div>
               <div className="bg-white border border-slate-200 rounded-xl p-6">
                 <div className="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
                   <Dumbbell className="h-6 w-6 text-blue-600" />
                 </div>
-                <h3 className="font-bold text-slate-900 mb-2">4 Recreation Centers</h3>
+                <h3 className="font-bold text-slate-900 mb-2">4 Community Centers</h3>
                 <ul className="text-slate-600 text-sm space-y-1">
                   <li>• Mountain Shadows</li>
                   <li>• Sun Shadows</li>
@@ -173,7 +176,7 @@ export default function SunCitySummerlinPage() {
                 <div className="bg-purple-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
                   <Users className="h-6 w-6 text-purple-600" />
                 </div>
-                <h3 className="font-bold text-slate-900 mb-2">100+ Clubs & Activities</h3>
+                <h3 className="font-bold text-slate-900 mb-2">Clubs & Activities</h3>
                 <ul className="text-slate-600 text-sm space-y-1">
                   <li>• Sports leagues</li>
                   <li>• Arts & crafts</li>
@@ -184,43 +187,38 @@ export default function SunCitySummerlinPage() {
             </div>
           </section>
 
-          {/* Neighborhoods */}
+          {/* Community Facts */}
           <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Sun City Summerlin Neighborhoods
+              Sun City Summerlin Community Facts
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <h3 className="font-bold text-slate-900 mb-2">The Highlands</h3>
-                <p className="text-slate-600 text-sm mb-3">
-                  Original section with mature landscaping. Walking distance to Highland Falls golf
-                  and Mountain Shadows rec center. Homes $320K-$500K.
+                <h3 className="font-bold text-slate-900 mb-2">Homes and Residents</h3>
+                <p className="text-slate-600 text-sm">
+                  7,781 homes and about 12,500 residents, according to the Sun City Summerlin
+                  Community Association. Opened by Del Webb in 1989.
                 </p>
-                <div className="text-xs text-slate-500">Best for: Golf lovers, budget-conscious buyers</div>
               </div>
               <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <h3 className="font-bold text-slate-900 mb-2">Sun Terrace</h3>
-                <p className="text-slate-600 text-sm mb-3">
-                  Elevated homes with Strip and mountain views. Near Sun Shadows rec center.
-                  Premium lots command $450K-$700K.
+                <h3 className="font-bold text-slate-900 mb-2">Community Centers</h3>
+                <p className="text-slate-600 text-sm">
+                  Mountain Shadows, Sun Shadows, Pinnacle and Desert Vista, with four fitness centers
+                  and five pools between them.
                 </p>
-                <div className="text-xs text-slate-500">Best for: View seekers, larger homes</div>
               </div>
               <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <h3 className="font-bold text-slate-900 mb-2">Eagle Crest</h3>
-                <p className="text-slate-600 text-sm mb-3">
-                  Newer section (2000s) with updated floor plans. Adjacent to Eagle Crest golf course.
-                  Homes $400K-$650K.
+                <h3 className="font-bold text-slate-900 mb-2">Golf</h3>
+                <p className="text-slate-600 text-sm">
+                  Highland Falls, Palm Valley and Eagle Crest: three 18-hole courses, two full championship and one executive.
                 </p>
-                <div className="text-xs text-slate-500">Best for: Modern amenities, golf course views</div>
               </div>
               <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <h3 className="font-bold text-slate-900 mb-2">Pinnacle/Del Webb</h3>
-                <p className="text-slate-600 text-sm mb-3">
-                  Premium custom and semi-custom homes. Largest lots, highest elevations, best views.
-                  $600K-$850K+.
+                <h3 className="font-bold text-slate-900 mb-2">Recent Sales</h3>
+                <p className="text-slate-600 text-sm">
+                  472 homes sold in the 12 months to November 2026, at an average of $504,400
+                  and about $296 per square foot (Rechat market data).
                 </p>
-                <div className="text-xs text-slate-500">Best for: Luxury buyers, privacy</div>
               </div>
             </div>
           </section>
@@ -234,18 +232,19 @@ export default function SunCitySummerlinPage() {
               <div className="flex items-start">
                 <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
                 <div>
-                  <strong className="text-slate-900">Lowest HOA fees in Las Vegas 55+ market</strong>
+                  <strong className="text-slate-900">Check the dues before you write an offer</strong>
                   <p className="text-slate-600 text-sm">
-                    $155-$195/month includes all amenities—significantly less than newer communities
+                    Some homes belong to a sub-association as well as the master association. Nevada law (NRS 116.4109)
+                    gives you the resale package with current dues and 5 days to cancel after you receive it.
                   </p>
                 </div>
               </div>
               <div className="flex items-start">
                 <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
                 <div>
-                  <strong className="text-slate-900">Community with mature landscaping</strong>
+                  <strong className="text-slate-900">Mature landscaping</strong>
                   <p className="text-slate-600 text-sm">
-                    No construction noise, trees and vegetation fully grown, neighborhood character established
+                    Built by Del Webb from 1989 through the mid-1990s, with grown trees and no new construction nearby
                   </p>
                 </div>
               </div>
@@ -254,16 +253,16 @@ export default function SunCitySummerlinPage() {
                 <div>
                   <strong className="text-slate-900">Proximity to Red Rock Canyon and Summerlin amenities</strong>
                   <p className="text-slate-600 text-sm">
-                    Downtown Summerlin shopping and dining minutes away, hiking trails nearby
+                    Close to Downtown Summerlin shopping and dining and to Red Rock Canyon trails
                   </p>
                 </div>
               </div>
               <div className="flex items-start">
                 <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
                 <div>
-                  <strong className="text-slate-900">Mountain View Hospital on property</strong>
+                  <strong className="text-slate-900">Townhomes, duplexes, villas and houses</strong>
                   <p className="text-slate-600 text-sm">
-                    Full-service hospital adjacent to community—peace of mind for residents
+                    Homes range from about 1,500 to 3,600 square feet, in several home styles
                   </p>
                 </div>
               </div>
@@ -292,7 +291,7 @@ export default function SunCitySummerlinPage() {
               Explore Sun City Summerlin
             </h2>
             <p className="text-xl text-amber-100 mb-8">
-              Ready to experience Nevada's premier 55+ community? Dr. Jan Duffy offers private
+              Ready to see Sun City Summerlin in person? Dr. Jan Duffy offers private
               tours and expert guidance on finding your perfect Sun City Summerlin home.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -319,9 +318,9 @@ export default function SunCitySummerlinPage() {
               Downsizing from a Larger Home?
             </h2>
             <p className="text-slate-600 text-sm mb-4">
-              Many 55+ buyers sell a larger home first. Dr. Jan Duffy is the hyperlocal specialist
-              for Iron Mountain Ranch in northwest Las Vegas (89131) &mdash; 2,000&ndash;4,500 sq ft
-              homes at a median near $535,000 &mdash; and can coordinate your sale and 55+ purchase
+              Many 55+ buyers sell a larger home first. Dr. Jan Duffy works in Iron Mountain Ranch in northwest Las Vegas (89131), a community of 1,703 homes
+              with 64 sales at an average of $496,700 in the 12 months to November 2026 (Source: Rechat market
+              data, &ldquo;Iron Mountain Ranch&rdquo;) &mdash; and can coordinate your sale and 55+ purchase
               together.
             </p>
             <Link
@@ -332,7 +331,7 @@ export default function SunCitySummerlinPage() {
             </Link>
           </div>
         </section>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: August 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="55plus" />
       <Footer />

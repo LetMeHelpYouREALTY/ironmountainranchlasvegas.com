@@ -5,12 +5,13 @@ import { Phone, Waves, TreePine, GraduationCap, Home as HomeIcon } from "lucide-
 import type { Metadata } from "next";
 import ImrHyperlocalBand from "@/components/sections/ImrHyperlocalBand";
 import PageHeroImage from "@/components/sections/PageHeroImage";
+import AreaMarketStats from "@/components/sections/AreaMarketStats";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/neighborhoods/inspirada" },
   title: "Inspirada Homes | Henderson Resort Living",
   description:
-    "Find Inspirada homes — Homes by Dr. Jan Duffy. Dr. Jan Duffy specializes in Henderson's resort-style community. Median price $525K. Call (702) 500-1955.",
+    "Find Inspirada homes — Homes by Dr. Jan Duffy. Dr. Jan Duffy specializes in Henderson's resort-style community. Call (702) 500-1955.",
   keywords: [
     "Inspirada Homes",
     "Inspirada homes for sale",
@@ -29,7 +30,7 @@ const faqSchema = {
       name: "What is the current median home price in Inspirada?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Inspirada's median home price is $525,000, up 5.0% year-over-year. New construction ranges from $450,000 to $750,000, while resales offer additional options with established landscaping.",
+        text: "In November 2026 the median Inspirada sale price was $500,000, down 14.8% from November 2025, with 17 homes sold, 40 days on market and 133 homes listed for sale (Rechat market data). 335 homes sold there from December 2025 through November 2026.",
       },
     },
     {
@@ -42,18 +43,18 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "How are the schools in Inspirada?",
+      name: "Which schools serve Inspirada?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Inspirada is served by Henderson public schools including newer facilities built for the growing community. Check CCSD and state school data for current ratings.",
+        text: "Inspirada is in the Clark County School District, with several campuses in and near the community. Schools are assigned by address, so check zoning for any home with CCSD.",
       },
     },
     {
       "@type": "Question",
-      name: "Is Inspirada a good investment?",
+      name: "How have Inspirada prices moved?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Inspirada has shown strong appreciation as one of Las Vegas's top-selling master-planned communities. The combination of resort amenities, Henderson location, and continued development suggests ongoing demand and value growth.",
+        text: "No one can promise future appreciation. In November 2026 the Inspirada median sale price was $500,000, down 14.8% from a year earlier, and 335 homes sold over the 12 months to November (Rechat market data).",
       },
     },
   ],
@@ -96,30 +97,8 @@ export default function InspiradaPage() {
 
           <PageHeroImage pathname="/neighborhoods/inspirada" />
 
-          {/* Market Stats */}
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
-            <h2 className="text-2xl font-bold mb-8 text-center">
-              Inspirada Real Estate Market | January 2026
-            </h2>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-              <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$525,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">23 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold mb-1">98</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+5.0%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
-              </div>
-            </div>
-          </section>
+          {/* Market Stats — Rechat market data */}
+          <AreaMarketStats area="inspirada" />
 
           {/* Main Content */}
           <section className="mb-16 max-w-5xl mx-auto">
@@ -128,10 +107,8 @@ export default function InspiradaPage() {
                 Inspirada: Henderson's Award-Winning Resort-Style Community
               </h2>
               <p>
-                <strong>Inspirada</strong> redefines what a master-planned community can be. This
-                2,000-acre development in Henderson consistently ranks among the nation's top-selling
-                communities, and for good reason: Inspirada delivers resort-style amenities that make
-                every day feel like a vacation. <strong>Homes by Dr. Jan Duffy</strong>
+                <strong>Inspirada</strong> is a master-planned community in Henderson with community
+                pools, parks, and trails, and a mix of newer and resale homes. <strong>Homes by Dr. Jan Duffy</strong>
                 is proud to represent buyers and sellers in this exceptional community.
               </p>
               <p>
@@ -184,8 +161,8 @@ export default function InspiradaPage() {
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Inspirada School Districts</h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Inspirada is served by excellent Henderson schools, with newer facilities built to
-                  serve the growing community:
+                  Inspirada is served by the Clark County School District. Some campuses are listed below;
+                  check zoning for any address with CCSD:
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -200,7 +177,7 @@ export default function InspiradaPage() {
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Middle & High Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Coronado High School (8/10)</li>
+                      <li>• Coronado High School</li>
                       <li>• Foothill High School</li>
                       <li>• Del Webb Middle School</li>
                       <li>• Mannion Middle School</li>
@@ -218,27 +195,6 @@ export default function InspiradaPage() {
                 </div>
               </div>
 
-              {/* Commute Times */}
-              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Commute Times from Inspirada</h3>
-              <div className="not-prose overflow-x-auto">
-                <table className="w-full bg-white border border-slate-200 rounded-lg">
-                  <thead className="bg-slate-50">
-                    <tr>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Destination</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Distance</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Drive Time</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Rush Hour</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-slate-200">
-                    <tr><td className="px-4 py-3">Las Vegas Strip</td><td className="px-4 py-3">12 miles</td><td className="px-4 py-3">18 min</td><td className="px-4 py-3">25-35 min</td></tr>
-                    <tr className="bg-slate-50"><td className="px-4 py-3">McCarran Airport (LAS)</td><td className="px-4 py-3">10 miles</td><td className="px-4 py-3">15 min</td><td className="px-4 py-3">20-30 min</td></tr>
-                    <tr><td className="px-4 py-3">Downtown Henderson</td><td className="px-4 py-3">8 miles</td><td className="px-4 py-3">12 min</td><td className="px-4 py-3">15-25 min</td></tr>
-                    <tr className="bg-slate-50"><td className="px-4 py-3">Green Valley</td><td className="px-4 py-3">5 miles</td><td className="px-4 py-3">10 min</td><td className="px-4 py-3">12-18 min</td></tr>
-                    <tr><td className="px-4 py-3">Lake Mead</td><td className="px-4 py-3">25 miles</td><td className="px-4 py-3">30 min</td><td className="px-4 py-3">35-40 min</td></tr>
-                  </tbody>
-                </table>
-              </div>
 
               {/* Amenities Detail */}
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Inspirada Amenity Centers</h3>
@@ -248,7 +204,7 @@ export default function InspiradaPage() {
                   <ul className="text-slate-600 text-sm space-y-2">
                     <li>• Resort-style pool with cabanas</li>
                     <li>• Water slides and splash features</li>
-                    <li>• Zero-entry family pool</li>
+                    <li>• Zero-entry pool</li>
                     <li>• Lap lanes for fitness swimming</li>
                     <li>• Poolside WiFi and refreshments</li>
                     <li>• Extended summer hours</li>
@@ -257,7 +213,7 @@ export default function InspiradaPage() {
                 <div className="bg-green-50 border border-green-200 rounded-xl p-6">
                   <h5 className="font-bold text-slate-900 mb-3">Active Living Amenities</h5>
                   <ul className="text-slate-600 text-sm space-y-2">
-                    <li>• 10+ miles of walking/biking trails</li>
+                    <li>• Walking and biking trails</li>
                     <li>• Multiple neighborhood parks</li>
                     <li>• Tennis and pickleball courts</li>
                     <li>• Basketball courts</li>
@@ -272,32 +228,25 @@ export default function InspiradaPage() {
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <div className="grid md:grid-cols-2 gap-4">
                   <ul className="text-slate-600 text-sm space-y-2">
-                    <li><strong>Toll Brothers:</strong> Premium homes $600K-$750K. Known for quality and upgrades.</li>
-                    <li><strong>Beazer Homes:</strong> Mid-range to premium $500K-$650K. Energy-efficient designs.</li>
-                    <li><strong>Lennar:</strong> Entry to mid-range $450K-$580K. "Everything's Included" packages.</li>
+                    <li><strong>Toll Brothers:</strong> Known for upgrades and customization.</li>
+                    <li><strong>Beazer Homes:</strong> Energy-efficient designs.</li>
+                    <li><strong>Lennar:</strong> "Everything's Included" packages.</li>
                   </ul>
                   <ul className="text-slate-600 text-sm space-y-2">
-                    <li><strong>Woodside Homes:</strong> Mid-range $480K-$620K. Strong value proposition.</li>
-                    <li><strong>Richmond American:</strong> Entry to mid-range $450K-$550K. Personalization options.</li>
-                    <li><strong>Century Communities:</strong> Affordable entry $420K-$500K. Modern designs.</li>
+                    <li><strong>Woodside Homes:</strong> Range of floor plans.</li>
+                    <li><strong>Richmond American:</strong> Personalization options.</li>
+                    <li><strong>Century Communities:</strong> Modern designs.</li>
                   </ul>
                 </div>
               </div>
 
               <p className="mt-8">
-                The current Inspirada market shows <strong>98 active listings</strong> with homes
-                averaging <strong>23 days on market</strong>—reflecting strong demand for this
-                sought-after community. The median price of <strong>$525,000</strong> represents
-                solid 5.0% year-over-year appreciation. New construction from builders like Toll
-                Brothers, Lennar, and Beazer ranges from $450,000 to $750,000, while resales with
-                established yards and upgraded features offer compelling alternatives.
+                In November 2026 the median Inspirada sale price was $500,000, down 14.8% from November 2025, with 17 homes sold, 40 days on market and 133 homes listed for sale (Rechat market data). 335 homes sold there from December 2025 through November 2026. Monthly figures move around, so Dr. Jan prices from recent sales of similar homes nearby.
               </p>
               <p>
                 Choosing <strong>Homes by Dr. Jan Duffy</strong> for your Inspirada purchase
                 means working with agents who understand the community's various neighborhoods, which
-                builders offer the best quality, and which lots provide the best value. Dr. Jan Duffy
-                has helped dozens of families find their Inspirada homes, and that experience
-                translates into better outcomes for buyers navigating this popular community.
+                builders offer the best quality, and which lots provide the best value.
               </p>
             </div>
           </section>
@@ -329,9 +278,7 @@ export default function InspiradaPage() {
                   What is the current median home price in Inspirada?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Inspirada's median home price is $525,000, up 5.0% year-over-year.
-                  New construction ranges from $450,000 to $750,000, while resales offer additional
-                  options with established landscaping.
+                  In November 2026 the median Inspirada sale price was $500,000, down 14.8% from November 2025, with 17 homes sold, 40 days on market and 133 homes listed for sale (Rechat market data). 335 homes sold there from December 2025 through November 2026.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -346,22 +293,18 @@ export default function InspiradaPage() {
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  How are the schools in Inspirada?
+                  Which schools serve Inspirada?
                 </h3>
                 <p className="text-slate-600">
-                  Inspirada is served by highly-rated Henderson schools including newer facilities
-                  built specifically for the growing community. The area attracts families specifically
-                  for its educational options and parks.
+                  Inspirada is in the Clark County School District, with several campuses in and near the community. Schools are assigned by address, so check zoning for any home with CCSD.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  Is Inspirada a good investment?
+                  How have Inspirada prices moved?
                 </h3>
                 <p className="text-slate-600">
-                  Inspirada has shown strong appreciation as one of Las Vegas's top-selling master-planned
-                  communities. The combination of resort amenities, Henderson location, and continued
-                  development suggests ongoing demand and value growth.
+                  No one can promise future appreciation. In November 2026 the Inspirada median sale price was $500,000, down 14.8% from a year earlier, and 335 homes sold over the 12 months to November (Rechat market data).
                 </p>
               </div>
             </div>
@@ -395,9 +338,9 @@ export default function InspiradaPage() {
               Comparing with Iron Mountain Ranch?
             </h2>
             <p className="text-slate-600 text-sm mb-4">
-              Dr. Jan Duffy&apos;s hyperlocal specialty is Iron Mountain Ranch in northwest Las
-              Vegas (89131) — 9 gated villages, 2,000&ndash;4,500 sq ft homes, and a median list
-              price near $535,000 at about $235/sq ft.
+              Dr. Jan Duffy&apos;s home base is Iron Mountain Ranch in northwest Las
+              Vegas (89131 &amp; 89143) — 1,703 homes, with 64 sales at an average of $496,700
+              from December 2025 through November 2026 (Rechat market data).
             </p>
             <Link
               href="/neighborhoods/iron-mountain-ranch"
@@ -407,7 +350,7 @@ export default function InspiradaPage() {
             </Link>
           </div>
         </section>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: August 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <ImrHyperlocalBand topic="neighborhood" />
       <Footer />

@@ -4,24 +4,18 @@ import Link from "next/link";
 import ImrHyperlocalBand from "@/components/sections/ImrHyperlocalBand";
 import {
   Phone,
-  MapPin,
-  Star,
-  UtensilsCrossed,
-  Dumbbell,
-  Users,
-  CheckCircle,
-  Sparkles,
   Home as HomeIcon,
-  Heart,
+  Dumbbell,
+  CheckCircle,
 } from "lucide-react";
 import type { Metadata } from "next";
 import PageHeroImage from "@/components/sections/PageHeroImage";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/55-plus-communities/trilogy-summerlin" },
-  title: "Trilogy at Summerlin Homes for Sale | Luxury Resort 55+ Living | Dr. Jan Duffy",
+  title: "Trilogy at Summerlin Homes for Sale | Summerlin 55+ | Dr. Jan Duffy",
   description:
-    "Trilogy at Summerlin - luxury resort-style 55+ community. Homes from $500K-$1.1M. On-site farm-to-table restaurant, spa, contemporary designs. Dr. Jan Duffy, local. Call (702) 500-1955.",
+    "Trilogy at Summerlin: a guard-gated Shea Homes 55+ community with 354 attached homes and the Outlook Club. Dr. Jan Duffy. Call (702) 500-1955.",
   keywords: [
     "Trilogy at Summerlin homes for sale",
     "Trilogy Summerlin Las Vegas",
@@ -31,9 +25,9 @@ export const metadata: Metadata = {
     "Trilogy Summerlin",
   ],
   openGraph: {
-    title: "Trilogy at Summerlin - Luxury Resort 55+ Living",
+    title: "Trilogy at Summerlin - 55+ Homes in Summerlin",
     description:
-      "Where resort living meets 55+ community. Farm-to-table dining, spa, contemporary homes. From $500K. Dr. Jan Duffy, local.",
+      "354 attached Shea Homes residences and the 9,600 sq ft Outlook Club in Summerlin. Dr. Jan Duffy.",
     type: "website",
   },
 };
@@ -43,7 +37,7 @@ const communitySchema = {
   "@type": "Place",
   name: "Trilogy at Summerlin",
   description:
-    "Luxury resort-style 55+ community in Summerlin with 800+ homes and upscale amenities",
+    "Guard-gated 55+ community by Shea Homes in Summerlin with 354 attached homes",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Las Vegas",
@@ -85,49 +79,48 @@ export default function TrilogySummerlinPage() {
           {/* Hero */}
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-flex items-center bg-rose-100 text-rose-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
-              <Sparkles className="h-4 w-4 mr-2" />
-              Luxury Resort-Style 55+ Living
+              <HomeIcon className="h-4 w-4 mr-2" />
+              55+ Community in Summerlin
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
               Trilogy at Summerlin
             </h1>
             <p className="text-xl text-slate-600">
-              Where five-star resort living meets 55+ community. Farm-to-table
-              dining, world-class spa, and contemporary homes.
+              Attached Shea Homes residences near Town Center Drive and Flamingo Road, built around the Outlook Club.
             </p>
           </div>
 
           <PageHeroImage pathname="/55-plus-communities/trilogy-summerlin" />
 
-          {/* Quick Stats */}
+          {/* Quick Facts */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
               Trilogy at Summerlin at a Glance
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-rose-400 mb-1">
-                  $500K-$1.1M
-                </div>
-                <div className="text-slate-300 text-sm">Price Range</div>
+                <div className="text-3xl font-bold text-rose-400 mb-1">354</div>
+                <div className="text-slate-300 text-sm">Attached Homes</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-rose-400 mb-1">
-                  $250-$350
-                </div>
-                <div className="text-slate-300 text-sm">Monthly HOA</div>
+                <div className="text-3xl font-bold text-rose-400 mb-1">54</div>
+                <div className="text-slate-300 text-sm">Acres</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">800+</div>
-                <div className="text-slate-300 text-sm">Homes</div>
+                <div className="text-3xl font-bold text-rose-400 mb-1">13</div>
+                <div className="text-slate-300 text-sm">Floor Plans</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-rose-400 mb-1">
-                  Luxury
-                </div>
-                <div className="text-slate-300 text-sm">Resort Amenities</div>
+                <div className="text-3xl font-bold text-rose-400 mb-1">9,600</div>
+                <div className="text-slate-300 text-sm">Sq Ft Club (Indoor)</div>
               </div>
             </div>
+            <p className="text-center text-slate-300 text-sm mt-6">
+              For recent sale prices, ask Dr. Jan Duffy for the closed sales of the floor plan you want.
+            </p>
+            <p className="text-center text-slate-400 text-xs mt-2">
+              Sources: Summerlin (The Howard Hughes Corporation) age-qualified neighborhood overview and its Shea Homes and Outlook Club articles. No Rechat area matched this community by name.
+            </p>
           </section>
 
           {/* About */}
@@ -137,239 +130,92 @@ export default function TrilogySummerlinPage() {
                 About Trilogy at Summerlin
               </h2>
               <p>
-                <strong>Trilogy at Summerlin</strong> redefines what a 55+
-                community can be. Developed by Shea Homes, Trilogy brings a
-                resort hospitality approach to active adult living—think
-                boutique hotel amenities in a residential community setting.
+                <strong>Trilogy at Summerlin</strong> is a guard-gated 55+ community built by Shea Homes in
+                the South Square village of Summerlin, near Town Center Drive and Flamingo Road.
+                Summerlin's developer lists 354 attached homes on 54 acres.
               </p>
               <p>
-                The centerpiece is the stunning clubhouse featuring an on-site
-                farm-to-table restaurant (residents dine, not just grab coffee),
-                a full-service spa and wellness center, state-of-the-art fitness
-                facilities, and indoor/outdoor event spaces. The homes
-                themselves feature contemporary architecture with open floor
-                plans, designer finishes, and modern smart home technology.
+                The homes come in three collections with 13 floor plans: paired, courtyard and vertical
+                duplex plans. The main living areas and the primary suite are on one level.
               </p>
               <p>
-                <strong>Homes by Dr. Jan Duffy</strong>{" "}
-                serves discerning buyers seeking luxury 55+ options. Dr. Jan
-                Duffy understands why buyers choose Trilogy's resort experience
-                over traditional active adult communities.
+                <strong>Homes by Dr. Jan Duffy</strong> helps buyers compare Trilogy with the other 55+
+                neighborhoods in Summerlin.
               </p>
             </div>
           </section>
 
-          {/* Resort Experience */}
-          <section className="mb-16 max-w-5xl mx-auto">
-            <div className="bg-gradient-to-r from-rose-50 to-pink-50 border-l-4 border-rose-500 rounded-r-xl p-8">
-              <div className="flex items-start">
-                <Star className="h-8 w-8 text-rose-600 mr-4 flex-shrink-0 mt-1" />
-                <div>
-                  <h3 className="text-xl font-bold text-slate-900 mb-4">
-                    The Trilogy Difference: Resort-Style Living
-                  </h3>
-                  <p className="text-slate-700 mb-4">
-                    Trilogy isn't just a 55+ community with a nice clubhouse—it's
-                    a resort experience you happen to live in. The difference is
-                    in the details.
-                  </p>
-                  <div className="grid md:grid-cols-3 gap-4">
-                    <div className="bg-white rounded-lg p-4 text-center">
-                      <UtensilsCrossed className="h-6 w-6 text-rose-600 mx-auto mb-2" />
-                      <div className="font-bold text-slate-900 text-sm">
-                        Farm-to-Table Restaurant
-                      </div>
-                      <div className="text-xs text-slate-600">
-                        Full-service dining, not a snack bar
-                      </div>
-                    </div>
-                    <div className="bg-white rounded-lg p-4 text-center">
-                      <Sparkles className="h-6 w-6 text-rose-600 mx-auto mb-2" />
-                      <div className="font-bold text-slate-900 text-sm">
-                        Full-Service Spa
-                      </div>
-                      <div className="text-xs text-slate-600">
-                        Treatments, not just a hot tub
-                      </div>
-                    </div>
-                    <div className="bg-white rounded-lg p-4 text-center">
-                      <HomeIcon className="h-6 w-6 text-rose-600 mx-auto mb-2" />
-                      <div className="font-bold text-slate-900 text-sm">
-                        Contemporary Homes
-                      </div>
-                      <div className="text-xs text-slate-600">
-                        Designer finishes throughout
-                      </div>
-                    </div>
-                  </div>
-                </div>
+          {/* Facts */}
+          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+            <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
+              Community Facts
+            </h2>
+            <div className="grid md:grid-cols-2 gap-6">
+              <div className="bg-white rounded-xl p-6 border border-slate-200">
+                <h3 className="font-bold text-slate-900 mb-2">Homes</h3>
+                <p className="text-slate-600 text-sm">
+                  354 attached homes in three collections, according to Summerlin.
+                </p>
+              </div>
+              <div className="bg-white rounded-xl p-6 border border-slate-200">
+                <h3 className="font-bold text-slate-900 mb-2">Entry</h3>
+                <p className="text-slate-600 text-sm">
+                  Summerlin describes Trilogy as guard-gated.
+                </p>
+              </div>
+              <div className="bg-white rounded-xl p-6 border border-slate-200">
+                <h3 className="font-bold text-slate-900 mb-2">Outlook Club</h3>
+                <p className="text-slate-600 text-sm">
+                  9,600 sq ft of indoor space and 2,100 sq ft of outdoor space.
+                </p>
+              </div>
+              <div className="bg-white rounded-xl p-6 border border-slate-200">
+                <h3 className="font-bold text-slate-900 mb-2">Builder</h3>
+                <p className="text-slate-600 text-sm">
+                  Shea Homes, which runs a national Trilogy lifestyle program across its communities.
+                </p>
               </div>
             </div>
           </section>
 
           {/* Amenities */}
-          <section className="mb-16 max-w-5xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Luxury Amenities
-            </h2>
-            <div className="grid md:grid-cols-3 gap-6">
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
-                <div className="bg-rose-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
-                  <UtensilsCrossed className="h-6 w-6 text-rose-600" />
-                </div>
-                <h3 className="font-bold text-slate-900 mb-2">
-                  Farm-to-Table Dining
-                </h3>
-                <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• On-site restaurant</li>
-                  <li>• Chef-prepared meals</li>
-                  <li>• Indoor & patio seating</li>
-                  <li>• Full bar & wine selection</li>
-                </ul>
-              </div>
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
-                <div className="bg-purple-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
-                  <Sparkles className="h-6 w-6 text-purple-600" />
-                </div>
-                <h3 className="font-bold text-slate-900 mb-2">
-                  Spa & Wellness Center
-                </h3>
-                <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• Full-service spa treatments</li>
-                  <li>• Massage & facials</li>
-                  <li>• Wellness programs</li>
-                  <li>• Relaxation lounges</li>
-                </ul>
-              </div>
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
-                <div className="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
-                  <Dumbbell className="h-6 w-6 text-blue-600" />
-                </div>
-                <h3 className="font-bold text-slate-900 mb-2">
-                  Fitness & Recreation
-                </h3>
-                <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• State-of-the-art fitness center</li>
-                  <li>• Resort-style pool</li>
-                  <li>• Tennis & pickleball</li>
-                  <li>• Movement studio</li>
-                </ul>
-              </div>
-            </div>
-          </section>
-
-          {/* Home Features */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Contemporary Home Designs
-            </h2>
-            <p className="text-lg text-slate-600 text-center mb-8 max-w-3xl mx-auto">
-              Trilogy homes break the mold of traditional 55+ construction with
-              modern architecture, open layouts, and designer-selected finishes.
-            </p>
-            <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <h3 className="font-bold text-slate-900 mb-3">
-                  Architecture & Design
-                </h3>
-                <ul className="text-slate-600 text-sm space-y-2">
-                  <li className="flex items-start">
-                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                    Contemporary desert modern aesthetic
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                    Open floor plans with great rooms
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                    Indoor-outdoor living spaces
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                    Large windows for natural light
-                  </li>
-                </ul>
-              </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <h3 className="font-bold text-slate-900 mb-3">
-                  Features & Finishes
-                </h3>
-                <ul className="text-slate-600 text-sm space-y-2">
-                  <li className="flex items-start">
-                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                    Chef's kitchens with premium appliances
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                    Spa-inspired master bathrooms
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                    Smart home technology
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                    Energy-efficient construction
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </section>
-
-          {/* Why Choose Trilogy */}
           <section className="mb-16 max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Why Buyers Choose Trilogy at Summerlin
+            <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
+              Outlook Club Amenities
+            </h2>
+            <div className="bg-white border border-slate-200 rounded-xl p-6">
+              <div className="flex items-start">
+                <Dumbbell className="h-6 w-6 text-rose-600 mr-3 flex-shrink-0" />
+                <ul className="text-slate-600 space-y-1">
+                  <li>• Amelia's Kitchen culinary studio</li>
+                  <li>• The Overlook, a second-floor lounge with Strip views</li>
+                  <li>• Resort-style pool</li>
+                  <li>• Fitness studio</li>
+                  <li>• Bocce and pickleball courts</li>
+                  <li>• Zen garden and dog park</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          {/* Before You Buy */}
+          <section className="mb-16 max-w-4xl mx-auto">
+            <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
+              Before You Buy
             </h2>
             <div className="space-y-4">
               <div className="flex items-start">
                 <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
-                <div>
-                  <strong className="text-slate-900">
-                    True resort lifestyle, not just amenities
-                  </strong>
-                  <p className="text-slate-600 text-sm">
-                    On-site restaurant, full-service spa, and hospitality-trained
-                    staff create a resort experience
-                  </p>
-                </div>
+                <p className="text-slate-600">
+                  Read the resale package. Nevada law (NRS 116.4109) gives you the current dues and
+                  5 days to cancel after you receive it.
+                </p>
               </div>
               <div className="flex items-start">
                 <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
-                <div>
-                  <strong className="text-slate-900">
-                    Contemporary homes, not dated designs
-                  </strong>
-                  <p className="text-slate-600 text-sm">
-                    Modern architecture with open floor plans and designer
-                    finishes—a departure from traditional 55+ construction
-                  </p>
-                </div>
-              </div>
-              <div className="flex items-start">
-                <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
-                <div>
-                  <strong className="text-slate-900">
-                    Boutique community size
-                  </strong>
-                  <p className="text-slate-600 text-sm">
-                    800+ homes—large enough for vibrant programming, small enough
-                    for genuine community
-                  </p>
-                </div>
-              </div>
-              <div className="flex items-start">
-                <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
-                <div>
-                  <strong className="text-slate-900">
-                    Premium Summerlin location
-                  </strong>
-                  <p className="text-slate-600 text-sm">
-                    Near Downtown Summerlin, Red Rock Canyon, and top golf
-                    courses—the best of Las Vegas at your doorstep
-                  </p>
-                </div>
+                <p className="text-slate-600">
+                  Ask about the club membership and the current dues, and compare closed sales for the same collection.
+                </p>
               </div>
             </div>
           </section>
@@ -395,11 +241,11 @@ export default function TrilogySummerlinPage() {
           {/* CTA */}
           <section className="text-center bg-gradient-to-r from-rose-600 to-pink-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Experience Luxury 55+ Living
+              See Trilogy at Summerlin
             </h2>
             <p className="text-xl text-rose-100 mb-8">
-              Discover why Trilogy at Summerlin sets the standard for resort-style
-              55+ living. Private tours available with Dr. Jan Duffy.
+              Tour Trilogy at Summerlin and the Outlook Club. Private tours available
+              with Dr. Jan Duffy.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
               <a
@@ -431,9 +277,9 @@ export default function TrilogySummerlinPage() {
               Downsizing from a Larger Home?
             </h2>
             <p className="text-slate-600 text-sm mb-4">
-              Many 55+ buyers sell a larger home first. Dr. Jan Duffy is the hyperlocal specialist
-              for Iron Mountain Ranch in northwest Las Vegas (89131) &mdash; 2,000&ndash;4,500 sq ft
-              homes at a median near $535,000 &mdash; and can coordinate your sale and 55+ purchase
+              Many 55+ buyers sell a larger home first. Dr. Jan Duffy works in Iron Mountain Ranch in northwest Las Vegas (89131), a community of 1,703 homes
+              with 64 sales at an average of $496,700 in the 12 months to November 2026 (Source: Rechat market
+              data, &ldquo;Iron Mountain Ranch&rdquo;) &mdash; and can coordinate your sale and 55+ purchase
               together.
             </p>
             <Link
@@ -445,7 +291,7 @@ export default function TrilogySummerlinPage() {
           </div>
         </section>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: August 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <ImrHyperlocalBand topic="55plus" />
